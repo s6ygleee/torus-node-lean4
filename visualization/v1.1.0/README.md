@@ -20,6 +20,11 @@ preserved v1.1.0 proof sources.
   physical endpoints.
 - `verification-proof-tree.png`: raster rendering of the proof tree for
   zoomable overview reading.
+- `verification-logical-dependency-map.svg`: all 94 TorusModel modules arranged
+  by the 42 recorded direct internal imports rather than by manuscript section;
+  disconnected components and internally isolated modules remain explicit.
+- `verification-logical-dependency-map.png`: high-resolution rendering of the
+  module-level proof dependency forest.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.

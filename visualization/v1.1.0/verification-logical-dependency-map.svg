@@ -1,0 +1,420 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4200" height="3650" viewBox="0 0 4200 3650" role="img" aria-labelledby="logical-title logical-desc">
+<title id="logical-title">Torus-Node v1.1.0 proof dependency forest at module level</title>
+<desc id="logical-desc">All 94 TorusModel modules. Solid arrows show the 42 recorded direct internal imports from prerequisite to consumer. Eight connected proof components and 52 modules without an internal TorusModel import are shown without inventing links between them.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131f"/><stop offset=".58" stop-color="#0a252d"/><stop offset="1" stop-color="#102d31"/></linearGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L8 5 1 9" fill="none" stroke="#aacb90" stroke-width="1.4"/></marker>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#edf5ee}.h{font:600 40px Georgia,serif}.sub{font-size:17px;fill:#bed2c1}.component{font-size:21px;font-weight:600}.small{font-size:13px;fill:#abc0ae}.node{stroke-width:2}.root{fill:#173b32;stroke:#a9cf94}.middle{fill:#123a42;stroke:#80b7b0}.sink{fill:#354b31;stroke:#d9eaa9}.isolated{fill:#142d35;stroke:#71858a;stroke-dasharray:5 4}.node-label{font-size:12px;font-weight:600}.tag{font-size:10px;fill:#bcd0bd}.edge{fill:none;stroke:#83a971;stroke-width:2.4;stroke-linecap:round}</style></defs>
+<rect width="4200" height="3650" rx="28" fill="url(#bg)"/>
+<text x="70" y="68" class="h">Torus-Node v1.1.0 - proof dependency forest (module level)</text>
+<text x="70" y="107" class="sub">Read left to right inside each component: a solid arrow runs from a prerequisite module to the module that imports it.</text>
+<text x="70" y="138" class="small">This is organised by recorded proof dependency, not by manuscript chapter. Separate components remain separate; no semantic edge is invented.</text>
+<text x="4130" y="70" text-anchor="end" class="component">94 modules · 42 edges</text>
+<text x="4130" y="100" text-anchor="end" class="small">8 connected proof components · 52 internally isolated modules</text>
+<rect x="70" y="190" width="4060" height="760" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="98" y="229" class="component">D4 source, weights and finite-retention chain</text>
+<text x="4102" y="228" text-anchor="end" class="small">17 modules / 21 direct internal imports</text>
+<path d="M1949.4285714285713 268.0 C2100.0 268.0 2100.0 268.0 2250.5714285714284 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1412.2857142857142 920.0 C1562.8571428571427 920.0 1562.8571428571427 268.0 1713.4285714285713 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M875.1428571428571 594.0 C1025.7142857142858 594.0 1025.7142857142858 268.0 1176.2857142857142 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1412.2857142857142 268.0 C1562.8571428571427 268.0 1562.8571428571427 594.0 1713.4285714285713 594.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M875.1428571428571 594.0 C1025.7142857142858 594.0 1025.7142857142858 485.33333333333337 1176.2857142857142 485.33333333333337" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 594.0 C488.57142857142856 594.0 488.57142857142856 594.0 639.1428571428571 594.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1412.2857142857142 268.0 C2637.142857142857 268.0 2637.142857142857 268.0 3862.0 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1412.2857142857142 485.33333333333337 C2637.142857142857 485.33333333333337 2637.142857142857 268.0 3862.0 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M3023.714285714286 920.0 C3442.857142857143 920.0 3442.857142857143 268.0 3862.0 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M3560.8571428571427 920.0 C3711.4285714285716 920.0 3711.4285714285716 268.0 3862.0 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1412.2857142857142 702.6666666666667 C2637.142857142857 702.6666666666667 2637.142857142857 268.0 3862.0 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1412.2857142857142 920.0 C2637.142857142857 920.0 2637.142857142857 268.0 3862.0 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M2486.5714285714284 920.0 C2637.142857142857 920.0 2637.142857142857 268.0 2787.714285714286 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M3023.714285714286 268.0 C3174.285714285714 268.0 3174.285714285714 268.0 3324.8571428571427 268.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M2486.5714285714284 920.0 C2637.142857142857 920.0 2637.142857142857 920.0 2787.714285714286 920.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M3560.8571428571427 920.0 C3711.4285714285716 920.0 3711.4285714285716 920.0 3862.0 920.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M3023.714285714286 920.0 C3174.285714285714 920.0 3174.285714285714 920.0 3324.8571428571427 920.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M875.1428571428571 594.0 C1025.7142857142858 594.0 1025.7142857142858 702.6666666666667 1176.2857142857142 702.6666666666667" class="edge" marker-end="url(#arrow)"/>
+<path d="M1412.2857142857142 920.0 C1562.8571428571427 920.0 1562.8571428571427 920.0 1713.4285714285713 920.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1949.4285714285713 920.0 C2100.0 920.0 2100.0 920.0 2250.5714285714284 920.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M875.1428571428571 594.0 C1025.7142857142858 594.0 1025.7142857142858 920.0 1176.2857142857142 920.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.D4. Direct internal prerequisites: none. Direct internal consumers: D4Roots.</title><rect x="102.0" y="572.0" width="236" height="44" rx="15" class="node root"/>
+<text x="220.0" y="599.0" text-anchor="middle" class="node-label">D4</text>
+<text x="220.0" y="563.0" text-anchor="middle" class="tag">INPUT</text></g>
+<g><title>PaperVerifier.TorusModel.D4ChartAreaUpdate. Direct internal prerequisites: D4ChartCompatibility. Direct internal consumers: none.</title><rect x="2250.5714285714284" y="246.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="2368.5714285714284" y="273.0" text-anchor="middle" class="node-label">D4ChartAreaUpdate</text>
+<text x="2368.5714285714284" y="237.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.D4ChartCompatibility. Direct internal prerequisites: SourceWeight. Direct internal consumers: D4ChartAreaUpdate.</title><rect x="1713.4285714285713" y="246.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="1831.4285714285713" y="273.0" text-anchor="middle" class="node-label">D4ChartCompatibility</text>
+<text x="1831.4285714285713" y="237.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.D4Cosine. Direct internal prerequisites: D4Roots. Direct internal consumers: D4DispersionTaylor, D4SourceStatements.</title><rect x="1176.2857142857142" y="246.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="1294.2857142857142" y="273.0" text-anchor="middle" class="node-label">D4Cosine</text>
+<text x="1294.2857142857142" y="237.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.D4DispersionTaylor. Direct internal prerequisites: D4Cosine. Direct internal consumers: none.</title><rect x="1713.4285714285713" y="572.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="1831.4285714285713" y="599.0" text-anchor="middle" class="node-label">D4DispersionTaylor</text>
+<text x="1831.4285714285713" y="563.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.D4Lightcone. Direct internal prerequisites: D4Roots. Direct internal consumers: D4SourceStatements.</title><rect x="1176.2857142857142" y="463.33333333333337" width="236" height="44" rx="15" class="node middle"/>
+<text x="1294.2857142857142" y="490.33333333333337" text-anchor="middle" class="node-label">D4Lightcone</text>
+<text x="1294.2857142857142" y="454.33333333333337" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.D4Roots. Direct internal prerequisites: D4. Direct internal consumers: D4Cosine, D4Lightcone, SourceLayers, SourceWeight.</title><rect x="639.1428571428571" y="572.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="757.1428571428571" y="599.0" text-anchor="middle" class="node-label">D4Roots</text>
+<text x="757.1428571428571" y="563.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.D4SourceStatements. Direct internal prerequisites: D4Cosine, D4Lightcone, SourceAxis, SourceIrreducible, SourceLayers, SourceWeight. Direct internal consumers: none.</title><rect x="3862.0" y="246.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3980.0" y="273.0" text-anchor="middle" class="node-label">D4SourceStatements</text>
+<text x="3980.0" y="237.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.ModelDefinitions. Direct internal prerequisites: SourceReflections. Direct internal consumers: SimultaneousRetention.</title><rect x="2787.714285714286" y="246.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="2905.714285714286" y="273.0" text-anchor="middle" class="node-label">ModelDefinitions</text>
+<text x="2905.714285714286" y="237.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.SimultaneousRetention. Direct internal prerequisites: ModelDefinitions. Direct internal consumers: none.</title><rect x="3324.8571428571427" y="246.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3442.8571428571427" y="273.0" text-anchor="middle" class="node-label">SimultaneousRetention</text>
+<text x="3442.8571428571427" y="237.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.SourceAxis. Direct internal prerequisites: SourceReflections. Direct internal consumers: D4SourceStatements, SourceIrreducible.</title><rect x="2787.714285714286" y="898.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="2905.714285714286" y="925.0" text-anchor="middle" class="node-label">SourceAxis</text>
+<text x="2905.714285714286" y="889.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.SourceGenerator. Direct internal prerequisites: SourceIrreducible. Direct internal consumers: none.</title><rect x="3862.0" y="898.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3980.0" y="925.0" text-anchor="middle" class="node-label">SourceGenerator</text>
+<text x="3980.0" y="889.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.SourceIrreducible. Direct internal prerequisites: SourceAxis. Direct internal consumers: D4SourceStatements, SourceGenerator.</title><rect x="3324.8571428571427" y="898.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="3442.8571428571427" y="925.0" text-anchor="middle" class="node-label">SourceIrreducible</text>
+<text x="3442.8571428571427" y="889.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.SourceLayers. Direct internal prerequisites: D4Roots. Direct internal consumers: D4SourceStatements.</title><rect x="1176.2857142857142" y="680.6666666666667" width="236" height="44" rx="15" class="node middle"/>
+<text x="1294.2857142857142" y="707.6666666666667" text-anchor="middle" class="node-label">SourceLayers</text>
+<text x="1294.2857142857142" y="671.6666666666667" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.SourceMoments. Direct internal prerequisites: SourceWeight. Direct internal consumers: SourceReflections.</title><rect x="1713.4285714285713" y="898.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="1831.4285714285713" y="925.0" text-anchor="middle" class="node-label">SourceMoments</text>
+<text x="1831.4285714285713" y="889.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.SourceReflections. Direct internal prerequisites: SourceMoments. Direct internal consumers: ModelDefinitions, SourceAxis.</title><rect x="2250.5714285714284" y="898.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="2368.5714285714284" y="925.0" text-anchor="middle" class="node-label">SourceReflections</text>
+<text x="2368.5714285714284" y="889.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.SourceWeight. Direct internal prerequisites: D4Roots. Direct internal consumers: D4ChartCompatibility, D4SourceStatements, SourceMoments.</title><rect x="1176.2857142857142" y="898.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="1294.2857142857142" y="925.0" text-anchor="middle" class="node-label">SourceWeight</text>
+<text x="1294.2857142857142" y="889.0" text-anchor="middle" class="tag">STEP</text></g>
+<rect x="70" y="980" width="4060" height="610" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="98" y="1019" class="component">Isotropy, electroweak, wave and integration chain</text>
+<text x="4102" y="1018" text-anchor="end" class="small">12 modules / 13 direct internal imports</text>
+<path d="M338.0 1058.0 C690.0 1058.0 690.0 1058.0 1042.0 1058.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1058.0 C690.0 1058.0 690.0 1309.0 1042.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M2218.0 1309.0 C2570.0 1309.0 2570.0 1058.0 2922.0 1058.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1058.0 C1630.0 1058.0 1630.0 1309.0 2922.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1392.6666666666667 C1630.0 1392.6666666666667 1630.0 1309.0 2922.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1560.0 C1630.0 1560.0 1630.0 1309.0 2922.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1278.0 1560.0 C2100.0 1560.0 2100.0 1309.0 2922.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M2218.0 1309.0 C2570.0 1309.0 2570.0 1309.0 2922.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1560.0 C690.0 1560.0 690.0 1560.0 1042.0 1560.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M1278.0 1560.0 C1630.0 1560.0 1630.0 1309.0 1982.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M3158.0 1560.0 C3510.0 1560.0 3510.0 1309.0 3862.0 1309.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1225.3333333333333 C1630.0 1225.3333333333333 1630.0 1560.0 2922.0 1560.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M2218.0 1309.0 C2570.0 1309.0 2570.0 1560.0 2922.0 1560.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.ElectroweakBreaking. Direct internal prerequisites: none. Direct internal consumers: ElectroweakLie, ElectroweakMassRatios, Integration.</title><rect x="102.0" y="1036.0" width="236" height="44" rx="15" class="node root"/>
+<text x="220.0" y="1063.0" text-anchor="middle" class="node-label">ElectroweakBreaking</text>
+<text x="220.0" y="1027.0" text-anchor="middle" class="tag">INPUT</text></g>
+<g><title>PaperVerifier.TorusModel.ElectroweakCovariance. Direct internal prerequisites: none. Direct internal consumers: TorusWaveLaw.</title><rect x="102.0" y="1203.3333333333333" width="236" height="44" rx="15" class="node root"/>
+<text x="220.0" y="1230.3333333333333" text-anchor="middle" class="node-label">ElectroweakCovariance</text>
+<text x="220.0" y="1194.3333333333333" text-anchor="middle" class="tag">INPUT</text></g>
+<g><title>PaperVerifier.TorusModel.ElectroweakLie. Direct internal prerequisites: ElectroweakBreaking. Direct internal consumers: none.</title><rect x="1042.0" y="1036.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="1160.0" y="1063.0" text-anchor="middle" class="node-label">ElectroweakLie</text>
+<text x="1160.0" y="1027.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.ElectroweakMassRatios. Direct internal prerequisites: ElectroweakBreaking. Direct internal consumers: none.</title><rect x="1042.0" y="1287.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="1160.0" y="1314.0" text-anchor="middle" class="node-label">ElectroweakMassRatios</text>
+<text x="1160.0" y="1278.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.FinitePoisson. Direct internal prerequisites: IsotropyPoisson. Direct internal consumers: none.</title><rect x="2922.0" y="1036.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3040.0" y="1063.0" text-anchor="middle" class="node-label">FinitePoisson</text>
+<text x="3040.0" y="1027.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.GaussLaw. Direct internal prerequisites: none. Direct internal consumers: Integration.</title><rect x="102.0" y="1370.6666666666667" width="236" height="44" rx="15" class="node root"/>
+<text x="220.0" y="1397.6666666666667" text-anchor="middle" class="node-label">GaussLaw</text>
+<text x="220.0" y="1361.6666666666667" text-anchor="middle" class="tag">INPUT</text></g>
+<g><title>PaperVerifier.TorusModel.Integration. Direct internal prerequisites: ElectroweakBreaking, GaussLaw, Isotropy, IsotropyConcrete, IsotropyPoisson. Direct internal consumers: none.</title><rect x="2922.0" y="1287.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3040.0" y="1314.0" text-anchor="middle" class="node-label">Integration</text>
+<text x="3040.0" y="1278.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.Isotropy. Direct internal prerequisites: none. Direct internal consumers: Integration, IsotropyConcrete.</title><rect x="102.0" y="1538.0" width="236" height="44" rx="15" class="node root"/>
+<text x="220.0" y="1565.0" text-anchor="middle" class="node-label">Isotropy</text>
+<text x="220.0" y="1529.0" text-anchor="middle" class="tag">INPUT</text></g>
+<g><title>PaperVerifier.TorusModel.IsotropyConcrete. Direct internal prerequisites: Isotropy. Direct internal consumers: Integration, IsotropyPoisson.</title><rect x="1042.0" y="1538.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="1160.0" y="1565.0" text-anchor="middle" class="node-label">IsotropyConcrete</text>
+<text x="1160.0" y="1529.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.IsotropyPoisson. Direct internal prerequisites: IsotropyConcrete. Direct internal consumers: FinitePoisson, Integration, TorusWaveLaw.</title><rect x="1982.0" y="1287.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="2100.0" y="1314.0" text-anchor="middle" class="node-label">IsotropyPoisson</text>
+<text x="2100.0" y="1278.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.TorusWaveDerivatives. Direct internal prerequisites: TorusWaveLaw. Direct internal consumers: none.</title><rect x="3862.0" y="1287.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3980.0" y="1314.0" text-anchor="middle" class="node-label">TorusWaveDerivatives</text>
+<text x="3980.0" y="1278.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.TorusWaveLaw. Direct internal prerequisites: ElectroweakCovariance, IsotropyPoisson. Direct internal consumers: TorusWaveDerivatives.</title><rect x="2922.0" y="1538.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="3040.0" y="1565.0" text-anchor="middle" class="node-label">TorusWaveLaw</text>
+<text x="3040.0" y="1529.0" text-anchor="middle" class="tag">STEP</text></g>
+<rect x="70" y="1620" width="1300" height="260" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="98" y="1659" class="component">Reflection-positive limit chain</text>
+<text x="1342" y="1658" text-anchor="end" class="small">3 modules / 3 direct internal imports</text>
+<path d="M838.0 1774.0 C970.0 1774.0 970.0 1774.0 1102.0 1774.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1774.0 C720.0 1774.0 720.0 1774.0 1102.0 1774.0" class="edge" marker-end="url(#arrow)"/>
+<path d="M338.0 1774.0 C470.0 1774.0 470.0 1774.0 602.0 1774.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.PolarLinkReflectionPositivity. Direct internal prerequisites: ProkhorovOSLimit, ReflectionPositiveLimit. Direct internal consumers: none.</title><rect x="1102.0" y="1752.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="1220.0" y="1779.0" text-anchor="middle" class="node-label">PolarLinkReflectionPositivity</text>
+<text x="1220.0" y="1743.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.ProkhorovOSLimit. Direct internal prerequisites: ReflectionPositiveLimit. Direct internal consumers: PolarLinkReflectionPositivity.</title><rect x="602.0" y="1752.0" width="236" height="44" rx="15" class="node middle"/>
+<text x="720.0" y="1779.0" text-anchor="middle" class="node-label">ProkhorovOSLimit</text>
+<text x="720.0" y="1743.0" text-anchor="middle" class="tag">STEP</text></g>
+<g><title>PaperVerifier.TorusModel.ReflectionPositiveLimit. Direct internal prerequisites: none. Direct internal consumers: PolarLinkReflectionPositivity, ProkhorovOSLimit.</title><rect x="102.0" y="1752.0" width="236" height="44" rx="15" class="node root"/>
+<text x="220.0" y="1779.0" text-anchor="middle" class="node-label">ReflectionPositiveLimit</text>
+<text x="220.0" y="1743.0" text-anchor="middle" class="tag">INPUT</text></g>
+<rect x="1450" y="1620" width="1300" height="260" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="1478" y="1659" class="component">Cell formula</text>
+<text x="2722" y="1658" text-anchor="end" class="small">2 modules / 1 direct internal imports</text>
+<path d="M1718.0 1774.0 C2100.0 1774.0 2100.0 1774.0 2482.0 1774.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.CellFormula. Direct internal prerequisites: RankOneDefect. Direct internal consumers: none.</title><rect x="2482.0" y="1752.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="2600.0" y="1779.0" text-anchor="middle" class="node-label">CellFormula</text>
+<text x="2600.0" y="1743.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.RankOneDefect. Direct internal prerequisites: none. Direct internal consumers: CellFormula.</title><rect x="1482.0" y="1752.0" width="236" height="44" rx="15" class="node root"/>
+<text x="1600.0" y="1779.0" text-anchor="middle" class="node-label">RankOneDefect</text>
+<text x="1600.0" y="1743.0" text-anchor="middle" class="tag">INPUT</text></g>
+<rect x="2830" y="1620" width="1300" height="260" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="2858" y="1659" class="component">Ward remainder</text>
+<text x="4102" y="1658" text-anchor="end" class="small">2 modules / 1 direct internal imports</text>
+<path d="M3098.0 1774.0 C3480.0 1774.0 3480.0 1774.0 3862.0 1774.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.CombinedWardRemainder. Direct internal prerequisites: WardRemainder. Direct internal consumers: none.</title><rect x="3862.0" y="1752.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3980.0" y="1779.0" text-anchor="middle" class="node-label">CombinedWardRemainder</text>
+<text x="3980.0" y="1743.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.WardRemainder. Direct internal prerequisites: none. Direct internal consumers: CombinedWardRemainder.</title><rect x="2862.0" y="1752.0" width="236" height="44" rx="15" class="node root"/>
+<text x="2980.0" y="1779.0" text-anchor="middle" class="node-label">WardRemainder</text>
+<text x="2980.0" y="1743.0" text-anchor="middle" class="tag">INPUT</text></g>
+<rect x="70" y="1910" width="1300" height="260" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="98" y="1949" class="component">Finite Poisson configuration</text>
+<text x="1342" y="1948" text-anchor="end" class="small">2 modules / 1 direct internal imports</text>
+<path d="M338.0 2064.0 C720.0 2064.0 720.0 2064.0 1102.0 2064.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.FiniteConfiguration. Direct internal prerequisites: PoissonPointProcess. Direct internal consumers: none.</title><rect x="1102.0" y="2042.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="1220.0" y="2069.0" text-anchor="middle" class="node-label">FiniteConfiguration</text>
+<text x="1220.0" y="2033.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<g><title>PaperVerifier.TorusModel.PoissonPointProcess. Direct internal prerequisites: none. Direct internal consumers: FiniteConfiguration.</title><rect x="102.0" y="2042.0" width="236" height="44" rx="15" class="node root"/>
+<text x="220.0" y="2069.0" text-anchor="middle" class="node-label">PoissonPointProcess</text>
+<text x="220.0" y="2033.0" text-anchor="middle" class="tag">INPUT</text></g>
+<rect x="1450" y="1910" width="1300" height="260" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="1478" y="1949" class="component">Hole-holonomy compactness</text>
+<text x="2722" y="1948" text-anchor="end" class="small">2 modules / 1 direct internal imports</text>
+<path d="M1718.0 2064.0 C2100.0 2064.0 2100.0 2064.0 2482.0 2064.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.HoleHolonomyCompact. Direct internal prerequisites: none. Direct internal consumers: HoleHolonomySubtorus.</title><rect x="1482.0" y="2042.0" width="236" height="44" rx="15" class="node root"/>
+<text x="1600.0" y="2069.0" text-anchor="middle" class="node-label">HoleHolonomyCompact</text>
+<text x="1600.0" y="2033.0" text-anchor="middle" class="tag">INPUT</text></g>
+<g><title>PaperVerifier.TorusModel.HoleHolonomySubtorus. Direct internal prerequisites: HoleHolonomyCompact. Direct internal consumers: none.</title><rect x="2482.0" y="2042.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="2600.0" y="2069.0" text-anchor="middle" class="node-label">HoleHolonomySubtorus</text>
+<text x="2600.0" y="2033.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<rect x="2830" y="1910" width="1300" height="260" rx="24" fill="#0d2930" fill-opacity=".68" stroke="#456b67" stroke-width="1.5"/>
+<text x="2858" y="1949" class="component">Matter structure</text>
+<text x="4102" y="1948" text-anchor="end" class="small">2 modules / 1 direct internal imports</text>
+<path d="M3098.0 2064.0 C3480.0 2064.0 3480.0 2064.0 3862.0 2064.0" class="edge" marker-end="url(#arrow)"/>
+<g><title>PaperVerifier.TorusModel.Matter. Direct internal prerequisites: none. Direct internal consumers: MatterStructural.</title><rect x="2862.0" y="2042.0" width="236" height="44" rx="15" class="node root"/>
+<text x="2980.0" y="2069.0" text-anchor="middle" class="node-label">Matter</text>
+<text x="2980.0" y="2033.0" text-anchor="middle" class="tag">INPUT</text></g>
+<g><title>PaperVerifier.TorusModel.MatterStructural. Direct internal prerequisites: Matter. Direct internal consumers: none.</title><rect x="3862.0" y="2042.0" width="236" height="44" rx="15" class="node sink"/>
+<text x="3980.0" y="2069.0" text-anchor="middle" class="node-label">MatterStructural</text>
+<text x="3980.0" y="2033.0" text-anchor="middle" class="tag">OUTPUT</text></g>
+<rect x="70" y="2200" width="4060" height="1320" rx="24" fill="#0b232b" fill-opacity=".72" stroke="#425b61" stroke-width="1.5"/>
+<text x="98" y="2242" class="component">Internally isolated proof modules</text>
+<text x="4102" y="2241" text-anchor="end" class="small">52 modules with no TorusModel-to-TorusModel import edge</text>
+<text x="98" y="2270" class="small">These modules may contain valid self-contained proofs or depend on Mathlib. Their results are not connected to another TorusModel module by the recorded import graph.</text>
+<g><title>PaperVerifier.TorusModel.AdjacentRightControls. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="2325" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="2353" r="7" fill="#71858a"/>
+<text x="164" y="2358" class="node-label">AdjacentRightControls</text></g>
+<g><title>PaperVerifier.TorusModel.AllPairHistoryMarginal. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="2426" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="2454" r="7" fill="#71858a"/>
+<text x="164" y="2459" class="node-label">AllPairHistoryMarginal</text></g>
+<g><title>PaperVerifier.TorusModel.AppendWordLeakage. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="2527" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="2555" r="7" fill="#71858a"/>
+<text x="164" y="2560" class="node-label">AppendWordLeakage</text></g>
+<g><title>PaperVerifier.TorusModel.ChargeConjugationBlocking. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="2628" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="2656" r="7" fill="#71858a"/>
+<text x="164" y="2661" class="node-label">ChargeConjugationBlocking</text></g>
+<g><title>PaperVerifier.TorusModel.ClockIncrementBound. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="2729" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="2757" r="7" fill="#71858a"/>
+<text x="164" y="2762" class="node-label">ClockIncrementBound</text></g>
+<g><title>PaperVerifier.TorusModel.ClockRegularity. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="2830" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="2858" r="7" fill="#71858a"/>
+<text x="164" y="2863" class="node-label">ClockRegularity</text></g>
+<g><title>PaperVerifier.TorusModel.CommonPhysicalBlock. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="2931" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="2959" r="7" fill="#71858a"/>
+<text x="164" y="2964" class="node-label">CommonPhysicalBlock</text></g>
+<g><title>PaperVerifier.TorusModel.ConfinementVortex. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="3032" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="3060" r="7" fill="#71858a"/>
+<text x="164" y="3065" class="node-label">ConfinementVortex</text></g>
+<g><title>PaperVerifier.TorusModel.ContinuousWilsonPhoton. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="3133" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="3161" r="7" fill="#71858a"/>
+<text x="164" y="3166" class="node-label">ContinuousWilsonPhoton</text></g>
+<g><title>PaperVerifier.TorusModel.D4MaxwellForm. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="3234" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="3262" r="7" fill="#71858a"/>
+<text x="164" y="3267" class="node-label">D4MaxwellForm</text></g>
+<g><title>PaperVerifier.TorusModel.ElectroweakGlobalStabiliser. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="120" y="3335" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="144" cy="3363" r="7" fill="#71858a"/>
+<text x="164" y="3368" class="node-label">ElectroweakGlobalStabiliser</text></g>
+<g><title>PaperVerifier.TorusModel.ElectroweakPerturbativeKernel. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="2325" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="2353" r="7" fill="#71858a"/>
+<text x="964" y="2358" class="node-label">ElectroweakPerturbativeKernel</text></g>
+<g><title>PaperVerifier.TorusModel.ElectroweakReduction. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="2426" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="2454" r="7" fill="#71858a"/>
+<text x="964" y="2459" class="node-label">ElectroweakReduction</text></g>
+<g><title>PaperVerifier.TorusModel.FiniteCompletion. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="2527" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="2555" r="7" fill="#71858a"/>
+<text x="964" y="2560" class="node-label">FiniteCompletion</text></g>
+<g><title>PaperVerifier.TorusModel.FiniteConvolution. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="2628" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="2656" r="7" fill="#71858a"/>
+<text x="964" y="2661" class="node-label">FiniteConvolution</text></g>
+<g><title>PaperVerifier.TorusModel.FiniteGaussianPartition. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="2729" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="2757" r="7" fill="#71858a"/>
+<text x="964" y="2762" class="node-label">FiniteGaussianPartition</text></g>
+<g><title>PaperVerifier.TorusModel.FiniteGibbsModel. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="2830" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="2858" r="7" fill="#71858a"/>
+<text x="964" y="2863" class="node-label">FiniteGibbsModel</text></g>
+<g><title>PaperVerifier.TorusModel.FiniteRenyi. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="2931" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="2959" r="7" fill="#71858a"/>
+<text x="964" y="2964" class="node-label">FiniteRenyi</text></g>
+<g><title>PaperVerifier.TorusModel.FiniteSource. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="3032" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="3060" r="7" fill="#71858a"/>
+<text x="964" y="3065" class="node-label">FiniteSource</text></g>
+<g><title>PaperVerifier.TorusModel.GaussLawFourier. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="3133" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="3161" r="7" fill="#71858a"/>
+<text x="964" y="3166" class="node-label">GaussLawFourier</text></g>
+<g><title>PaperVerifier.TorusModel.GeneralGibbsMeasure. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="3234" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="3262" r="7" fill="#71858a"/>
+<text x="964" y="3267" class="node-label">GeneralGibbsMeasure</text></g>
+<g><title>PaperVerifier.TorusModel.GravitationalNormalisation. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="920" y="3335" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="944" cy="3363" r="7" fill="#71858a"/>
+<text x="964" y="3368" class="node-label">GravitationalNormalisation</text></g>
+<g><title>PaperVerifier.TorusModel.GravityGaugeBridge. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="2325" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="2353" r="7" fill="#71858a"/>
+<text x="1764" y="2358" class="node-label">GravityGaugeBridge</text></g>
+<g><title>PaperVerifier.TorusModel.GravityReflectionPositivity. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="2426" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="2454" r="7" fill="#71858a"/>
+<text x="1764" y="2459" class="node-label">GravityReflectionPositivity</text></g>
+<g><title>PaperVerifier.TorusModel.HartmanWatsonMixture. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="2527" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="2555" r="7" fill="#71858a"/>
+<text x="1764" y="2560" class="node-label">HartmanWatsonMixture</text></g>
+<g><title>PaperVerifier.TorusModel.HeckeD4Comparison. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="2628" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="2656" r="7" fill="#71858a"/>
+<text x="1764" y="2661" class="node-label">HeckeD4Comparison</text></g>
+<g><title>PaperVerifier.TorusModel.HelicalPair. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="2729" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="2757" r="7" fill="#71858a"/>
+<text x="1764" y="2762" class="node-label">HelicalPair</text></g>
+<g><title>PaperVerifier.TorusModel.HistoryBlockingRatio. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="2830" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="2858" r="7" fill="#71858a"/>
+<text x="1764" y="2863" class="node-label">HistoryBlockingRatio</text></g>
+<g><title>PaperVerifier.TorusModel.HistoryRGContraction. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="2931" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="2959" r="7" fill="#71858a"/>
+<text x="1764" y="2964" class="node-label">HistoryRGContraction</text></g>
+<g><title>PaperVerifier.TorusModel.HoleHolonomy. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="3032" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="3060" r="7" fill="#71858a"/>
+<text x="1764" y="3065" class="node-label">HoleHolonomy</text></g>
+<g><title>PaperVerifier.TorusModel.HoleHolonomyDisintegration. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="3133" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="3161" r="7" fill="#71858a"/>
+<text x="1764" y="3166" class="node-label">HoleHolonomyDisintegration</text></g>
+<g><title>PaperVerifier.TorusModel.HyperchargeRay. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="3234" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="3262" r="7" fill="#71858a"/>
+<text x="1764" y="3267" class="node-label">HyperchargeRay</text></g>
+<g><title>PaperVerifier.TorusModel.IntegerVolumeLaplacian. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="1720" y="3335" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="1744" cy="3363" r="7" fill="#71858a"/>
+<text x="1764" y="3368" class="node-label">IntegerVolumeLaplacian</text></g>
+<g><title>PaperVerifier.TorusModel.LinkBlocking. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="2325" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="2353" r="7" fill="#71858a"/>
+<text x="2564" y="2358" class="node-label">LinkBlocking</text></g>
+<g><title>PaperVerifier.TorusModel.LorentzSignature. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="2426" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="2454" r="7" fill="#71858a"/>
+<text x="2564" y="2459" class="node-label">LorentzSignature</text></g>
+<g><title>PaperVerifier.TorusModel.MatterPropagatorWalk. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="2527" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="2555" r="7" fill="#71858a"/>
+<text x="2564" y="2560" class="node-label">MatterPropagatorWalk</text></g>
+<g><title>PaperVerifier.TorusModel.MinimalCompletion. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="2628" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="2656" r="7" fill="#71858a"/>
+<text x="2564" y="2661" class="node-label">MinimalCompletion</text></g>
+<g><title>PaperVerifier.TorusModel.MixedCarrierRank. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="2729" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="2757" r="7" fill="#71858a"/>
+<text x="2564" y="2762" class="node-label">MixedCarrierRank</text></g>
+<g><title>PaperVerifier.TorusModel.NoExtraU1. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="2830" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="2858" r="7" fill="#71858a"/>
+<text x="2564" y="2863" class="node-label">NoExtraU1</text></g>
+<g><title>PaperVerifier.TorusModel.NoGravitonMass. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="2931" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="2959" r="7" fill="#71858a"/>
+<text x="2564" y="2964" class="node-label">NoGravitonMass</text></g>
+<g><title>PaperVerifier.TorusModel.Node. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="3032" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="3060" r="7" fill="#71858a"/>
+<text x="2564" y="3065" class="node-label">Node</text></g>
+<g><title>PaperVerifier.TorusModel.PerSampleLowerBound. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="3133" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="3161" r="7" fill="#71858a"/>
+<text x="2564" y="3166" class="node-label">PerSampleLowerBound</text></g>
+<g><title>PaperVerifier.TorusModel.PeriodicCoexactCompactness. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="3234" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="3262" r="7" fill="#71858a"/>
+<text x="2564" y="3267" class="node-label">PeriodicCoexactCompactness</text></g>
+<g><title>PaperVerifier.TorusModel.Resonance. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="2520" y="3335" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="2544" cy="3363" r="7" fill="#71858a"/>
+<text x="2564" y="3368" class="node-label">Resonance</text></g>
+<g><title>PaperVerifier.TorusModel.SourceNoGo. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="2325" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="2353" r="7" fill="#71858a"/>
+<text x="3364" y="2358" class="node-label">SourceNoGo</text></g>
+<g><title>PaperVerifier.TorusModel.StrongSector. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="2426" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="2454" r="7" fill="#71858a"/>
+<text x="3364" y="2459" class="node-label">StrongSector</text></g>
+<g><title>PaperVerifier.TorusModel.TransverseProjector. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="2527" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="2555" r="7" fill="#71858a"/>
+<text x="3364" y="2560" class="node-label">TransverseProjector</text></g>
+<g><title>PaperVerifier.TorusModel.VertexAdditionHomology. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="2628" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="2656" r="7" fill="#71858a"/>
+<text x="3364" y="2661" class="node-label">VertexAdditionHomology</text></g>
+<g><title>PaperVerifier.TorusModel.VortexTerminalBound. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="2729" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="2757" r="7" fill="#71858a"/>
+<text x="3364" y="2762" class="node-label">VortexTerminalBound</text></g>
+<g><title>PaperVerifier.TorusModel.WardTransversePole. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="2830" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="2858" r="7" fill="#71858a"/>
+<text x="3364" y="2863" class="node-label">WardTransversePole</text></g>
+<g><title>PaperVerifier.TorusModel.WaveGeometryStability. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="2931" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="2959" r="7" fill="#71858a"/>
+<text x="3364" y="2964" class="node-label">WaveGeometryStability</text></g>
+<g><title>PaperVerifier.TorusModel.WaveRotor. No direct internal TorusModel import or consumer in this graph.</title>
+<rect x="3320" y="3032" width="690" height="56" rx="17" class="node isolated"/>
+<circle cx="3344" cy="3060" r="7" fill="#71858a"/>
+<text x="3364" y="3065" class="node-label">WaveRotor</text></g>
+<g transform="translate(70 3590)"><rect x="0" y="-18" width="110" height="36" rx="12" class="node root"/><text x="55" y="4" text-anchor="middle" class="tag">INPUT</text><rect x="190" y="-18" width="110" height="36" rx="12" class="node middle"/><text x="245" y="4" text-anchor="middle" class="tag">STEP</text><rect x="380" y="-18" width="110" height="36" rx="12" class="node sink"/><text x="435" y="4" text-anchor="middle" class="tag">OUTPUT</text><line x1="570" y1="0" x2="660" y2="0" class="edge" marker-end="url(#arrow)"/><text x="680" y="5" class="small">exact direct internal import, prerequisite to consumer</text></g>
+<text x="4130" y="3575" text-anchor="end" class="small">An import is a conservative module-level dependency, not yet an exact theorem-to-theorem use edge.</text>
+<text x="4130" y="3602" text-anchor="end" class="small">A declaration dependency export after the Lean 4.36 replay is required for the theorem-level graph.</text>
+</svg>
