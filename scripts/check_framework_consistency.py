@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""Check that the v1.2.0 verification framework is internally consistent.
+
+This script performs no Lean elaboration.  It protects the later verification
+run from configuration drift between the challenge, solution, Comparator,
+axiom policy, crosswalk, and CI entry point.
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import re
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+NAMESPACE = "TorusNodeChallenge."
+LEAN_VERSION = "leanprover/lean4:v4.36.0"
+MATHLIB_REV = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+
+def fail(message: str) -> None:
+    raise SystemExit(f"framework consistency failure: {message}")
+
+
+def load_json(relative: str) -> object:
+    path = ROOT / relative
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as error:
+        fail(f"cannot read {relative}: {error}")
+
+
+def theorem_names(relative: str) -> tuple[set[str], str]:
+    text = (ROOT / relative).read_text(encoding="utf-8")
+    names = set(re.findall(r"(?m)^theorem\s+([A-Za-z0-9_']+)\b", text))
+    if not names:
+        fail(f"no theorem declarations found in {relative}")
+    return names, text
+
+
+def main() -> int:
+    if (ROOT / "lean-toolchain").read_text(encoding="utf-8").strip() != LEAN_VERSION:
+        fail("unexpected Lean toolchain")
+
+    lakefile = (ROOT / "lakefile.toml").read_text(encoding="utf-8")
+    for required in (
+        'version = "1.2.0"',
+        f'rev = "{MATHLIB_REV}"',
+        'name = "Challenge"',
+        'name = "Solution"',
+    ):
+        if required not in lakefile:
+            fail(f"lakefile.toml lacks {required}")
+
+    challenge_names, challenge_text = theorem_names("lean/Challenge.lean")
+    solution_names, solution_text = theorem_names("lean/Solution.lean")
+    if challenge_names != solution_names:
+        fail(
+            "Challenge/Solution theorem sets differ: "
+            f"challenge-only={sorted(challenge_names - solution_names)}, "
+            f"solution-only={sorted(solution_names - challenge_names)}"
+        )
+
+    challenge_holes = re.findall(r"(?m)^\s{2}sorry\s*$", challenge_text)
+    if len(challenge_holes) != len(challenge_names):
+        fail(
+            f"Challenge has {len(challenge_holes)} standalone holes for "
+            f"{len(challenge_names)} statements"
+        )
+    if re.search(r"\bsorry\b", solution_text):
+        fail("Solution.lean contains a proof placeholder")
+
+    comparator = load_json("comparator.json")
+    policy = load_json("verification/axiom-policy.json")
+    if not isinstance(comparator, dict) or not isinstance(policy, dict):
+        fail("configuration roots must be JSON objects")
+    configured = set(comparator.get("theorem_names", []))
+    expected = {NAMESPACE + name for name in challenge_names}
+    if configured != expected:
+        fail(
+            "Comparator theorem set differs from Challenge: "
+            f"missing={sorted(expected - configured)}, "
+            f"extra={sorted(configured - expected)}"
+        )
+    if comparator.get("challenge_module") != "Challenge":
+        fail("Comparator challenge module is not Challenge")
+    if comparator.get("solution_module") != "Solution":
+        fail("Comparator solution module is not Solution")
+    if set(comparator.get("permitted_axioms", [])) != set(policy.get("permitted_axioms", [])):
+        fail("Comparator and axiom policy permit different axioms")
+    if set(policy.get("permitted_axioms", [])) & set(policy.get("forbidden_axioms", [])):
+        fail("an axiom is both permitted and forbidden")
+
+    map_path = ROOT / "verification" / "challenge-paper-map.tsv"
+    with map_path.open(encoding="utf-8", newline="") as stream:
+        mapped = {row["challenge_declaration"] for row in csv.DictReader(stream, delimiter="\t")}
+    if mapped != expected:
+        fail(
+            "challenge-paper map differs from Challenge: "
+            f"missing={sorted(expected - mapped)}, extra={sorted(mapped - expected)}"
+        )
+
+    strict = (ROOT / "scripts" / "strict_verify.sh").read_text(encoding="utf-8")
+    required_steps = (
+        "check_framework_consistency.py",
+        "check_public_tree.py",
+        "sync_paper_lean_map.py --check",
+        "lake comparator --config comparator.json --paranoid --json",
+        "lake build -K jobs=1",
+        "check_placeholders.sh",
+        "AxiomAudit.lean",
+        "make_release_manifest.py --check",
+    )
+    missing_steps = [step for step in required_steps if step not in strict]
+    if missing_steps:
+        fail(f"strict verification lacks steps: {missing_steps}")
+
+    workflow = (ROOT / ".github" / "workflows" / "strict-verification.yml").read_text(
+        encoding="utf-8"
+    )
+    if "bash scripts/strict_verify.sh" not in workflow:
+        fail("CI does not invoke strict verification")
+
+    print(
+        json.dumps(
+            {
+                "release": "v1.2.0",
+                "challenge_statements": len(expected),
+                "permitted_axioms": sorted(policy.get("permitted_axioms", [])),
+                "status": "framework-consistent",
+            },
+            indent=2,
+        )
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

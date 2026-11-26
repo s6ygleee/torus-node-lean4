@@ -26,6 +26,14 @@ if got != want:
 PY
 record PASS "Pinned Lean 4.36.0 and Mathlib v4.36.0 manifest"
 
+python3 scripts/check_framework_consistency.py > "$OUT/framework-consistency.json" ||
+  die "Verification-framework consistency"
+record PASS "Verification-framework consistency"
+
+python3 scripts/check_public_tree.py > "$OUT/public-tree-hygiene.log" ||
+  die "Public-tree hygiene"
+record PASS "Public-tree hygiene"
+
 if [ -e .lake ]; then
   die "Strict verification requires a clean checkout without a pre-existing .lake directory"
 fi

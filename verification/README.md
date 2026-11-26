@@ -27,3 +27,10 @@ Strict verification is fail-closed.  It requires:
 Run `scripts/strict_verify.sh` only after the PRD v2 source freeze.  Until that
 run succeeds, v1.2.0 is a development framework and must not be described as a
 completed independent re-verification.
+
+Before Lean elaboration, `scripts/check_framework_consistency.py` checks that
+the challenge, solution, Comparator configuration, axiom policy, paper map and
+CI entry point describe the same verification surface.
+`scripts/check_public_tree.py` rejects private development traces, private
+absolute paths, forbidden raster metadata chunks and nonstandard PNG chunks
+from the tracked public tree.
