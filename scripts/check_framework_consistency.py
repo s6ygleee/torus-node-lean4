@@ -122,6 +122,8 @@ def main() -> int:
     )
     if "bash scripts/strict_verify.sh" not in workflow:
         fail("CI does not invoke strict verification")
+    if not (ROOT / "scripts" / "finalize_v120_records.py").is_file():
+        fail("release-record finalizer is missing")
 
     print(
         json.dumps(

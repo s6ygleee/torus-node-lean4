@@ -1,0 +1,5 @@
+⚠ [2886/2937] Replayed PaperVerifier.TorusModel.SourceIrreducible
+warning: lean/PaperVerifier/TorusModel/SourceIrreducible.lean:112:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (3710 jobs).

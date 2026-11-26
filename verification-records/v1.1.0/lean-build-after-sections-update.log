@@ -1,0 +1,9 @@
+⚠ [2859/2908] Replayed PaperVerifier.TorusModel.SourceIrreducible
+warning: lean/PaperVerifier/TorusModel/SourceIrreducible.lean:112:80: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3706/3710] Built PaperVerifier.Sections.Electromagnetism (162s)
+✔ [3707/3710] Built PaperVerifier.Sections.Source (172s)
+✔ [3708/3710] Built PaperVerifier.Sections.Gauge (172s)
+✔ [3709/3710] Built PaperVerifier.Sections.ElectroweakStrong (172s)
+Build completed successfully (3710 jobs).

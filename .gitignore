@@ -36,3 +36,4 @@ archive/
 !supplement/reproducibility/interval_inputs/*.log
 !certificates/**/*.log
 !supplement/reproducibility/diagnostics/matched_villain_crosscheck_record_1023.log
+!verification-records/**/*.log

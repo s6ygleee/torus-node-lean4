@@ -31,5 +31,11 @@ is not counted as v1.2.0 verification evidence.
 3. Commit those deterministic inputs.
 4. Use a clean Linux clone with no `.lake` directory.
 5. Run `scripts/strict_verify.sh` or the GitHub Actions workflow.
-6. Preserve `verification-output/v1.2.0/`, the final commit SHA, tool hashes
-   and archive SHA-256 with the release.
+6. Run `scripts/finalize_v120_records.py` in that clean tree.  It validates the
+   successful run, records the verified source commit, copies the evidence to
+   `verification-records/v1.2.0/`, and regenerates `SHA256SUMS.txt`.
+7. Review and commit only the new verification records and checksum manifest;
+   do not alter the Lean source between the verified commit and this evidence
+   commit.
+8. Preserve the release tag, tool hashes, GitHub Actions run and archive
+   SHA-256 with the release.

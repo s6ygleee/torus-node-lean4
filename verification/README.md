@@ -34,3 +34,9 @@ CI entry point describe the same verification surface.
 `scripts/check_public_tree.py` rejects private development traces, private
 absolute paths, forbidden raster metadata chunks and nonstandard PNG chunks
 from the tracked public tree.
+
+After a successful clean run, `scripts/finalize_v120_records.py` validates the
+PASS-only summary and required evidence, records the exact verified source
+commit, copies the immutable files to `verification-records/v1.2.0/`, and
+regenerates the repository SHA-256 manifest.  The evidence-preservation commit
+must not modify the verified Lean source.
