@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import argparse
 from pathlib import Path
 import subprocess
 
@@ -53,7 +54,7 @@ def candidate_paths() -> list[Path]:
     return list(ROOT.rglob("*"))
 
 
-def main() -> None:
+def rendered_manifest() -> str:
     paths = sorted(
         (path for path in candidate_paths() if included(path)),
         key=lambda path: path.relative_to(ROOT).as_posix(),
@@ -61,8 +62,21 @@ def main() -> None:
     lines = [
         f"{digest(path)}  {path.relative_to(ROOT).as_posix()}" for path in paths
     ]
-    OUTPUT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
-    print(f"wrote {OUTPUT.name}: {len(paths)} files")
+    return "\n".join(lines) + "\n"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    rendered = rendered_manifest()
+    if args.check:
+        if not OUTPUT.exists() or OUTPUT.read_text(encoding="utf-8") != rendered:
+            raise SystemExit("SHA256SUMS.txt is missing or stale")
+        print("SHA256SUMS.txt is current")
+        return
+    OUTPUT.write_text(rendered, encoding="utf-8", newline="\n")
+    print(f"wrote {OUTPUT.name}: {len(rendered.splitlines())} files")
 
 
 if __name__ == "__main__":

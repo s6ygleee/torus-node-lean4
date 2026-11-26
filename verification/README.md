@@ -1,0 +1,29 @@
+# Torus-Node v1.2.0 verification framework
+
+This directory defines the verification gates for the PRD v2 formalisation.
+The framework is prepared before the manuscript is frozen; generated records
+and pass/fail claims are produced only after the final PRD v2 statement table
+has been synchronised.
+
+The trusted statement surface is `lean/Challenge.lean`.  Its seven deliberate
+proof holes are filled by declarations in `lean/Solution.lean` and compared by
+Lean 4.36 Comparator.  The complete paper mapping remains broader than those
+seven advertised statements: `scripts/sync_paper_lean_map.py` reads
+`report/STATEMENT_DECLARATION_TABLE.md`, writes the tracked TSV/JSON snapshot,
+and generates Lean files containing `#check` and `#print axioms` commands for
+every mapped declaration.
+
+Strict verification is fail-closed.  It requires:
+
+1. the pinned Lean 4.36.0 and Mathlib revisions;
+2. a clean Lake build;
+3. no placeholder outside `Challenge.lean`;
+4. complete paper-to-Lean lookup checks;
+5. the permitted-axiom policy;
+6. Comparator statement equality;
+7. Lean paranoid, nanoda, con-leche and lean4lean replay;
+8. recorded tool versions, logs, manifest and SHA-256 values.
+
+Run `scripts/strict_verify.sh` only after the PRD v2 source freeze.  Until that
+run succeeds, v1.2.0 is a development framework and must not be described as a
+completed independent re-verification.

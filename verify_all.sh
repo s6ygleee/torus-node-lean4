@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-exec "$ROOT/scripts/verify_public.sh" "$@"
+exec "$ROOT/scripts/strict_verify.sh" "$@"

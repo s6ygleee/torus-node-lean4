@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TorusNodeChallenge.oneStepSupport_card",
+    "TorusNodeChallenge.finiteGram_nonnegative",
+    "TorusNodeChallenge.plaquette_gauge_covariant",
+    "TorusNodeChallenge.photon_massless",
+    "TorusNodeChallenge.charged_weak_mass",
+    "TorusNodeChallenge.hypercharge_cubic_anomaly",
+    "TorusNodeChallenge.finite_coercivity_margin"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "Lean paranoid": ["leanchecker-paranoid", "--silent", "--from-export"],
+    "nanoda": ["nanoda_bin"]
+  }
+}

@@ -4,6 +4,10 @@ The public archive is identified by the Git commit and tag created when this
 tree is sealed, the SHA-256 manifest stored in `SHA256SUMS.txt`, and the DOI
 minted by Zenodo for the deposited release.
 
+For v1.2.0 the tag, final commit, PRD v2 PDF hashes, archive digest and Zenodo
+version DOI are pending the manuscript freeze and strict verification. No
+placeholder value is treated as release evidence.
+
 The ZIP digest is kept in a detached sidecar because putting it inside the ZIP
 would create a circular hash. The in-archive manifest covers every payload
 file and is regenerated after the final build.

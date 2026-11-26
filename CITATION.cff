@@ -5,9 +5,7 @@ type: software
 authors:
   - family-names: "Lee"
     given-names: "Youngik (Tom)"
-version: "1.1.0"
-doi: "10.5281/zenodo.24229820"
-date-released: "2026-11-14"
+version: "1.2.0"
 license: MIT
 repository-code: "https://github.com/s6ygleee/torus-node-lean4"
 url: "https://github.com/s6ygleee/torus-node-lean4"
@@ -16,6 +14,8 @@ abstract: >-
   fixed outputs, and interval fixtures for the torus-node model. The
   continuum interfaces remain conditional on the premises stated in the
   paper.
+  This metadata describes the v1.2.0 development tree; its release DOI and
+  release date are added only after the strict verification record is sealed.
 keywords:
   - Lean 4
   - formal verification

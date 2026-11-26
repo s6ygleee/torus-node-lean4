@@ -1,5 +1,11 @@
 # Torus-node Lean 4 verification and reproducibility archive
 
+> **v1.2.0 development branch.** This tree is being prepared against the PRD
+> v2 statement map on Lean 4.36.0. The framework is present, but the clean
+> build, Comparator run and independent-kernel records are intentionally
+> deferred until the manuscript is frozen. The latest completed public
+> release remains v1.1.0.
+
 This repository contains the Lean 4 formalisation and the numerical material
 needed to reproduce the finite calculations associated with the torus-node
 model. The English manuscript is distributed separately as an arXiv source
@@ -36,8 +42,12 @@ records; a later release does not overwrite an earlier one.
 
 ## Reproduction
 
-The formalisation uses Lean `v4.32.1` and the pinned Mathlib revision in
-`lake-manifest.json`.
+The v1.2.0 development framework targets Lean `v4.36.0` and Mathlib tag
+`v4.36.0` (commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`). The
+`lake-manifest.json` file must be regenerated with
+`scripts/prepare_v120_freeze.sh` after the PRD v2 source freeze; until then it
+is the preserved v1.1.0 baseline manifest and strict verification will fail
+closed.
 
 ```text
 lake build -K jobs=1
@@ -65,14 +75,13 @@ run separately using the commands in that file.
 Each directory in `certificates/` states its reproduction command in its
 `README.md`; the programs run with Python and python-flint or with Node.js.
 
-`verify_all.sh` runs the bounded Lean build and checks that no unfinished
-declarations are present.  When a pinned nanoda installation is supplied
-through `NANODA_TOOLS_DIR` or an explicit `NANODA_VERIFY_CMD`, it also runs an
-independent kernel replay: each module is exported with lean4export and
-checked by nanoda (pinned commits and binary hashes in
-`tools/nanoda-lock.json`).  For this release the replay reports no
-type-checker errors for every module; the build, placeholder and nanoda
-records are in `verification-records/v1.1.0/`.
+For v1.2.0, `verify_all.sh` invokes fail-closed strict verification. It checks
+the complete PRD v2 declaration map, runs the axiom policy, compares the
+Mathlib-only `Challenge.lean` statements with `Solution.lean`, and requires
+Lean paranoid, nanoda, con-leche, con-ron and lean4lean to accept the exported
+solution. Missing checkers are failures rather than skips. The completed
+v1.1.0 records remain in `verification-records/v1.1.0/`; they are not evidence
+that the v1.2.0 migration has passed.
 
 ## Evidence scope
 

@@ -1,0 +1,15 @@
+{
+  "release": "v1.2.0",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "forbidden_axioms": [
+    "sorryAx",
+    "Lean.trustCompiler",
+    "Lean.ofReduceBool",
+    "Lean.ofReduceNat"
+  ],
+  "policy": "Every mapped declaration must be reported. Any axiom outside permitted_axioms is a hard failure."
+}

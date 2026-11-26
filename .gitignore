@@ -2,6 +2,7 @@
 report/*.txt
 report/*.json
 verification-output/
+verification/generated/
 reproduced/
 .lake/
 __pycache__/
