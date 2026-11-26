@@ -18,6 +18,10 @@ clean clone after the manuscript freeze.
 | GitHub Actions | Clean, uncached Linux workflow prepared | Successful push/PR workflow on the frozen commit |
 | con-leche and lean4lean | Required through Lean 4.36 `--paranoid` mode | Successful reports for con-leche, con-ron and lean4lean |
 
+The preserved v1.1.0 crosswalk also has a derived, deterministic visual index
+under `visualization/v1.1.0/`.  It is documentation of the earlier release and
+is not counted as v1.2.0 verification evidence.
+
 ## Freeze procedure
 
 1. Finish the PRD v2 manuscript and update

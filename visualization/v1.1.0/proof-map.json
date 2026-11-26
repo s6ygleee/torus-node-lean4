@@ -1,0 +1,1509 @@
+{
+  "release": "v1.1.0",
+  "source": "report/STATEMENT_DECLARATION_TABLE.md",
+  "source_sha256": "9d3b70581547041c02b2301bbe020b5984f064b9bbfac829acbb714df4a3832b",
+  "interpretation": "Recorded correspondence; not a substitute for kernel checking.",
+  "statements": [
+    {
+      "number": "II.1",
+      "section": "II",
+      "kind": "Definition",
+      "title": "Torus node",
+      "declarations": [
+        "TorusModel.Node"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "21"
+    },
+    {
+      "number": "1",
+      "section": "H",
+      "kind": "Hypothesis",
+      "title": "Photon masslessness for the Wilson action",
+      "declarations": [],
+      "formalisation": "hypothesis (not formalised)",
+      "status": "hypothesis",
+      "page": "23"
+    },
+    {
+      "number": "2",
+      "section": "H",
+      "kind": "Hypothesis",
+      "title": "Electroweak gap at fixed background",
+      "declarations": [],
+      "formalisation": "hypothesis (not formalised)",
+      "status": "hypothesis",
+      "page": "23"
+    },
+    {
+      "number": "3",
+      "section": "H",
+      "kind": "Hypothesis",
+      "title": "Yang--Mills mass gap",
+      "declarations": [],
+      "formalisation": "hypothesis (not formalised)",
+      "status": "hypothesis",
+      "page": "24"
+    },
+    {
+      "number": "4",
+      "section": "H",
+      "kind": "Hypothesis",
+      "title": "Averaged reflection positivity",
+      "declarations": [],
+      "formalisation": "hypothesis (not formalised)",
+      "status": "hypothesis",
+      "page": "24"
+    },
+    {
+      "number": "III.1",
+      "section": "III",
+      "kind": "Definition",
+      "title": "Source configuration",
+      "declarations": [
+        "TorusModel.Poisson.finitePoissonMeasure",
+        "TorusModel.Poisson.finitePoisson_coordinates_independent",
+        "TorusModel.Poisson.finitePoisson_coordinate_hasLaw",
+        "TorusModel.Poisson.finitePoisson_two_count_sum_hasLaw"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "29"
+    },
+    {
+      "number": "III.2",
+      "section": "III",
+      "kind": "Proposition",
+      "title": "Poisson law from void probabilities",
+      "declarations": [
+        "TorusModel.Poisson.FiniteRenyi.eq_of_voidMass_eq"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "29"
+    },
+    {
+      "number": "III.3",
+      "section": "III",
+      "kind": "Lemma",
+      "title": "Mapping theorem",
+      "declarations": [
+        "TorusModel.Poisson.IsPoissonCountProcess.map",
+        "TorusModel.Poisson.IsPoissonCountProcess.count_singleton_ae_eq_zero"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "30"
+    },
+    {
+      "number": "III.4",
+      "section": "III",
+      "kind": "Lemma",
+      "title": "Spatial independence",
+      "declarations": [
+        "TorusModel.Poisson.IsPoissonCountProcess.indepFun_count_of_disjoint"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "31"
+    },
+    {
+      "number": "III.5",
+      "section": "III",
+      "kind": "Definition",
+      "title": "Global data coordinates and the $D_4$ chart",
+      "declarations": [
+        "TorusModel.d4ChartCoordinates"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "32"
+    },
+    {
+      "number": "III.6",
+      "section": "III",
+      "kind": "Proposition",
+      "title": "Compatibility of area and $D_4$ valuations",
+      "declarations": [
+        "TorusModel.D4.d4_chart_compatibility_full"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "32"
+    },
+    {
+      "number": "III.7",
+      "section": "III",
+      "kind": "Definition",
+      "title": "Determinant valuation and source weight",
+      "declarations": [
+        "TorusModel.D4.source_weight_definition_exact"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "33"
+    },
+    {
+      "number": "III.9",
+      "section": "III",
+      "kind": "Proposition",
+      "title": "Sector split of the moves",
+      "declarations": [
+        "TorusModel.D4.sector_split_algebraic_exact"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "34"
+    },
+    {
+      "number": "III.10",
+      "section": "III",
+      "kind": "Corollary",
+      "title": "A distinguished axis",
+      "declarations": [
+        "TorusModel.beta_one_exact"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "35"
+    },
+    {
+      "number": "III.12",
+      "section": "III",
+      "kind": "Theorem",
+      "title": "The unrestricted kernel does not define a source",
+      "declarations": [
+        "TorusModel.SourceNoGo.source_no_go",
+        "TorusModel.SourceNoGo.not_summable_of_tendsto_one",
+        "TorusModel.SourceNoGo.inverse_weight_ratio_two",
+        "TorusModel.SourceNoGo.scalar_transport_commutes",
+        "TorusModel.SourceNoGo.distinct_dirac_state_measures"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "36"
+    },
+    {
+      "number": "III.13",
+      "section": "III",
+      "kind": "Proposition",
+      "title": "Simultaneous finite retention",
+      "declarations": [
+        "TorusModel.simultaneous_finite_retention"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "38"
+    },
+    {
+      "number": "III.14",
+      "section": "III",
+      "kind": "Definition",
+      "title": "Finite source and probability law",
+      "declarations": [
+        "TorusModel.canonicalOneStepSupport",
+        "TorusModel.canonicalOneStepSupport_card"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "41"
+    },
+    {
+      "number": "III.15",
+      "section": "III",
+      "kind": "Definition",
+      "title": "Fields, state--field map and fixed input data",
+      "declarations": [
+        "TorusModel.pinnedClockSpace"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "42"
+    },
+    {
+      "number": "III.16",
+      "section": "III",
+      "kind": "Definition",
+      "title": "Action, reference measure and reflection",
+      "declarations": [
+        "TorusModel.finite_product_gaussian_integrable",
+        "TorusModel.sourceMoveOperator_right_commutes"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "42"
+    },
+    {
+      "number": "III.17",
+      "section": "III",
+      "kind": "Proposition",
+      "title": "Well-defined finite model",
+      "declarations": [
+        "TorusModel.finite_product_gaussian_integrable",
+        "TorusModel.canonicalOneStepSupport_card",
+        "TorusModel.pinnedClockSpace_sum_zero",
+        "TorusModel.sourceMoveOperator_right_commutes"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "47"
+    },
+    {
+      "number": "III.18",
+      "section": "III",
+      "kind": "Lemma",
+      "title": "Non-amplification after positive history blocking",
+      "declarations": [
+        "TorusModel.history_ratio_nonamplification_iterate",
+        "TorusModel.history_ratio_nonamplification"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "48"
+    },
+    {
+      "number": "III.19",
+      "section": "III",
+      "kind": "Proposition",
+      "title": "Uniform second moment of clock increments",
+      "declarations": [
+        "TorusModel.clock_increment_bound"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "49"
+    },
+    {
+      "number": "III.20",
+      "section": "III",
+      "kind": "Theorem",
+      "title": "Continuum topology of the centred clock fluctuation",
+      "declarations": [
+        "TorusModel.clock_continuum_energy_nonuniform"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "50"
+    },
+    {
+      "number": "IV.1",
+      "section": "IV",
+      "kind": "Theorem",
+      "title": "Dimension of the marked cover",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "51"
+    },
+    {
+      "number": "IV.2",
+      "section": "IV",
+      "kind": "Corollary",
+      "title": "The modular quotient is an orbifold",
+      "declarations": [
+        "TorusModel.Node.modularTransform_one",
+        "TorusModel.Node.modularTransform_mul",
+        "TorusModel.Node.modularTransform_modulus_im_pos"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "52"
+    },
+    {
+      "number": "IV.3",
+      "section": "IV",
+      "kind": "Theorem",
+      "title": "Time axis and arrow of time",
+      "declarations": [
+        "TorusModel.beta_one_exact"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "53"
+    },
+    {
+      "number": "IV.4",
+      "section": "IV",
+      "kind": "Lemma",
+      "title": "Locality of the $D_4$ moves",
+      "declarations": [
+        "TorusModel.D4_layers_exact"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "53"
+    },
+    {
+      "number": "IV.5",
+      "section": "IV",
+      "kind": "Theorem",
+      "title": "Reflection positivity of the finite certification lattice",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "54"
+    },
+    {
+      "number": "IV.7",
+      "section": "IV",
+      "kind": "Theorem",
+      "title": "Signature",
+      "declarations": [
+        "TorusModel.lorentz_signature"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "55"
+    },
+    {
+      "number": "IV.8",
+      "section": "IV",
+      "kind": "Theorem",
+      "title": "Annealed reflection positivity",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "56"
+    },
+    {
+      "number": "IV.9",
+      "section": "IV",
+      "kind": "Proposition",
+      "title": "Common light cone",
+      "declarations": [
+        "TorusModel.common_lightcone"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "56"
+    },
+    {
+      "number": "IV.10",
+      "section": "IV",
+      "kind": "Lemma",
+      "title": "Quartic term of the $D_4$ dispersion",
+      "declarations": [
+        "TorusModel.D4.d4_cosine_quartic_term_exact",
+        "TorusModel.D4.quartic_formula",
+        "TorusModel.D4.d4_cosine_taylor_quartic_link"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "57"
+    },
+    {
+      "number": "IV.11",
+      "section": "IV",
+      "kind": "Theorem",
+      "title": "Euclidean invariance of the Poisson average",
+      "declarations": [
+        "TorusModel.poisson_lorentz"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "58"
+    },
+    {
+      "number": "V.1",
+      "section": "V",
+      "kind": "Theorem",
+      "title": "Relational diffeomorphism invariance",
+      "declarations": [
+        "TorusModel.relational_diff_actions"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "60"
+    },
+    {
+      "number": "V.2",
+      "section": "V",
+      "kind": "Corollary",
+      "title": "No graviton mass",
+      "declarations": [
+        "TorusModel.no_mass_from_shift_invariance"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "61"
+    },
+    {
+      "number": "V.3",
+      "section": "V",
+      "kind": "Corollary",
+      "title": "Local quadratic form of the Poisson ensemble",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "61"
+    },
+    {
+      "number": "V.5",
+      "section": "V",
+      "kind": "Theorem",
+      "title": "Unimodular Einstein gravity at low energy",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "62"
+    },
+    {
+      "number": "V.7",
+      "section": "V",
+      "kind": "Proposition",
+      "title": "No massless composite spin-2 in the minimal model",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "63"
+    },
+    {
+      "number": "V.8",
+      "section": "V",
+      "kind": "Proposition",
+      "title": "Gravity--gauge relation; finite numerical evaluation",
+      "declarations": [
+        "TorusModel.gravity_gauge_catalogue_cube",
+        "TorusModel.gravity_induced_scale_square"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "64"
+    },
+    {
+      "number": "V.10",
+      "section": "V",
+      "kind": "Proposition",
+      "title": "Black-hole entropy; spectral-regularisation input",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "65"
+    },
+    {
+      "number": "V.13",
+      "section": "V",
+      "kind": "Theorem",
+      "title": "Dynamical unimodular gravity",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "66"
+    },
+    {
+      "number": "V.14",
+      "section": "V",
+      "kind": "Proposition",
+      "title": "Reflection positivity of the relational gravitational measure",
+      "declarations": [
+        "TorusModel.reflection_gram_kernel_posSemidef"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "69"
+    },
+    {
+      "number": "V.15",
+      "section": "V",
+      "kind": "Proposition",
+      "title": "Integer volume removes the singularity ambiguity",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "69"
+    },
+    {
+      "number": "VI.1",
+      "section": "VI",
+      "kind": "Definition",
+      "title": "Source move operator",
+      "declarations": [
+        "TorusModel.sourceMoveOperator"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "73"
+    },
+    {
+      "number": "VI.2",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Spectrum and equivariance of the move operator",
+      "declarations": [
+        "TorusModel.sourceMoveOperator_right_commutes",
+        "TorusModel.sourceMoveOperator_smul",
+        "TorusModel.sourceMoveOperator_sum"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "73"
+    },
+    {
+      "number": "VI.4",
+      "section": "VI",
+      "kind": "Theorem",
+      "title": "Gauge group",
+      "declarations": [
+        "TorusModel.sourceMoveOperator_right_commutes"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "75"
+    },
+    {
+      "number": "VI.6",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Minimal local right controls; exact finite calculation",
+      "declarations": [
+        "TorusModel.connected_local_support_unique"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "77"
+    },
+    {
+      "number": "VI.7",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Covariant source-derived polar links",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "78"
+    },
+    {
+      "number": "VI.8",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Classical scaling of the polar links",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "79"
+    },
+    {
+      "number": "VI.9",
+      "section": "VI",
+      "kind": "Definition",
+      "title": "Torus wave law",
+      "declarations": [
+        "TorusModel.wave_law"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "80"
+    },
+    {
+      "number": "VI.10",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Uniform area-bath coupling",
+      "declarations": [
+        "TorusModel.wave_law_area_bath_coupling",
+        "TorusModel.wave_law_area_scaling",
+        "TorusModel.waveLog_eq_log_wave_law",
+        "TorusModel.waveLog_x_deriv",
+        "TorusModel.waveLog_y_deriv",
+        "TorusModel.waveLog_log_area_deriv",
+        "TorusModel.waveLog_log_y_deriv"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "81"
+    },
+    {
+      "number": "VI.11",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Contraction of the finite spatial-move renormalisation; computer-assisted",
+      "declarations": [
+        "TorusModel.history_RG_contraction"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "81"
+    },
+    {
+      "number": "VI.12",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Leakage of the full append-word operator",
+      "declarations": [
+        "TorusModel.appendBlock_gram",
+        "TorusModel.appendBlock_ne_zero"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "82"
+    },
+    {
+      "number": "VI.13",
+      "section": "VI",
+      "kind": "Theorem",
+      "title": "Exact reduced history marginal for all-pair memory",
+      "declarations": [
+        "TorusModel.allpair_history_marginal_scalar",
+        "TorusModel.allpair_prefix_energy_perm_invariant"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "83"
+    },
+    {
+      "number": "VI.14",
+      "section": "VI",
+      "kind": "Theorem",
+      "title": "Physical-time lift",
+      "declarations": [
+        "TorusModel.physical_time_lift"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "84"
+    },
+    {
+      "number": "VI.15",
+      "section": "VI",
+      "kind": "Theorem",
+      "title": "Closed-walk expansion of the induced measure",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "85"
+    },
+    {
+      "number": "VI.16",
+      "section": "VI",
+      "kind": "Lemma",
+      "title": "Exponential decay of matter propagators",
+      "declarations": [
+        "TorusModel.geometric_walk_tail"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "86"
+    },
+    {
+      "number": "VI.18",
+      "section": "VI",
+      "kind": "Theorem",
+      "title": "Chirality, charges and anomalies",
+      "declarations": [
+        "TorusModel.anomaly_traces_three_generations",
+        "TorusModel.charge_quantization"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "87"
+    },
+    {
+      "number": "VI.20",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Vacuum catalogue; exhaustive computation",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "89"
+    },
+    {
+      "number": "VI.21",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Minimal history-line realisation of hypercharge",
+      "declarations": [
+        "TorusModel.hyperchargeConditions_iff",
+        "TorusModel.hypercharge_normalised",
+        "TorusModel.hypercharge_cubic_anomaly",
+        "TorusModel.centre_charges_insufficient",
+        "TorusModel.mixedAnomalyMap_ker",
+        "TorusModel.greenSchwarz_massless_iff"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "90"
+    },
+    {
+      "number": "VI.22",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "No extra massless $U(1)$; computer-assisted",
+      "declarations": [
+        "TorusModel.no_extra_U1"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "92"
+    },
+    {
+      "number": "VI.23",
+      "section": "VI",
+      "kind": "Theorem",
+      "title": "Coupling values are not fixed",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "93"
+    },
+    {
+      "number": "VI.24",
+      "section": "VI",
+      "kind": "Proposition",
+      "title": "Failure of the reverse derivation in the declared catalogue",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "93"
+    },
+    {
+      "number": "VII.1",
+      "section": "VII",
+      "kind": "Proposition",
+      "title": "Helical pair",
+      "declarations": [
+        "TorusModel.helical_equal_frequency",
+        "TorusModel.helical_square_equilibrium"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "95"
+    },
+    {
+      "number": "VII.2",
+      "section": "VII",
+      "kind": "Proposition",
+      "title": "Resonance makes spatial-move retention exact",
+      "declarations": [
+        "TorusModel.left_class_sum_right_commutes",
+        "TorusModel.resonance_blocking_defect_zero"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "96"
+    },
+    {
+      "number": "VII.4",
+      "section": "VII",
+      "kind": "Proposition",
+      "title": "Stability of the wave--geometry Hamiltonian",
+      "declarations": [
+        "TorusModel.wave_shape_lower_bound",
+        "TorusModel.wave_shape_eq_two_iff"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "97"
+    },
+    {
+      "number": "VII.6",
+      "section": "VII",
+      "kind": "Proposition",
+      "title": "Properties of the wave--rotor Hamiltonian",
+      "declarations": [
+        "TorusModel.rotor_pair_weight_pos"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "98"
+    },
+    {
+      "number": "VIII.1",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "Uniqueness of the Maxwell form",
+      "declarations": [
+        "TorusModel.D4.diagonalQuadratic4_perm_isotropic_explicit"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "104"
+    },
+    {
+      "number": "VIII.3",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "No confinement of the Villain $U(1)$; computer-assisted",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "105"
+    },
+    {
+      "number": "VIII.4",
+      "section": "VIII",
+      "kind": "Lemma",
+      "title": "Gauss-law lemma",
+      "declarations": [
+        "TorusModel.GaussLaw.massless_of_lower_bound",
+        "TorusModel.GaussLaw.range_inclusion_contradiction",
+        "TorusModel.GaussLaw.continuous_fourier",
+        "TorusModel.GaussLaw.summable_fourierTerm"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "106"
+    },
+    {
+      "number": "VIII.5",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "Villain photon; computer-assisted",
+      "declarations": [
+        "TorusModel.GaussLaw.villain_massless"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "108"
+    },
+    {
+      "number": "VIII.6",
+      "section": "VIII",
+      "kind": "Lemma",
+      "title": "Hartman--Watson mixture",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "108"
+    },
+    {
+      "number": "VIII.7",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "Continuous Wilson photon",
+      "declarations": [
+        "TorusModel.continuous_wilson_photon_variance_pos"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "109"
+    },
+    {
+      "number": "VIII.9",
+      "section": "VIII",
+      "kind": "Lemma",
+      "title": "Rank-one defect",
+      "declarations": [
+        "TorusModel.RankOneDefect.rank_one_energy_update"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "110"
+    },
+    {
+      "number": "VIII.10",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "Poisson Gaussian photon",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "111"
+    },
+    {
+      "number": "VIII.12",
+      "section": "VIII",
+      "kind": "Lemma",
+      "title": "Holonomies of holes decouple",
+      "declarations": [
+        "TorusModel.HoleHolonomy.weight_invariant",
+        "TorusModel.HoleHolonomy.rational_kernel_subtorus_closed",
+        "TorusModel.HoleHolonomy.curvature_observable_indep",
+        "TorusModel.HoleHolonomy.product_measure_expectation_of_first",
+        "TorusModel.HoleHolonomy.product_measure_expectation_of_second"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "113"
+    },
+    {
+      "number": "VIII.13",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "Cell formula",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "113"
+    },
+    {
+      "number": "VIII.14",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "Isotropy",
+      "declarations": [
+        "TorusModel.Isotropy.isotropic_positive_of_poisson_symmetry",
+        "TorusModel.Isotropy.scalar_of_invariant",
+        "TorusModel.Isotropy.isotropic_positive_of_concrete_invariant"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "114"
+    },
+    {
+      "number": "VIII.15",
+      "section": "VIII",
+      "kind": "Theorem",
+      "title": "Per-sample lower bound",
+      "declarations": [
+        "TorusModel.per_sample_lower_bound"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "114"
+    },
+    {
+      "number": "VIII.16",
+      "section": "VIII",
+      "kind": "Proposition",
+      "title": "Finite character-flux comparison",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "116"
+    },
+    {
+      "number": "VIII.17",
+      "section": "VIII",
+      "kind": "Proposition",
+      "title": "Periodic transverse projector",
+      "declarations": [
+        "TorusModel.transverseProjector_eq",
+        "TorusModel.transverseProjector_of_symmetricProjection",
+        "TorusModel.transverse_covariance_no_longitudinal"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "118"
+    },
+    {
+      "number": "VIII.18",
+      "section": "VIII",
+      "kind": "Lemma",
+      "title": "Periodic transverse-rank formula",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "118"
+    },
+    {
+      "number": "IX.1",
+      "section": "IX",
+      "kind": "Proposition",
+      "title": "Rank obstruction and compensated cycle completion",
+      "declarations": [
+        "TorusModel.mixedCarrier_rank_le_one"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "124"
+    },
+    {
+      "number": "IX.2",
+      "section": "IX",
+      "kind": "Theorem",
+      "title": "Structure of partial breaking",
+      "declarations": [
+        "TorusModel.ElectroweakBreaking.stabilizer_iff",
+        "TorusModel.ElectroweakBreaking.W_mass",
+        "TorusModel.ElectroweakBreaking.Z_mass",
+        "TorusModel.ElectroweakBreaking.photon_massless",
+        "TorusModel.ElectroweakBreaking.massForm_eq_zero_iff"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "126"
+    },
+    {
+      "number": "IX.3",
+      "section": "IX",
+      "kind": "Theorem",
+      "title": "Reflection positivity in the finite certification lattice",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "127"
+    },
+    {
+      "number": "IX.4",
+      "section": "IX",
+      "kind": "Theorem",
+      "title": "Gaussian level",
+      "declarations": [
+        "TorusModel.gaussian_gap_certificate",
+        "TorusModel.ElectroweakCovariance.FieldPerturbationBound.lower",
+        "TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_nonneg",
+        "TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_pos",
+        "TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_summable",
+        "TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_tsum_bound",
+        "TorusModel.ElectroweakCovariance.covariantLaplacianEnergy_nonneg",
+        "TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_summable"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "128"
+    },
+    {
+      "number": "IX.5",
+      "section": "IX",
+      "kind": "Theorem",
+      "title": "All orders of perturbation theory",
+      "declarations": [
+        "TorusModel.exponential_convolution_pointwise",
+        "TorusModel.finite_kernel_convolution_list"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "129"
+    },
+    {
+      "number": "IX.6",
+      "section": "IX",
+      "kind": "Theorem",
+      "title": "Uniqueness of the electroweak state",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "129"
+    },
+    {
+      "number": "IX.7",
+      "section": "IX",
+      "kind": "Proposition",
+      "title": "Reduction",
+      "declarations": [
+        "TorusModel.ew_scale_ratio_between",
+        "TorusModel.ew_block_two_steps_eq",
+        "TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_tsum_bound"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "130"
+    },
+    {
+      "number": "IX.9",
+      "section": "IX",
+      "kind": "Proposition",
+      "title": "Same-measure Ward and RP retention",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "132"
+    },
+    {
+      "number": "IX.12",
+      "section": "IX",
+      "kind": "Proposition",
+      "title": "Finite low-order data do not prove the analytic polymer bound",
+      "declarations": [
+        "TorusModel.finite_jet_no_uniform_bound"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "136"
+    },
+    {
+      "number": "IX.13",
+      "section": "IX",
+      "kind": "Lemma",
+      "title": "Exact scalar Gaussian quartic fluctuation",
+      "declarations": [
+        "TorusModel.gaussian_quartic_moments"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "136"
+    },
+    {
+      "number": "IX.14",
+      "section": "IX",
+      "kind": "Lemma",
+      "title": "Exact scalar Wilson remainder",
+      "declarations": [
+        "TorusModel.ElectroweakCovariance.wilson_moments_expanded"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "137"
+    },
+    {
+      "number": "IX.15",
+      "section": "IX",
+      "kind": "Proposition",
+      "title": "The unspecialised source does not determine the EW gap",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "138"
+    },
+    {
+      "number": "IX.20",
+      "section": "IX",
+      "kind": "Definition",
+      "title": "Higgs-stability condition",
+      "declarations": [
+        "TorusModel.higgsStabilityCondition"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "144"
+    },
+    {
+      "number": "IX.21",
+      "section": "IX",
+      "kind": "Proposition",
+      "title": "Fixed-input stability benchmarks; numerical",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "144"
+    },
+    {
+      "number": "X.1",
+      "section": "X",
+      "kind": "Theorem",
+      "title": "Structure of the strong sector",
+      "declarations": [
+        "TorusModel.su3_one_loop_six_flavours"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "147"
+    },
+    {
+      "number": "X.2",
+      "section": "X",
+      "kind": "Proposition",
+      "title": "The gap is the general Yang--Mills problem",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "149"
+    },
+    {
+      "number": "X.3",
+      "section": "X",
+      "kind": "Proposition",
+      "title": "Positive Wilson term on the source-derived finite links",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "149"
+    },
+    {
+      "number": "XI.2",
+      "section": "XI",
+      "kind": "Proposition",
+      "title": "Reflection positivity under the stated finite assumptions",
+      "declarations": [
+        "TorusModel.reflection_gram_kernel_posSemidef",
+        "TorusModel.hadamard_gram_kernel_posSemidef"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "155"
+    },
+    {
+      "number": "XI.3",
+      "section": "XI",
+      "kind": "Theorem",
+      "title": "K\\\"all\\'en--Lehmann marked-Poisson rotor reflection positivity",
+      "declarations": [
+        "TorusModel.rotor_gram_kernel_posSemidef"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "156"
+    },
+    {
+      "number": "XI.4",
+      "section": "XI",
+      "kind": "Corollary",
+      "title": "Local Gaussian-bath realisation",
+      "declarations": [
+        "TorusModel.FiniteCompletion.bath_memory_eq_gram"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "157"
+    },
+    {
+      "number": "XI.5",
+      "section": "XI",
+      "kind": "Theorem",
+      "title": "Infinite-volume RP for the explicit Wilson--Higgs representative",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "158"
+    },
+    {
+      "number": "XI.6",
+      "section": "XI",
+      "kind": "Theorem",
+      "title": "Reflection-positive source-derived link states",
+      "declarations": [
+        "TorusModel.OS.reflectionPositive_map",
+        "TorusModel.OS.compact_rp_sequence_has_rp_subsequence"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "158"
+    },
+    {
+      "number": "XII.1",
+      "section": "XII",
+      "kind": "Theorem",
+      "title": "Conditional source-to-continuum theorem",
+      "declarations": [
+        "TorusModel.OS.tight_rp_sequence_has_rp_subsequence",
+        "TorusModel.FiniteCompletion.remainder_summable"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "170"
+    },
+    {
+      "number": "XII.2",
+      "section": "XII",
+      "kind": "Proposition",
+      "title": "Same-source ordered-product link blocking",
+      "declarations": [
+        "TorusModel.linkBlock_covariant",
+        "TorusModel.linkBlock_assoc",
+        "TorusModel.linkBlock_unitary",
+        "TorusModel.linkBlock_law"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "181"
+    },
+    {
+      "number": "XII.3",
+      "section": "XII",
+      "kind": "Proposition",
+      "title": "All-volume Gibbs and reflection-positive state",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "183"
+    },
+    {
+      "number": "XII.4",
+      "section": "XII",
+      "kind": "Proposition",
+      "title": "Conditional Ward-transverse pole continuation",
+      "declarations": [
+        "TorusModel.ward_transverse_inverse",
+        "TorusModel.inverse_difference_bound",
+        "TorusModel.inverses_converge"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "184"
+    },
+    {
+      "number": "XII.5",
+      "section": "XII",
+      "kind": "Theorem",
+      "title": "Composite non-identifiability of the unrestricted raw data",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "188"
+    },
+    {
+      "number": "XIII.1",
+      "section": "XIII",
+      "kind": "Proposition",
+      "title": "Common physical block",
+      "declarations": [
+        "TorusModel.common_ir_physical_block_diagonal"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "197"
+    },
+    {
+      "number": "XIII.2",
+      "section": "XIII",
+      "kind": "Proposition",
+      "title": "Hecke cosets and the $D_4$ moves",
+      "declarations": [
+        "TorusModel.hecke_projective_line_counts"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "198"
+    },
+    {
+      "number": "XIII.3",
+      "section": "XIII",
+      "kind": "Proposition",
+      "title": "Gravitational normalisation in the projected coupled model",
+      "declarations": [
+        "TorusModel.induced_newton_log_sensitivity",
+        "TorusModel.constant_newton_log_sensitivity"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "199"
+    },
+    {
+      "number": "XVII.1",
+      "section": "XVII",
+      "kind": "Theorem",
+      "title": "Confinement from the vortex condition",
+      "declarations": [
+        "TorusModel.confinement_area_law",
+        "TorusModel.static_potential"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "232"
+    },
+    {
+      "number": "XVII.2",
+      "section": "XVII",
+      "kind": "Lemma",
+      "title": "The twist flows exactly",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "233"
+    },
+    {
+      "number": "XVII.3",
+      "section": "XVII",
+      "kind": "Lemma",
+      "title": "The bounds hold in every twist sector",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "234"
+    },
+    {
+      "number": "XVII.4",
+      "section": "XVII",
+      "kind": "Lemma",
+      "title": "Vortex free energy at the end of the flow",
+      "declarations": [
+        "TorusModel.vortex_terminal_bound"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "234"
+    },
+    {
+      "number": "A.1",
+      "section": "H",
+      "kind": "Lemma",
+      "title": "Vertex addition",
+      "declarations": [
+        "TorusModel.vertex_addition"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "249"
+    },
+    {
+      "number": "A.2",
+      "section": "H",
+      "kind": "Lemma",
+      "title": "Locality of births",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "250"
+    },
+    {
+      "number": "A.3",
+      "section": "H",
+      "kind": "Lemma",
+      "title": "Anchored dual",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "250"
+    },
+    {
+      "number": "A.4",
+      "section": "H",
+      "kind": "Lemma",
+      "title": "Stationary Weyl decomposition",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "251"
+    },
+    {
+      "number": "A.5",
+      "section": "H",
+      "kind": "Theorem",
+      "title": "Upper bound",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "252"
+    },
+    {
+      "number": "A.6",
+      "section": "H",
+      "kind": "Theorem",
+      "title": "High density; conditional quantitative estimate",
+      "declarations": [],
+      "formalisation": "no Lean counterpart",
+      "status": "other",
+      "page": "253"
+    },
+    {
+      "number": "E.1",
+      "section": "H",
+      "kind": "Proposition",
+      "title": "Minimal completion data",
+      "declarations": [
+        "TorusModel.minimalCompletionWitness_separates"
+      ],
+      "formalisation": "supporting lemmas or cited results",
+      "status": "supporting",
+      "page": "271"
+    },
+    {
+      "number": "E.2",
+      "section": "H",
+      "kind": "Proposition",
+      "title": "Summable finite Ward remainder",
+      "declarations": [
+        "TorusModel.ward_tail_norm"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "272"
+    },
+    {
+      "number": "E.3",
+      "section": "H",
+      "kind": "Proposition",
+      "title": "Combined finite gravity--Yang--Mills Ward remainder",
+      "declarations": [
+        "TorusModel.combined_ward_tail"
+      ],
+      "formalisation": "exact",
+      "status": "exact",
+      "page": "272"
+    },
+    {
+      "number": "E.4",
+      "section": "H",
+      "kind": "Theorem",
+      "title": "Periodic coexact compactness",
+      "declarations": [
+        "TorusModel.periodic_fourier_tail_bound"
+      ],
+      "formalisation": "finite or conditional core",
+      "status": "finite-core",
+      "page": "273"
+    }
+  ]
+}

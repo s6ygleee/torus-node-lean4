@@ -111,6 +111,15 @@ The subsequent classical plaquette scaling, exact hypercharge kernel and
 mixed-carrier representation boundary are recorded in
 `supplement/reproducibility/diagnostics/polar_link_hypercharge_higgs_boundary.md`.
 
+## v1.1.0 visual index
+
+The preserved v1.1.0 statement crosswalk and Lean import structure are
+available as a derived visual index in `visualization/v1.1.0/`.  The compact
+SVG is suitable for static documentation, while `index.html` provides a
+searchable statement-to-declaration view.  These files describe the release;
+they do not replace kernel verification or broaden a conditional physical
+claim.
+
 ## Citation
 
 Please cite the release you used by its version DOI (see Releases above);

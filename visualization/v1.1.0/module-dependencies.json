@@ -1,0 +1,378 @@
+{
+  "release": "v1.1.0",
+  "modules": {
+    "Challenge": [],
+    "PaperVerifier": [
+      "PaperVerifier.TorusModel.AdjacentRightControls",
+      "PaperVerifier.TorusModel.AllPairHistoryMarginal",
+      "PaperVerifier.TorusModel.AppendWordLeakage",
+      "PaperVerifier.TorusModel.CellFormula",
+      "PaperVerifier.TorusModel.ChargeConjugationBlocking",
+      "PaperVerifier.TorusModel.ClockIncrementBound",
+      "PaperVerifier.TorusModel.ClockRegularity",
+      "PaperVerifier.TorusModel.CombinedWardRemainder",
+      "PaperVerifier.TorusModel.CommonPhysicalBlock",
+      "PaperVerifier.TorusModel.ConfinementVortex",
+      "PaperVerifier.TorusModel.ContinuousWilsonPhoton",
+      "PaperVerifier.TorusModel.D4",
+      "PaperVerifier.TorusModel.D4ChartAreaUpdate",
+      "PaperVerifier.TorusModel.D4ChartCompatibility",
+      "PaperVerifier.TorusModel.D4Cosine",
+      "PaperVerifier.TorusModel.D4DispersionTaylor",
+      "PaperVerifier.TorusModel.D4Lightcone",
+      "PaperVerifier.TorusModel.D4MaxwellForm",
+      "PaperVerifier.TorusModel.D4Roots",
+      "PaperVerifier.TorusModel.D4SourceStatements",
+      "PaperVerifier.TorusModel.ElectroweakBreaking",
+      "PaperVerifier.TorusModel.ElectroweakCovariance",
+      "PaperVerifier.TorusModel.ElectroweakGlobalStabiliser",
+      "PaperVerifier.TorusModel.ElectroweakLie",
+      "PaperVerifier.TorusModel.ElectroweakMassRatios",
+      "PaperVerifier.TorusModel.ElectroweakPerturbativeKernel",
+      "PaperVerifier.TorusModel.ElectroweakReduction",
+      "PaperVerifier.TorusModel.FiniteCompletion",
+      "PaperVerifier.TorusModel.FiniteConfiguration",
+      "PaperVerifier.TorusModel.FiniteConvolution",
+      "PaperVerifier.TorusModel.FiniteGaussianPartition",
+      "PaperVerifier.TorusModel.FiniteGibbsModel",
+      "PaperVerifier.TorusModel.FinitePoisson",
+      "PaperVerifier.TorusModel.FiniteRenyi",
+      "PaperVerifier.TorusModel.FiniteSource",
+      "PaperVerifier.TorusModel.GaussLaw",
+      "PaperVerifier.TorusModel.GaussLawFourier",
+      "PaperVerifier.TorusModel.GeneralGibbsMeasure",
+      "PaperVerifier.TorusModel.GravitationalNormalisation",
+      "PaperVerifier.TorusModel.GravityGaugeBridge",
+      "PaperVerifier.TorusModel.GravityReflectionPositivity",
+      "PaperVerifier.TorusModel.HartmanWatsonMixture",
+      "PaperVerifier.TorusModel.HeckeD4Comparison",
+      "PaperVerifier.TorusModel.HelicalPair",
+      "PaperVerifier.TorusModel.HistoryBlockingRatio",
+      "PaperVerifier.TorusModel.HistoryRGContraction",
+      "PaperVerifier.TorusModel.HoleHolonomy",
+      "PaperVerifier.TorusModel.HoleHolonomyCompact",
+      "PaperVerifier.TorusModel.HoleHolonomyDisintegration",
+      "PaperVerifier.TorusModel.HoleHolonomySubtorus",
+      "PaperVerifier.TorusModel.HyperchargeRay",
+      "PaperVerifier.TorusModel.IntegerVolumeLaplacian",
+      "PaperVerifier.TorusModel.Integration",
+      "PaperVerifier.TorusModel.Isotropy",
+      "PaperVerifier.TorusModel.IsotropyConcrete",
+      "PaperVerifier.TorusModel.IsotropyPoisson",
+      "PaperVerifier.TorusModel.LinkBlocking",
+      "PaperVerifier.TorusModel.LorentzSignature",
+      "PaperVerifier.TorusModel.Matter",
+      "PaperVerifier.TorusModel.MatterPropagatorWalk",
+      "PaperVerifier.TorusModel.MatterStructural",
+      "PaperVerifier.TorusModel.MinimalCompletion",
+      "PaperVerifier.TorusModel.MixedCarrierRank",
+      "PaperVerifier.TorusModel.ModelDefinitions",
+      "PaperVerifier.TorusModel.NoExtraU1",
+      "PaperVerifier.TorusModel.NoGravitonMass",
+      "PaperVerifier.TorusModel.Node",
+      "PaperVerifier.TorusModel.PerSampleLowerBound",
+      "PaperVerifier.TorusModel.PeriodicCoexactCompactness",
+      "PaperVerifier.TorusModel.PoissonPointProcess",
+      "PaperVerifier.TorusModel.PolarLinkReflectionPositivity",
+      "PaperVerifier.TorusModel.ProkhorovOSLimit",
+      "PaperVerifier.TorusModel.RankOneDefect",
+      "PaperVerifier.TorusModel.ReflectionPositiveLimit",
+      "PaperVerifier.TorusModel.Resonance",
+      "PaperVerifier.TorusModel.SimultaneousRetention",
+      "PaperVerifier.TorusModel.SourceAxis",
+      "PaperVerifier.TorusModel.SourceGenerator",
+      "PaperVerifier.TorusModel.SourceIrreducible",
+      "PaperVerifier.TorusModel.SourceLayers",
+      "PaperVerifier.TorusModel.SourceMoments",
+      "PaperVerifier.TorusModel.SourceNoGo",
+      "PaperVerifier.TorusModel.SourceReflections",
+      "PaperVerifier.TorusModel.SourceWeight",
+      "PaperVerifier.TorusModel.StrongSector",
+      "PaperVerifier.TorusModel.TorusWaveDerivatives",
+      "PaperVerifier.TorusModel.TorusWaveLaw",
+      "PaperVerifier.TorusModel.TransverseProjector",
+      "PaperVerifier.TorusModel.VertexAdditionHomology",
+      "PaperVerifier.TorusModel.VortexTerminalBound",
+      "PaperVerifier.TorusModel.WardRemainder",
+      "PaperVerifier.TorusModel.WardTransversePole",
+      "PaperVerifier.TorusModel.WaveGeometryStability",
+      "PaperVerifier.TorusModel.WaveRotor"
+    ],
+    "PaperVerifier.Sections.Electromagnetism": [
+      "PaperVerifier.TorusModel.CellFormula",
+      "PaperVerifier.TorusModel.ContinuousWilsonPhoton",
+      "PaperVerifier.TorusModel.D4MaxwellForm",
+      "PaperVerifier.TorusModel.GaussLaw",
+      "PaperVerifier.TorusModel.GaussLawFourier",
+      "PaperVerifier.TorusModel.HartmanWatsonMixture",
+      "PaperVerifier.TorusModel.HoleHolonomy",
+      "PaperVerifier.TorusModel.HoleHolonomyCompact",
+      "PaperVerifier.TorusModel.HoleHolonomyDisintegration",
+      "PaperVerifier.TorusModel.HoleHolonomySubtorus",
+      "PaperVerifier.TorusModel.Isotropy",
+      "PaperVerifier.TorusModel.IsotropyConcrete",
+      "PaperVerifier.TorusModel.IsotropyPoisson",
+      "PaperVerifier.TorusModel.PerSampleLowerBound",
+      "PaperVerifier.TorusModel.PeriodicCoexactCompactness",
+      "PaperVerifier.TorusModel.RankOneDefect",
+      "PaperVerifier.TorusModel.TransverseProjector",
+      "PaperVerifier.TorusModel.WardTransversePole"
+    ],
+    "PaperVerifier.Sections.ElectroweakStrong": [
+      "PaperVerifier.TorusModel.ChargeConjugationBlocking",
+      "PaperVerifier.TorusModel.CombinedWardRemainder",
+      "PaperVerifier.TorusModel.CommonPhysicalBlock",
+      "PaperVerifier.TorusModel.ConfinementVortex",
+      "PaperVerifier.TorusModel.ElectroweakBreaking",
+      "PaperVerifier.TorusModel.ElectroweakCovariance",
+      "PaperVerifier.TorusModel.ElectroweakGlobalStabiliser",
+      "PaperVerifier.TorusModel.ElectroweakLie",
+      "PaperVerifier.TorusModel.ElectroweakMassRatios",
+      "PaperVerifier.TorusModel.ElectroweakPerturbativeKernel",
+      "PaperVerifier.TorusModel.ElectroweakReduction",
+      "PaperVerifier.TorusModel.FiniteConvolution",
+      "PaperVerifier.TorusModel.Integration",
+      "PaperVerifier.TorusModel.MixedCarrierRank",
+      "PaperVerifier.TorusModel.StrongSector",
+      "PaperVerifier.TorusModel.VortexTerminalBound",
+      "PaperVerifier.TorusModel.WardRemainder"
+    ],
+    "PaperVerifier.Sections.Gauge": [
+      "PaperVerifier.TorusModel.AdjacentRightControls",
+      "PaperVerifier.TorusModel.AllPairHistoryMarginal",
+      "PaperVerifier.TorusModel.AppendWordLeakage",
+      "PaperVerifier.TorusModel.HelicalPair",
+      "PaperVerifier.TorusModel.HistoryRGContraction",
+      "PaperVerifier.TorusModel.HyperchargeRay",
+      "PaperVerifier.TorusModel.LinkBlocking",
+      "PaperVerifier.TorusModel.Matter",
+      "PaperVerifier.TorusModel.MatterPropagatorWalk",
+      "PaperVerifier.TorusModel.MatterStructural",
+      "PaperVerifier.TorusModel.NoExtraU1",
+      "PaperVerifier.TorusModel.PolarLinkReflectionPositivity",
+      "PaperVerifier.TorusModel.Resonance",
+      "PaperVerifier.TorusModel.TorusWaveDerivatives",
+      "PaperVerifier.TorusModel.TorusWaveLaw",
+      "PaperVerifier.TorusModel.WaveGeometryStability",
+      "PaperVerifier.TorusModel.WaveRotor"
+    ],
+    "PaperVerifier.Sections.Gravity": [
+      "PaperVerifier.TorusModel.GravitationalNormalisation",
+      "PaperVerifier.TorusModel.GravityGaugeBridge",
+      "PaperVerifier.TorusModel.GravityReflectionPositivity",
+      "PaperVerifier.TorusModel.IntegerVolumeLaplacian",
+      "PaperVerifier.TorusModel.NoGravitonMass",
+      "PaperVerifier.TorusModel.VertexAdditionHomology"
+    ],
+    "PaperVerifier.Sections.Source": [
+      "PaperVerifier.TorusModel.ClockIncrementBound",
+      "PaperVerifier.TorusModel.ClockRegularity",
+      "PaperVerifier.TorusModel.D4",
+      "PaperVerifier.TorusModel.D4ChartAreaUpdate",
+      "PaperVerifier.TorusModel.D4ChartCompatibility",
+      "PaperVerifier.TorusModel.D4Roots",
+      "PaperVerifier.TorusModel.D4SourceStatements",
+      "PaperVerifier.TorusModel.FiniteCompletion",
+      "PaperVerifier.TorusModel.FiniteConfiguration",
+      "PaperVerifier.TorusModel.FiniteGaussianPartition",
+      "PaperVerifier.TorusModel.FiniteGibbsModel",
+      "PaperVerifier.TorusModel.FinitePoisson",
+      "PaperVerifier.TorusModel.FiniteRenyi",
+      "PaperVerifier.TorusModel.FiniteSource",
+      "PaperVerifier.TorusModel.GeneralGibbsMeasure",
+      "PaperVerifier.TorusModel.HeckeD4Comparison",
+      "PaperVerifier.TorusModel.HistoryBlockingRatio",
+      "PaperVerifier.TorusModel.MinimalCompletion",
+      "PaperVerifier.TorusModel.ModelDefinitions",
+      "PaperVerifier.TorusModel.Node",
+      "PaperVerifier.TorusModel.PoissonPointProcess",
+      "PaperVerifier.TorusModel.SimultaneousRetention",
+      "PaperVerifier.TorusModel.SourceAxis",
+      "PaperVerifier.TorusModel.SourceGenerator",
+      "PaperVerifier.TorusModel.SourceIrreducible",
+      "PaperVerifier.TorusModel.SourceLayers",
+      "PaperVerifier.TorusModel.SourceMoments",
+      "PaperVerifier.TorusModel.SourceNoGo",
+      "PaperVerifier.TorusModel.SourceReflections",
+      "PaperVerifier.TorusModel.SourceWeight"
+    ],
+    "PaperVerifier.Sections.Spacetime": [
+      "PaperVerifier.TorusModel.D4Cosine",
+      "PaperVerifier.TorusModel.D4DispersionTaylor",
+      "PaperVerifier.TorusModel.D4Lightcone",
+      "PaperVerifier.TorusModel.LorentzSignature",
+      "PaperVerifier.TorusModel.ProkhorovOSLimit",
+      "PaperVerifier.TorusModel.ReflectionPositiveLimit"
+    ],
+    "PaperVerifier.TorusModel.AdjacentRightControls": [],
+    "PaperVerifier.TorusModel.AllPairHistoryMarginal": [],
+    "PaperVerifier.TorusModel.AppendWordLeakage": [],
+    "PaperVerifier.TorusModel.CellFormula": [
+      "PaperVerifier.TorusModel.RankOneDefect"
+    ],
+    "PaperVerifier.TorusModel.ChargeConjugationBlocking": [],
+    "PaperVerifier.TorusModel.ClockIncrementBound": [],
+    "PaperVerifier.TorusModel.ClockRegularity": [],
+    "PaperVerifier.TorusModel.CombinedWardRemainder": [
+      "PaperVerifier.TorusModel.WardRemainder"
+    ],
+    "PaperVerifier.TorusModel.CommonPhysicalBlock": [],
+    "PaperVerifier.TorusModel.ConfinementVortex": [],
+    "PaperVerifier.TorusModel.ContinuousWilsonPhoton": [],
+    "PaperVerifier.TorusModel.D4": [],
+    "PaperVerifier.TorusModel.D4ChartAreaUpdate": [
+      "PaperVerifier.TorusModel.D4ChartCompatibility"
+    ],
+    "PaperVerifier.TorusModel.D4ChartCompatibility": [
+      "PaperVerifier.TorusModel.SourceWeight"
+    ],
+    "PaperVerifier.TorusModel.D4Cosine": [
+      "PaperVerifier.TorusModel.D4Roots"
+    ],
+    "PaperVerifier.TorusModel.D4DispersionTaylor": [
+      "PaperVerifier.TorusModel.D4Cosine"
+    ],
+    "PaperVerifier.TorusModel.D4Lightcone": [
+      "PaperVerifier.TorusModel.D4Roots"
+    ],
+    "PaperVerifier.TorusModel.D4MaxwellForm": [],
+    "PaperVerifier.TorusModel.D4Roots": [
+      "PaperVerifier.TorusModel.D4"
+    ],
+    "PaperVerifier.TorusModel.D4SourceStatements": [
+      "PaperVerifier.TorusModel.D4Cosine",
+      "PaperVerifier.TorusModel.D4Lightcone",
+      "PaperVerifier.TorusModel.SourceAxis",
+      "PaperVerifier.TorusModel.SourceIrreducible",
+      "PaperVerifier.TorusModel.SourceLayers",
+      "PaperVerifier.TorusModel.SourceWeight"
+    ],
+    "PaperVerifier.TorusModel.ElectroweakBreaking": [],
+    "PaperVerifier.TorusModel.ElectroweakCovariance": [],
+    "PaperVerifier.TorusModel.ElectroweakGlobalStabiliser": [],
+    "PaperVerifier.TorusModel.ElectroweakLie": [
+      "PaperVerifier.TorusModel.ElectroweakBreaking"
+    ],
+    "PaperVerifier.TorusModel.ElectroweakMassRatios": [
+      "PaperVerifier.TorusModel.ElectroweakBreaking"
+    ],
+    "PaperVerifier.TorusModel.ElectroweakPerturbativeKernel": [],
+    "PaperVerifier.TorusModel.ElectroweakReduction": [],
+    "PaperVerifier.TorusModel.FiniteCompletion": [],
+    "PaperVerifier.TorusModel.FiniteConfiguration": [
+      "PaperVerifier.TorusModel.PoissonPointProcess"
+    ],
+    "PaperVerifier.TorusModel.FiniteConvolution": [],
+    "PaperVerifier.TorusModel.FiniteGaussianPartition": [],
+    "PaperVerifier.TorusModel.FiniteGibbsModel": [],
+    "PaperVerifier.TorusModel.FinitePoisson": [
+      "PaperVerifier.TorusModel.IsotropyPoisson"
+    ],
+    "PaperVerifier.TorusModel.FiniteRenyi": [],
+    "PaperVerifier.TorusModel.FiniteSource": [],
+    "PaperVerifier.TorusModel.GaussLaw": [],
+    "PaperVerifier.TorusModel.GaussLawFourier": [],
+    "PaperVerifier.TorusModel.GeneralGibbsMeasure": [],
+    "PaperVerifier.TorusModel.GravitationalNormalisation": [],
+    "PaperVerifier.TorusModel.GravityGaugeBridge": [],
+    "PaperVerifier.TorusModel.GravityReflectionPositivity": [],
+    "PaperVerifier.TorusModel.HartmanWatsonMixture": [],
+    "PaperVerifier.TorusModel.HeckeD4Comparison": [],
+    "PaperVerifier.TorusModel.HelicalPair": [],
+    "PaperVerifier.TorusModel.HistoryBlockingRatio": [],
+    "PaperVerifier.TorusModel.HistoryRGContraction": [],
+    "PaperVerifier.TorusModel.HoleHolonomy": [],
+    "PaperVerifier.TorusModel.HoleHolonomyCompact": [],
+    "PaperVerifier.TorusModel.HoleHolonomyDisintegration": [],
+    "PaperVerifier.TorusModel.HoleHolonomySubtorus": [
+      "PaperVerifier.TorusModel.HoleHolonomyCompact"
+    ],
+    "PaperVerifier.TorusModel.HyperchargeRay": [],
+    "PaperVerifier.TorusModel.IntegerVolumeLaplacian": [],
+    "PaperVerifier.TorusModel.Integration": [
+      "PaperVerifier.TorusModel.ElectroweakBreaking",
+      "PaperVerifier.TorusModel.GaussLaw",
+      "PaperVerifier.TorusModel.Isotropy",
+      "PaperVerifier.TorusModel.IsotropyConcrete",
+      "PaperVerifier.TorusModel.IsotropyPoisson"
+    ],
+    "PaperVerifier.TorusModel.Isotropy": [],
+    "PaperVerifier.TorusModel.IsotropyConcrete": [
+      "PaperVerifier.TorusModel.Isotropy"
+    ],
+    "PaperVerifier.TorusModel.IsotropyPoisson": [
+      "PaperVerifier.TorusModel.IsotropyConcrete"
+    ],
+    "PaperVerifier.TorusModel.LinkBlocking": [],
+    "PaperVerifier.TorusModel.LorentzSignature": [],
+    "PaperVerifier.TorusModel.Matter": [],
+    "PaperVerifier.TorusModel.MatterPropagatorWalk": [],
+    "PaperVerifier.TorusModel.MatterStructural": [
+      "PaperVerifier.TorusModel.Matter"
+    ],
+    "PaperVerifier.TorusModel.MinimalCompletion": [],
+    "PaperVerifier.TorusModel.MixedCarrierRank": [],
+    "PaperVerifier.TorusModel.ModelDefinitions": [
+      "PaperVerifier.TorusModel.SourceReflections"
+    ],
+    "PaperVerifier.TorusModel.NoExtraU1": [],
+    "PaperVerifier.TorusModel.NoGravitonMass": [],
+    "PaperVerifier.TorusModel.Node": [],
+    "PaperVerifier.TorusModel.PerSampleLowerBound": [],
+    "PaperVerifier.TorusModel.PeriodicCoexactCompactness": [],
+    "PaperVerifier.TorusModel.PoissonPointProcess": [],
+    "PaperVerifier.TorusModel.PolarLinkReflectionPositivity": [
+      "PaperVerifier.TorusModel.ProkhorovOSLimit",
+      "PaperVerifier.TorusModel.ReflectionPositiveLimit"
+    ],
+    "PaperVerifier.TorusModel.ProkhorovOSLimit": [
+      "PaperVerifier.TorusModel.ReflectionPositiveLimit"
+    ],
+    "PaperVerifier.TorusModel.RankOneDefect": [],
+    "PaperVerifier.TorusModel.ReflectionPositiveLimit": [],
+    "PaperVerifier.TorusModel.Resonance": [],
+    "PaperVerifier.TorusModel.SimultaneousRetention": [
+      "PaperVerifier.TorusModel.ModelDefinitions"
+    ],
+    "PaperVerifier.TorusModel.SourceAxis": [
+      "PaperVerifier.TorusModel.SourceReflections"
+    ],
+    "PaperVerifier.TorusModel.SourceGenerator": [
+      "PaperVerifier.TorusModel.SourceIrreducible"
+    ],
+    "PaperVerifier.TorusModel.SourceIrreducible": [
+      "PaperVerifier.TorusModel.SourceAxis"
+    ],
+    "PaperVerifier.TorusModel.SourceLayers": [
+      "PaperVerifier.TorusModel.D4Roots"
+    ],
+    "PaperVerifier.TorusModel.SourceMoments": [
+      "PaperVerifier.TorusModel.SourceWeight"
+    ],
+    "PaperVerifier.TorusModel.SourceNoGo": [],
+    "PaperVerifier.TorusModel.SourceReflections": [
+      "PaperVerifier.TorusModel.SourceMoments"
+    ],
+    "PaperVerifier.TorusModel.SourceWeight": [
+      "PaperVerifier.TorusModel.D4Roots"
+    ],
+    "PaperVerifier.TorusModel.StrongSector": [],
+    "PaperVerifier.TorusModel.TorusWaveDerivatives": [
+      "PaperVerifier.TorusModel.TorusWaveLaw"
+    ],
+    "PaperVerifier.TorusModel.TorusWaveLaw": [
+      "PaperVerifier.TorusModel.ElectroweakCovariance",
+      "PaperVerifier.TorusModel.IsotropyPoisson"
+    ],
+    "PaperVerifier.TorusModel.TransverseProjector": [],
+    "PaperVerifier.TorusModel.VertexAdditionHomology": [],
+    "PaperVerifier.TorusModel.VortexTerminalBound": [],
+    "PaperVerifier.TorusModel.WardRemainder": [],
+    "PaperVerifier.TorusModel.WardTransversePole": [],
+    "PaperVerifier.TorusModel.WaveGeometryStability": [],
+    "PaperVerifier.TorusModel.WaveRotor": [],
+    "Solution": [
+      "PaperVerifier"
+    ]
+  }
+}
