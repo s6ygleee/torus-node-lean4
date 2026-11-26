@@ -40,5 +40,9 @@ is not counted as v1.2.0 verification evidence.
 7. Review and commit only the new verification records and checksum manifest;
    do not alter the Lean source between the verified commit and this evidence
    commit.
-8. Preserve the release tag, tool hashes, GitHub Actions run and archive
-   SHA-256 with the release.
+8. Push the evidence commit and require the branch workflow to pass.  Create
+   the `v1.2.0` tag only from that commit; the tag triggers the same clean
+   strict workflow and retains its verification artifact for 90 days.
+9. Create the GitHub release from the accepted tag, allow the connected Zenodo
+   record to archive it, and preserve the tag, workflow run, tool hashes,
+   repository archive SHA-256 and Zenodo identifiers with the release notes.

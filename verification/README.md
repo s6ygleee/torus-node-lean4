@@ -55,3 +55,8 @@ PASS-only summary and required evidence, records the exact verified source
 commit, copies the immutable files to `verification-records/v1.2.0/`, and
 regenerates the repository SHA-256 manifest.  The evidence-preservation commit
 must not modify the verified Lean source.
+
+The GitHub Actions workflow also runs on version tags.  Consequently the
+evidence commit is checked again before a GitHub release is used to create the
+archival deposit.  The workflow has read-only repository permission and
+retains the strict-verification output as a separate artifact.

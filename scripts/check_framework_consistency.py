@@ -126,6 +126,16 @@ def main() -> int:
     )
     if "bash scripts/strict_verify.sh" not in workflow:
         fail("CI does not invoke strict verification")
+    workflow_requirements = (
+        'tags: ["v*"]',
+        "contents: read",
+        "persist-credentials: false",
+        "if-no-files-found: error",
+        "retention-days: 90",
+    )
+    missing_workflow = [item for item in workflow_requirements if item not in workflow]
+    if missing_workflow:
+        fail(f"CI release evidence policy is incomplete: {missing_workflow}")
     if not (ROOT / "scripts" / "finalize_v120_records.py").is_file():
         fail("release-record finalizer is missing")
     if not (ROOT / "scripts" / "freeze_prd_v2_interface.py").is_file():
