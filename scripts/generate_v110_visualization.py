@@ -137,6 +137,77 @@ def write_svg(out: Path, rows: list[dict[str, object]], graph: dict[str, list[st
     (out / "verification-overview.svg").write_text(svg + "\n", encoding="utf-8")
 
 
+def write_branch_svg(out: Path, rows: list[dict[str, object]], graph: dict[str, list[str]]) -> None:
+    """Draw an organic explanatory map of the common proof trunk and sectors."""
+    counts = Counter(str(row["status"]) for row in rows)
+    mapped = sum(bool(row["declarations"]) for row in rows)
+    declarations = len({d for row in rows for d in row["declarations"]})
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="branch-title branch-desc">
+<title id="branch-title">Torus-Node Lean 4 v1.1.0 proof-structure map</title>
+<desc id="branch-desc">An organic branching view. A common finite proof trunk grows from trusted definitions through finite completion and statement correspondence to kernel evidence. Curved branches identify the source geometry, spacetime and gravity, gauge and matter, electromagnetic and electroweak, and open continuum sectors.</desc>
+<defs>
+  <linearGradient id="branch-bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#06121f"/><stop offset=".58" stop-color="#0b2430"/><stop offset="1" stop-color="#102b36"/></linearGradient>
+  <linearGradient id="trunk" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#355f43"/><stop offset=".55" stop-color="#568b5c"/><stop offset="1" stop-color="#87b56e"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+  <style>
+    text{{font-family:Inter,'Source Sans 3',Arial,sans-serif;fill:#edf5ed}} .title{{font:600 34px Georgia,serif}} .subtitle{{font-size:16px;fill:#b9d0c3}} .node-title{{font-size:20px;font-weight:600}} .node-text{{font-size:14px;fill:#c9ddcf}} .trunk-label{{font-size:14px;font-weight:600;fill:#dcebdc}} .small{{font-size:12px;fill:#a9c2b0}} .count{{font-size:13px;font-weight:600}} .branch{{fill:none;stroke:#537e58;stroke-width:10;stroke-linecap:round}} .branch-hi{{fill:none;stroke:#8eb57a;stroke-width:2.5;stroke-linecap:round}} .twig{{fill:none;stroke:#6f9d68;stroke-width:3;stroke-linecap:round}} .leaf{{fill:#6e9c67;stroke:#a6c794;stroke-width:1}} .leaf-core{{fill:#4b7d58;stroke:#8ebb82;stroke-width:1.5}} .open-leaf{{fill:#8b6d3f;stroke:#e2ad5c;stroke-width:1.5}} .support-leaf{{fill:#6e6385;stroke:#bca6d9;stroke-width:1.5}}
+  </style>
+</defs>
+<rect width="1400" height="900" rx="24" fill="url(#branch-bg)"/>
+<circle cx="700" cy="470" r="250" fill="#3f7650" opacity=".07" filter="url(#soft)"/>
+<text x="64" y="62" class="title">Lean 4 proof structure - v1.1.0</text>
+<text x="64" y="91" class="subtitle">The main stem is the shared finite argument; sector-specific results grow as branches.</text>
+
+<!-- root system and common trunk -->
+<path d="M700 820 C650 842 603 858 535 866 M700 820 C748 846 810 858 884 864 M700 820 C681 851 675 869 670 884 M700 820 C720 850 733 870 742 886" class="twig" opacity=".7"/>
+<path d="M700 818 C681 744 719 696 700 626 C683 560 719 511 700 444 C684 383 716 332 700 270 C691 229 701 190 700 145" stroke="url(#trunk)" stroke-width="17" fill="none" stroke-linecap="round"/>
+<path d="M700 818 C688 748 715 696 700 626 C688 560 714 510 700 444 C690 383 712 332 700 270 C695 229 702 190 700 145" stroke="#b9d59a" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".75"/>
+
+<!-- connected sector branches -->
+<path d="M696 682 C600 666 522 646 426 606 C370 582 315 572 252 574" class="branch"/><path d="M696 682 C600 666 522 646 426 606 C370 582 315 572 252 574" class="branch-hi"/>
+<path d="M697 518 C590 491 505 446 424 392 C365 353 301 340 232 344" class="branch"/><path d="M697 518 C590 491 505 446 424 392 C365 353 301 340 232 344" class="branch-hi"/>
+<path d="M704 592 C812 579 881 548 962 514 C1020 490 1076 482 1143 488" class="branch"/><path d="M704 592 C812 579 881 548 962 514 C1020 490 1076 482 1143 488" class="branch-hi"/>
+<path d="M703 422 C806 401 883 367 960 333 C1022 306 1087 300 1152 310" class="branch"/><path d="M703 422 C806 401 883 367 960 333 C1022 306 1087 300 1152 310" class="branch-hi"/>
+<path d="M702 274 C802 264 874 226 956 194 C1015 171 1077 167 1143 176" class="branch"/><path d="M702 274 C802 264 874 226 956 194 C1015 171 1077 167 1143 176" class="branch-hi" stroke-dasharray="7 6"/>
+
+<!-- small leaves make branch direction visible -->
+<g transform="translate(515 637) rotate(-24)"><ellipse class="leaf" cx="0" cy="0" rx="18" ry="8"/><ellipse class="leaf" cx="28" cy="-8" rx="17" ry="8" transform="rotate(-28 28 -8)"/></g>
+<g transform="translate(472 425) rotate(-34)"><ellipse class="leaf-core" cx="0" cy="0" rx="18" ry="8"/><ellipse class="leaf" cx="29" cy="-10" rx="17" ry="8" transform="rotate(-32 29 -10)"/></g>
+<g transform="translate(884 545) rotate(18)"><ellipse class="support-leaf" cx="0" cy="0" rx="18" ry="8"/><ellipse class="leaf" cx="28" cy="8" rx="17" ry="8" transform="rotate(28 28 8)"/></g>
+<g transform="translate(899 358) rotate(20)"><ellipse class="leaf-core" cx="0" cy="0" rx="18" ry="8"/><ellipse class="leaf" cx="28" cy="8" rx="17" ry="8" transform="rotate(28 28 8)"/></g>
+<g transform="translate(886 219) rotate(18)"><ellipse class="open-leaf" cx="0" cy="0" rx="18" ry="8"/><ellipse class="open-leaf" cx="28" cy="8" rx="17" ry="8" transform="rotate(28 28 8)"/></g>
+
+<!-- organic sector leaves -->
+<path d="M92 548 C145 514 350 510 430 564 C456 612 400 668 305 681 C200 696 105 657 82 607 C76 584 80 563 92 548Z" fill="#102e2a" stroke="#68a36d" stroke-width="2"/>
+<text x="118" y="568" class="node-title">Source geometry</text><text x="118" y="598" class="node-text">Poisson source and finite support</text><text x="118" y="623" class="node-text">D4 moves, level-3 data, source no-go</text><text x="118" y="648" class="small">finite definitions feed the common stem</text>
+
+<path d="M74 315 C132 279 352 272 437 329 C460 383 408 444 305 456 C196 468 93 432 66 378 C57 353 61 330 74 315Z" fill="#102d2d" stroke="#6a9b79" stroke-width="2"/>
+<text x="103" y="337" class="node-title">Spacetime and gravity</text><text x="103" y="368" class="node-text">dimension and Lorentz-signature core</text><text x="103" y="393" class="node-text">relational covariance and finite gravity lemmas</text><text x="103" y="419" class="small">continuum gravity remains conditional</text>
+
+<path d="M969 470 C1028 443 1262 448 1321 507 C1338 558 1277 617 1170 626 C1068 635 982 599 954 548 C946 520 951 490 969 470Z" fill="#142b2b" stroke="#739b77" stroke-width="2"/>
+<text x="993" y="493" class="node-title">Gauge and matter</text><text x="993" y="524" class="node-text">commutant blocks and gauge covariance</text><text x="993" y="549" class="node-text">finite links and anomaly cancellation</text><text x="993" y="575" class="small">physical selection is stated separately</text>
+
+<path d="M976 285 C1037 256 1260 261 1320 320 C1337 370 1278 429 1171 438 C1068 447 984 412 958 361 C950 333 957 304 976 285Z" fill="#142c30" stroke="#65a8a1" stroke-width="2"/>
+<text x="1000" y="308" class="node-title">Electromagnetic and EW</text><text x="1000" y="339" class="node-text">Maxwell form and photon null direction</text><text x="1000" y="364" class="node-text">tree-level masses and finite coercivity</text><text x="1000" y="390" class="small">nonperturbative gaps remain outside the leaf</text>
+
+<path d="M968 147 C1034 118 1255 122 1321 178 C1337 227 1281 279 1175 286 C1076 292 985 259 958 215 C948 189 952 164 968 147Z" fill="#30291d" stroke="#d59b4d" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="995" y="169" class="node-title">Continuum interface</text><text x="995" y="199" class="node-text">Ward, Hodge and OS premises</text><text x="995" y="224" class="node-text">source-to-continuum bridge and four hypotheses</text><text x="995" y="249" class="small">open obligations - not kernel conclusions</text>
+
+<!-- milestones on the main stem -->
+<g><circle cx="700" cy="790" r="13" class="leaf-core"/><text x="725" y="796" class="trunk-label">Trusted finite definitions</text></g>
+<g><circle cx="700" cy="650" r="13" class="leaf-core"/><text x="725" y="656" class="trunk-label">Torus-node objects</text></g>
+<g><circle cx="700" cy="530" r="13" class="leaf-core"/><text x="725" y="536" class="trunk-label">Finite completion</text></g>
+<g><circle cx="700" cy="400" r="13" class="leaf-core"/><text x="725" y="406" class="trunk-label">Common algebraic core</text></g>
+<g><circle cx="700" cy="255" r="13" class="support-leaf"/><text x="720" y="248" class="trunk-label">Paper crosswalk</text><text x="720" y="268" class="small">{mapped} mapped rows / {declarations} lookup keys</text></g>
+<g><circle cx="700" cy="137" r="20" fill="#9fc885" stroke="#d8edc1" stroke-width="2"/><circle cx="700" cy="137" r="6" fill="#eff7e6"/><text x="728" y="143" class="node-title">Kernel evidence</text></g>
+
+<!-- compact legend and evidence counts -->
+<g transform="translate(74 826)"><ellipse class="leaf-core" cx="12" cy="0" rx="12" ry="6"/><text x="30" y="5" class="small">exact {counts['exact']}</text><ellipse class="leaf" cx="128" cy="0" rx="12" ry="6"/><text x="146" y="5" class="small">finite/core {counts['finite-core']}</text><ellipse class="support-leaf" cx="282" cy="0" rx="12" ry="6"/><text x="300" y="5" class="small">supporting {counts['supporting']}</text><ellipse class="open-leaf" cx="421" cy="0" rx="12" ry="6"/><text x="439" y="5" class="small">hypotheses {counts['hypothesis']}</text><ellipse cx="572" cy="0" rx="12" ry="6" fill="#62717a" stroke="#9babb3"/><text x="590" y="5" class="small">no Lean counterpart {counts['other']}</text></g>
+<text x="1326" y="850" text-anchor="end" class="small">Explanatory layout; exact records remain in the crosswalk and dependency JSON.</text>
+</svg>'''
+    (out / "verification-branch-map.svg").write_text(svg + "\n", encoding="utf-8")
+
+
 def write_html(out: Path, rows: list[dict[str, object]], graph: dict[str, list[str]]) -> None:
     statement_data = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
     module_data = json.dumps(graph).replace("</", "<\\/")
@@ -160,6 +231,8 @@ preserved v1.1.0 proof sources.
 
 - `verification-overview.svg`: compact publication figure.
 - `verification-overview.png`: 2320 by 1080 raster rendering of the SVG.
+- `verification-branch-map.svg`: organic common-trunk and sector-branch view.
+- `verification-branch-map.png`: high-resolution raster rendering of the branch map.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.
@@ -179,6 +252,7 @@ def generate(out: Path) -> None:
     rows, graph = parse_crosswalk(), parse_import_graph()
     write_data(out, rows, graph)
     write_svg(out, rows, graph)
+    write_branch_svg(out, rows, graph)
     write_html(out, rows, graph)
     write_readme(out, rows, graph)
 

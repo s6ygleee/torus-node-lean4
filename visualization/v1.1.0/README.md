@@ -5,6 +5,8 @@ preserved v1.1.0 proof sources.
 
 - `verification-overview.svg`: compact publication figure.
 - `verification-overview.png`: 2320 by 1080 raster rendering of the SVG.
+- `verification-branch-map.svg`: organic common-trunk and sector-branch view.
+- `verification-branch-map.png`: high-resolution raster rendering of the branch map.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.
