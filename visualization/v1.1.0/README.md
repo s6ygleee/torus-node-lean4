@@ -11,6 +11,10 @@ preserved v1.1.0 proof sources.
   to the current crosswalk endpoint, with formal-coverage gaps exposed.
 - `verification-continuity-map.png`: full-height raster rendering of the
   statement continuity map.
+- `verification-architecture-map.svg`: core construction, returning branches,
+  auxiliary branches and open endpoints, with all 126 statements represented.
+- `verification-architecture-map.png`: raster rendering of the architecture
+  map for overview reading.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.

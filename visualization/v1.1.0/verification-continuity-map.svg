@@ -7,7 +7,7 @@
 <rect width="2600" height="7070" rx="28" fill="url(#bg)"/>
 <text x="70" y="66" class="heading">Torus-Node v1.1.0 - 126-statement continuity map</text>
 <text x="70" y="101" class="subtitle">Start and endpoint are explicit; every theorem, proposition, lemma, corollary, definition and hypothesis is shown.</text>
-<text x="70" y="132" class="note">Central vine = manuscript order. Branches = sections. Node links = formal-coverage continuity, not proof dependency.</text><g transform="translate(72 176)">
+<text x="70" y="132" class="note">Thin central vine = manuscript order. Green segments = covered transitions. Amber dashes = transitions across formal gaps. Internal twigs = statements, not proof dependencies.</text><g transform="translate(72 176)">
 <circle cx="9" cy="0" r="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="25" y="5" class="note">exact 41</text>
 <circle cx="239" cy="0" r="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="255" y="5" class="note">finite/core 35</text>
 <circle cx="469" cy="0" r="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="485" y="5" class="note">support 8</text>
@@ -18,18 +18,36 @@
 <circle cx="1300" cy="237" r="7" fill="#f2f8eb"/>
 <text x="1338" y="232" class="section">START</text>
 <text x="1338" y="257" class="note">II.1 Torus node - first object in the current crosswalk</text>
-<path d="M1300 262 C1282 337 1316 330.0 1300 390.0 C1282 473.0 1318 543.0 1300 626.0 C1282 851.0 1318 921.0 1300 1146.0 C1282 1422.0 1318 1492.0 1300 1768.0 C1282 1976.0 1318 2046.0 1300 2254.0 C1282 2547.0 1318 2617.0 1300 2910.0 C1282 3152.0 1318 3222.0 1300 3464.0 C1282 3663.5 1318 3733.5 1300 3933.0 C1282 4217.5 1318 4287.5 1300 4572.0 C1282 4754.5 1318 4824.5 1300 5007.0 C1282 5113.0 1318 5183.0 1300 5289.0 C1282 5412.0 1318 5482.0 1300 5605.0 C1282 5711.0 1318 5781.0 1300 5887.0 C1282 5984.5 1318 6054.5 1300 6152.0 C1282 6275.0 1318 6345.0 1300 6468.0 C1282 6591.0 1318 6661.0 1300 6784.0 C1282 6844.0 1314 6929 1300 6984" class="vine" marker-end="url(#arrow)"/>
-<path d="M1300 262 C1282 337 1316 330.0 1300 390.0 C1282 473.0 1318 543.0 1300 626.0 C1282 851.0 1318 921.0 1300 1146.0 C1282 1422.0 1318 1492.0 1300 1768.0 C1282 1976.0 1318 2046.0 1300 2254.0 C1282 2547.0 1318 2617.0 1300 2910.0 C1282 3152.0 1318 3222.0 1300 3464.0 C1282 3663.5 1318 3733.5 1300 3933.0 C1282 4217.5 1318 4287.5 1300 4572.0 C1282 4754.5 1318 4824.5 1300 5007.0 C1282 5113.0 1318 5183.0 1300 5289.0 C1282 5412.0 1318 5482.0 1300 5605.0 C1282 5711.0 1318 5781.0 1300 5887.0 C1282 5984.5 1318 6054.5 1300 6152.0 C1282 6275.0 1318 6345.0 1300 6468.0 C1282 6591.0 1318 6661.0 1300 6784.0 C1282 6844.0 1314 6929 1300 6984" class="vine2"/>
+<path d="M1300 262 C1282 337 1316 330.0 1300 390.0 C1282 473.0 1318 543.0 1300 626.0 C1282 851.0 1318 921.0 1300 1146.0 C1282 1422.0 1318 1492.0 1300 1768.0 C1282 1976.0 1318 2046.0 1300 2254.0 C1282 2547.0 1318 2617.0 1300 2910.0 C1282 3152.0 1318 3222.0 1300 3464.0 C1282 3663.5 1318 3733.5 1300 3933.0 C1282 4217.5 1318 4287.5 1300 4572.0 C1282 4754.5 1318 4824.5 1300 5007.0 C1282 5113.0 1318 5183.0 1300 5289.0 C1282 5412.0 1318 5482.0 1300 5605.0 C1282 5711.0 1318 5781.0 1300 5887.0 C1282 5984.5 1318 6054.5 1300 6152.0 C1282 6275.0 1318 6345.0 1300 6468.0 C1282 6591.0 1318 6661.0 1300 6784.0 C1282 6844.0 1314 6929 1300 6984" class="vine" opacity=".32"/>
+<path d="M1300 262 C1282 296.0 1318 356.0 1300 390.0" fill="none" stroke="#a0c67f" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M1300 390.0 C1282 478.0 1318 538.0 1300 626.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 626.0 C1282 856.0 1318 916.0 1300 1146.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 1146.0 C1282 1427.0 1318 1487.0 1300 1768.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 1768.0 C1282 1981.0 1318 2041.0 1300 2254.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 2254.0 C1282 2552.0 1318 2612.0 1300 2910.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 2910.0 C1282 3157.0 1318 3217.0 1300 3464.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 3464.0 C1282 3668.5 1318 3728.5 1300 3933.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 3933.0 C1282 4222.5 1318 4282.5 1300 4572.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 4572.0 C1282 4759.5 1318 4819.5 1300 5007.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 5007.0 C1282 5118.0 1318 5178.0 1300 5289.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 5289.0 C1282 5417.0 1318 5477.0 1300 5605.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 5605.0 C1282 5716.0 1318 5776.0 1300 5887.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 5887.0 C1282 5989.5 1318 6049.5 1300 6152.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 6152.0 C1282 6280.0 1318 6340.0 1300 6468.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 6468.0 C1282 6596.0 1318 6656.0 1300 6784.0" fill="none" stroke="#d39a4b" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M1300 6784.0 C1282 6854.0 1318 6914.0 1300 6984" fill="none" stroke="#a0c67f" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arrow)"/>
 <path d="M1300 390.0 C1155 380.0 1120 398.0 1080 390.0" class="twig"/>
 <path d="M1300 390.0 C1155 380.0 1120 398.0 1080 390.0" class="twig2"/>
 <path d="M106 318 C386 304 794 308 1038 344 C1090 366.0 1086 433.2 1046 446 C774 477 346 474 98 450 C52 430.0 54 362.8 106 318Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2"/>
+<line x1="1080" y1="390.0" x2="1020" y2="390.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="355" class="section">Starting object</text>
 <text x="1028" y="354" text-anchor="end" class="summary">1 statements / 0 formal gaps</text>
 <g><title>II.1 Definition: Torus node. Formalisation: exact. Lean lookup keys: 1. Page 21.</title>
-<circle cx="120" cy="401" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="406" class="number">II.1</text>
-<text x="238" y="406" class="statement">Torus node</text>
-<text x="1026" y="406" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="401" x2="1002" y2="401" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="401" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="406" class="number">II.1</text>
+<text x="205" y="406" class="statement">Torus node</text>
+<text x="968" y="406" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
 <circle cx="1300" cy="390.0" r="15" fill="#4f8358" stroke="#b8d79e" stroke-width="2"/>
 <text x="1325" y="385.0" text-anchor="start" class="label">II</text>
@@ -37,33 +55,38 @@
 <path d="M1300 626.0 C1445 616.0 1480 634.0 1520 626.0" class="twig"/>
 <path d="M1300 626.0 C1445 616.0 1480 634.0 1520 626.0" class="twig2"/>
 <path d="M1566 508 C1846 494 2254 498 2498 534 C2550 583.6 2546 689.44 2506 728 C2234 759 1806 756 1558 732 C1512 684.4 1514 578.56 1566 508Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1520" y1="626.0" x2="1580" y2="626.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="545" class="section">Four open physical hypotheses</text>
 <text x="2488" y="544" text-anchor="end" class="summary">4 statements / 4 formal gaps</text>
 <g><title>1 Hypothesis: Photon masslessness for the Wilson action. Formalisation: hypothesis (not formalised). Lean lookup keys: 0. Page 23.</title>
-<circle cx="1580" cy="591" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
-<text x="1604" y="596" class="number">1</text>
-<text x="1698" y="596" class="statement">Photon masslessness for the Wilson action</text>
+<line x1="1580" y1="591" x2="1598" y2="591" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="591" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
+<text x="1630" y="596" class="number">1</text>
+<text x="1725" y="596" class="statement">Photon masslessness for the Wilson action</text>
 <text x="2486" y="596" text-anchor="end" class="status" fill="#efb258">hypothesis</text>
 </g>
-<line x1="1580" y1="601" x2="1580" y2="615" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="591" x2="1580" y2="625" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>2 Hypothesis: Electroweak gap at fixed background. Formalisation: hypothesis (not formalised). Lean lookup keys: 0. Page 23.</title>
-<circle cx="1580" cy="625" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
-<text x="1604" y="630" class="number">2</text>
-<text x="1698" y="630" class="statement">Electroweak gap at fixed background</text>
+<line x1="1580" y1="625" x2="1598" y2="625" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="625" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
+<text x="1630" y="630" class="number">2</text>
+<text x="1725" y="630" class="statement">Electroweak gap at fixed background</text>
 <text x="2486" y="630" text-anchor="end" class="status" fill="#efb258">hypothesis</text>
 </g>
-<line x1="1580" y1="635" x2="1580" y2="649" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="625" x2="1580" y2="659" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>3 Hypothesis: Yang--Mills mass gap. Formalisation: hypothesis (not formalised). Lean lookup keys: 0. Page 24.</title>
-<circle cx="1580" cy="659" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
-<text x="1604" y="664" class="number">3</text>
-<text x="1698" y="664" class="statement">Yang-Mills mass gap</text>
+<line x1="1580" y1="659" x2="1598" y2="659" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="659" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
+<text x="1630" y="664" class="number">3</text>
+<text x="1725" y="664" class="statement">Yang-Mills mass gap</text>
 <text x="2486" y="664" text-anchor="end" class="status" fill="#efb258">hypothesis</text>
 </g>
-<line x1="1580" y1="669" x2="1580" y2="683" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="659" x2="1580" y2="693" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>4 Hypothesis: Averaged reflection positivity. Formalisation: hypothesis (not formalised). Lean lookup keys: 0. Page 24.</title>
-<circle cx="1580" cy="693" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
-<text x="1604" y="698" class="number">4</text>
-<text x="1698" y="698" class="statement">Averaged reflection positivity</text>
+<line x1="1580" y1="693" x2="1598" y2="693" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="693" r="9" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
+<text x="1630" y="698" class="number">4</text>
+<text x="1725" y="698" class="statement">Averaged reflection positivity</text>
 <text x="2486" y="698" text-anchor="end" class="status" fill="#efb258">hypothesis</text>
 </g>
 <circle cx="1300" cy="626.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
@@ -72,132 +95,151 @@
 <path d="M1300 1146.0 C1155 1136.0 1120 1154.0 1080 1146.0" class="twig"/>
 <path d="M1300 1146.0 C1155 1136.0 1120 1154.0 1080 1146.0" class="twig2"/>
 <path d="M106 790 C386 776 794 780 1038 816 C1090 1008.4 1086 1314.1599999999999 1046 1486 C774 1517 346 1514 98 1490 C52 1299.6 54 993.84 106 790Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2"/>
+<line x1="1080" y1="1146.0" x2="1020" y2="1146.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="827" class="section">Source geometry and finite completion</text>
 <text x="1028" y="826" text-anchor="end" class="summary">18 statements / 0 formal gaps</text>
 <g><title>III.1 Definition: Source configuration. Formalisation: exact. Lean lookup keys: 4. Page 29.</title>
-<circle cx="120" cy="873" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="878" class="number">III.1</text>
-<text x="238" y="878" class="statement">Source configuration</text>
-<text x="1026" y="878" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="873" x2="1002" y2="873" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="873" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="878" class="number">III.1</text>
+<text x="205" y="878" class="statement">Source configuration</text>
+<text x="968" y="878" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="883" x2="120" y2="897" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="873" x2="1020" y2="907" stroke="#759c70" stroke-width="2"/>
 <g><title>III.2 Proposition: Poisson law from void probabilities. Formalisation: exact. Lean lookup keys: 1. Page 29.</title>
-<circle cx="120" cy="907" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="912" class="number">III.2</text>
-<text x="238" y="912" class="statement">Poisson law from void probabilities</text>
-<text x="1026" y="912" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="907" x2="1002" y2="907" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="907" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="912" class="number">III.2</text>
+<text x="205" y="912" class="statement">Poisson law from void probabilities</text>
+<text x="968" y="912" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="917" x2="120" y2="931" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="907" x2="1020" y2="941" stroke="#759c70" stroke-width="2"/>
 <g><title>III.3 Lemma: Mapping theorem. Formalisation: exact. Lean lookup keys: 2. Page 30.</title>
-<circle cx="120" cy="941" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="946" class="number">III.3</text>
-<text x="238" y="946" class="statement">Mapping theorem</text>
-<text x="1026" y="946" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="941" x2="1002" y2="941" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="941" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="946" class="number">III.3</text>
+<text x="205" y="946" class="statement">Mapping theorem</text>
+<text x="968" y="946" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="951" x2="120" y2="965" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="941" x2="1020" y2="975" stroke="#759c70" stroke-width="2"/>
 <g><title>III.4 Lemma: Spatial independence. Formalisation: exact. Lean lookup keys: 1. Page 31.</title>
-<circle cx="120" cy="975" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="980" class="number">III.4</text>
-<text x="238" y="980" class="statement">Spatial independence</text>
-<text x="1026" y="980" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="975" x2="1002" y2="975" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="975" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="980" class="number">III.4</text>
+<text x="205" y="980" class="statement">Spatial independence</text>
+<text x="968" y="980" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="985" x2="120" y2="999" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="975" x2="1020" y2="1009" stroke="#759c70" stroke-width="2"/>
 <g><title>III.5 Definition: Global data coordinates and the $D_4$ chart. Formalisation: exact. Lean lookup keys: 1. Page 32.</title>
-<circle cx="120" cy="1009" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1014" class="number">III.5</text>
-<text x="238" y="1014" class="statement">Global data coordinates and the D_4 chart</text>
-<text x="1026" y="1014" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1009" x2="1002" y2="1009" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1009" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1014" class="number">III.5</text>
+<text x="205" y="1014" class="statement">Global data coordinates and the D_4 chart</text>
+<text x="968" y="1014" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1019" x2="120" y2="1033" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1009" x2="1020" y2="1043" stroke="#759c70" stroke-width="2"/>
 <g><title>III.6 Proposition: Compatibility of area and $D_4$ valuations. Formalisation: exact. Lean lookup keys: 1. Page 32.</title>
-<circle cx="120" cy="1043" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1048" class="number">III.6</text>
-<text x="238" y="1048" class="statement">Compatibility of area and D_4 valuations</text>
-<text x="1026" y="1048" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1043" x2="1002" y2="1043" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1043" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1048" class="number">III.6</text>
+<text x="205" y="1048" class="statement">Compatibility of area and D_4 valuations</text>
+<text x="968" y="1048" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1053" x2="120" y2="1067" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1043" x2="1020" y2="1077" stroke="#759c70" stroke-width="2"/>
 <g><title>III.7 Definition: Determinant valuation and source weight. Formalisation: exact. Lean lookup keys: 1. Page 33.</title>
-<circle cx="120" cy="1077" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1082" class="number">III.7</text>
-<text x="238" y="1082" class="statement">Determinant valuation and source weight</text>
-<text x="1026" y="1082" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1077" x2="1002" y2="1077" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1077" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1082" class="number">III.7</text>
+<text x="205" y="1082" class="statement">Determinant valuation and source weight</text>
+<text x="968" y="1082" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1087" x2="120" y2="1101" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1077" x2="1020" y2="1111" stroke="#759c70" stroke-width="2"/>
 <g><title>III.9 Proposition: Sector split of the moves. Formalisation: exact. Lean lookup keys: 1. Page 34.</title>
-<circle cx="120" cy="1111" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1116" class="number">III.9</text>
-<text x="238" y="1116" class="statement">Sector split of the moves</text>
-<text x="1026" y="1116" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1111" x2="1002" y2="1111" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1111" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1116" class="number">III.9</text>
+<text x="205" y="1116" class="statement">Sector split of the moves</text>
+<text x="968" y="1116" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1121" x2="120" y2="1135" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1111" x2="1020" y2="1145" stroke="#759c70" stroke-width="2"/>
 <g><title>III.10 Corollary: A distinguished axis. Formalisation: exact. Lean lookup keys: 1. Page 35.</title>
-<circle cx="120" cy="1145" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1150" class="number">III.10</text>
-<text x="238" y="1150" class="statement">A distinguished axis</text>
-<text x="1026" y="1150" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1145" x2="1002" y2="1145" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1145" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1150" class="number">III.10</text>
+<text x="205" y="1150" class="statement">A distinguished axis</text>
+<text x="968" y="1150" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1155" x2="120" y2="1169" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1145" x2="1020" y2="1179" stroke="#759c70" stroke-width="2"/>
 <g><title>III.12 Theorem: The unrestricted kernel does not define a source. Formalisation: finite or conditional core. Lean lookup keys: 5. Page 36.</title>
-<circle cx="120" cy="1179" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="1184" class="number">III.12</text>
-<text x="238" y="1184" class="statement">The unrestricted kernel does not define a source</text>
-<text x="1026" y="1184" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="1179" x2="1002" y2="1179" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1179" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="1184" class="number">III.12</text>
+<text x="205" y="1184" class="statement">The unrestricted kernel does not define a source</text>
+<text x="968" y="1184" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="1189" x2="120" y2="1203" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1179" x2="1020" y2="1213" stroke="#759c70" stroke-width="2"/>
 <g><title>III.13 Proposition: Simultaneous finite retention. Formalisation: exact. Lean lookup keys: 1. Page 38.</title>
-<circle cx="120" cy="1213" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1218" class="number">III.13</text>
-<text x="238" y="1218" class="statement">Simultaneous finite retention</text>
-<text x="1026" y="1218" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1213" x2="1002" y2="1213" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1213" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1218" class="number">III.13</text>
+<text x="205" y="1218" class="statement">Simultaneous finite retention</text>
+<text x="968" y="1218" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1223" x2="120" y2="1237" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1213" x2="1020" y2="1247" stroke="#759c70" stroke-width="2"/>
 <g><title>III.14 Definition: Finite source and probability law. Formalisation: exact. Lean lookup keys: 2. Page 41.</title>
-<circle cx="120" cy="1247" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1252" class="number">III.14</text>
-<text x="238" y="1252" class="statement">Finite source and probability law</text>
-<text x="1026" y="1252" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1247" x2="1002" y2="1247" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1247" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1252" class="number">III.14</text>
+<text x="205" y="1252" class="statement">Finite source and probability law</text>
+<text x="968" y="1252" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1257" x2="120" y2="1271" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1247" x2="1020" y2="1281" stroke="#759c70" stroke-width="2"/>
 <g><title>III.15 Definition: Fields, state--field map and fixed input data. Formalisation: exact. Lean lookup keys: 1. Page 42.</title>
-<circle cx="120" cy="1281" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1286" class="number">III.15</text>
-<text x="238" y="1286" class="statement">Fields, state-field map and fixed input data</text>
-<text x="1026" y="1286" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1281" x2="1002" y2="1281" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1281" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1286" class="number">III.15</text>
+<text x="205" y="1286" class="statement">Fields, state-field map and fixed input data</text>
+<text x="968" y="1286" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1291" x2="120" y2="1305" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1281" x2="1020" y2="1315" stroke="#759c70" stroke-width="2"/>
 <g><title>III.16 Definition: Action, reference measure and reflection. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2. Page 42.</title>
-<circle cx="120" cy="1315" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="144" y="1320" class="number">III.16</text>
-<text x="238" y="1320" class="statement">Action, reference measure and reflection</text>
-<text x="1026" y="1320" text-anchor="end" class="status" fill="#c7b1df">support</text>
+<line x1="1020" y1="1315" x2="1002" y2="1315" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1315" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="114" y="1320" class="number">III.16</text>
+<text x="205" y="1320" class="statement">Action, reference measure and reflection</text>
+<text x="968" y="1320" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="120" y1="1325" x2="120" y2="1339" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1315" x2="1020" y2="1349" stroke="#759c70" stroke-width="2"/>
 <g><title>III.17 Proposition: Well-defined finite model. Formalisation: finite or conditional core. Lean lookup keys: 4. Page 47.</title>
-<circle cx="120" cy="1349" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="1354" class="number">III.17</text>
-<text x="238" y="1354" class="statement">Well-defined finite model</text>
-<text x="1026" y="1354" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="1349" x2="1002" y2="1349" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1349" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="1354" class="number">III.17</text>
+<text x="205" y="1354" class="statement">Well-defined finite model</text>
+<text x="968" y="1354" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="1359" x2="120" y2="1373" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1349" x2="1020" y2="1383" stroke="#759c70" stroke-width="2"/>
 <g><title>III.18 Lemma: Non-amplification after positive history blocking. Formalisation: exact. Lean lookup keys: 2. Page 48.</title>
-<circle cx="120" cy="1383" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1388" class="number">III.18</text>
-<text x="238" y="1388" class="statement">Non-amplification after positive history blocking</text>
-<text x="1026" y="1388" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1383" x2="1002" y2="1383" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1383" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1388" class="number">III.18</text>
+<text x="205" y="1388" class="statement">Non-amplification after positive history blocking</text>
+<text x="968" y="1388" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1393" x2="120" y2="1407" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1383" x2="1020" y2="1417" stroke="#759c70" stroke-width="2"/>
 <g><title>III.19 Proposition: Uniform second moment of clock increments. Formalisation: exact. Lean lookup keys: 1. Page 49.</title>
-<circle cx="120" cy="1417" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="1422" class="number">III.19</text>
-<text x="238" y="1422" class="statement">Uniform second moment of clock increments</text>
-<text x="1026" y="1422" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="1417" x2="1002" y2="1417" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1417" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="1422" class="number">III.19</text>
+<text x="205" y="1422" class="statement">Uniform second moment of clock increments</text>
+<text x="968" y="1422" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="1427" x2="120" y2="1441" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="1417" x2="1020" y2="1451" stroke="#759c70" stroke-width="2"/>
 <g><title>III.20 Theorem: Continuum topology of the centred clock fluctuation. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 50.</title>
-<circle cx="120" cy="1451" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="1456" class="number">III.20</text>
-<text x="238" y="1456" class="statement">Continuum topology of the centred clock fluctuation</text>
-<text x="1026" y="1456" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="1451" x2="1002" y2="1451" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="1451" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="1456" class="number">III.20</text>
+<text x="205" y="1456" class="statement">Continuum topology of the centred clock fluctuation</text>
+<text x="968" y="1456" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
 <circle cx="1300" cy="1146.0" r="15" fill="#4f8358" stroke="#b8d79e" stroke-width="2"/>
 <text x="1325" y="1141.0" text-anchor="start" class="label">III</text>
@@ -205,78 +247,89 @@
 <path d="M1300 1768.0 C1445 1758.0 1480 1776.0 1520 1768.0" class="twig"/>
 <path d="M1300 1768.0 C1445 1758.0 1480 1776.0 1520 1768.0" class="twig2"/>
 <path d="M1566 1548 C1846 1534 2254 1538 2498 1574 C2550 1684.8 2546 1876.32 2506 1972 C2234 2003 1806 2000 1558 1976 C1512 1867.2 1514 1675.68 1566 1548Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1520" y1="1768.0" x2="1580" y2="1768.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="1585" class="section">Emergent spacetime</text>
 <text x="2488" y="1584" text-anchor="end" class="summary">10 statements / 3 formal gaps</text>
 <g><title>IV.1 Theorem: Dimension of the marked cover. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 51.</title>
-<circle cx="1580" cy="1631" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 1631H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="1636" class="number">IV.1</text>
-<text x="1698" y="1636" class="statement">Dimension of the marked cover</text>
+<line x1="1580" y1="1631" x2="1598" y2="1631" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="1631" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 1631H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="1636" class="number">IV.1</text>
+<text x="1725" y="1636" class="statement">Dimension of the marked cover</text>
 <text x="2486" y="1636" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="1641" x2="1580" y2="1655" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="1631" x2="1580" y2="1665" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IV.2 Corollary: The modular quotient is an orbifold. Formalisation: supporting lemmas or cited results. Lean lookup keys: 3. Page 52.</title>
-<circle cx="1580" cy="1665" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="1604" y="1670" class="number">IV.2</text>
-<text x="1698" y="1670" class="statement">The modular quotient is an orbifold</text>
+<line x1="1580" y1="1665" x2="1598" y2="1665" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="1665" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="1630" y="1670" class="number">IV.2</text>
+<text x="1725" y="1670" class="statement">The modular quotient is an orbifold</text>
 <text x="2486" y="1670" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="1580" y1="1675" x2="1580" y2="1689" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="1665" x2="1580" y2="1699" stroke="#759c70" stroke-width="2"/>
 <g><title>IV.3 Theorem: Time axis and arrow of time. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 53.</title>
-<circle cx="1580" cy="1699" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="1704" class="number">IV.3</text>
-<text x="1698" y="1704" class="statement">Time axis and arrow of time</text>
+<line x1="1580" y1="1699" x2="1598" y2="1699" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="1699" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="1704" class="number">IV.3</text>
+<text x="1725" y="1704" class="statement">Time axis and arrow of time</text>
 <text x="2486" y="1704" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="1709" x2="1580" y2="1723" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="1699" x2="1580" y2="1733" stroke="#759c70" stroke-width="2"/>
 <g><title>IV.4 Lemma: Locality of the $D_4$ moves. Formalisation: exact. Lean lookup keys: 1. Page 53.</title>
-<circle cx="1580" cy="1733" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="1738" class="number">IV.4</text>
-<text x="1698" y="1738" class="statement">Locality of the D_4 moves</text>
+<line x1="1580" y1="1733" x2="1598" y2="1733" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="1733" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="1738" class="number">IV.4</text>
+<text x="1725" y="1738" class="statement">Locality of the D_4 moves</text>
 <text x="2486" y="1738" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="1743" x2="1580" y2="1757" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="1733" x2="1580" y2="1767" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IV.5 Theorem: Reflection positivity of the finite certification lattice. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 54.</title>
-<circle cx="1580" cy="1767" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 1767H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="1772" class="number">IV.5</text>
-<text x="1698" y="1772" class="statement">Reflection positivity of the finite certification lattice</text>
+<line x1="1580" y1="1767" x2="1598" y2="1767" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="1767" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 1767H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="1772" class="number">IV.5</text>
+<text x="1725" y="1772" class="statement">Reflection positivity of the finite certification lattice</text>
 <text x="2486" y="1772" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="1777" x2="1580" y2="1791" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="1767" x2="1580" y2="1801" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IV.7 Theorem: Signature. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 55.</title>
-<circle cx="1580" cy="1801" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="1806" class="number">IV.7</text>
-<text x="1698" y="1806" class="statement">Signature</text>
+<line x1="1580" y1="1801" x2="1598" y2="1801" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="1801" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="1806" class="number">IV.7</text>
+<text x="1725" y="1806" class="statement">Signature</text>
 <text x="2486" y="1806" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="1811" x2="1580" y2="1825" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="1801" x2="1580" y2="1835" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IV.8 Theorem: Annealed reflection positivity. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 56.</title>
-<circle cx="1580" cy="1835" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 1835H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="1840" class="number">IV.8</text>
-<text x="1698" y="1840" class="statement">Annealed reflection positivity</text>
+<line x1="1580" y1="1835" x2="1598" y2="1835" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="1835" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 1835H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="1840" class="number">IV.8</text>
+<text x="1725" y="1840" class="statement">Annealed reflection positivity</text>
 <text x="2486" y="1840" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="1845" x2="1580" y2="1859" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="1835" x2="1580" y2="1869" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IV.9 Proposition: Common light cone. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 56.</title>
-<circle cx="1580" cy="1869" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="1874" class="number">IV.9</text>
-<text x="1698" y="1874" class="statement">Common light cone</text>
+<line x1="1580" y1="1869" x2="1598" y2="1869" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="1869" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="1874" class="number">IV.9</text>
+<text x="1725" y="1874" class="statement">Common light cone</text>
 <text x="2486" y="1874" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="1879" x2="1580" y2="1893" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="1869" x2="1580" y2="1903" stroke="#759c70" stroke-width="2"/>
 <g><title>IV.10 Lemma: Quartic term of the $D_4$ dispersion. Formalisation: exact. Lean lookup keys: 3. Page 57.</title>
-<circle cx="1580" cy="1903" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="1908" class="number">IV.10</text>
-<text x="1698" y="1908" class="statement">Quartic term of the D_4 dispersion</text>
+<line x1="1580" y1="1903" x2="1598" y2="1903" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="1903" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="1908" class="number">IV.10</text>
+<text x="1725" y="1908" class="statement">Quartic term of the D_4 dispersion</text>
 <text x="2486" y="1908" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="1913" x2="1580" y2="1927" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="1903" x2="1580" y2="1937" stroke="#759c70" stroke-width="2"/>
 <g><title>IV.11 Theorem: Euclidean invariance of the Poisson average. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 58.</title>
-<circle cx="1580" cy="1937" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="1942" class="number">IV.11</text>
-<text x="1698" y="1942" class="statement">Euclidean invariance of the Poisson average</text>
+<line x1="1580" y1="1937" x2="1598" y2="1937" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="1937" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="1942" class="number">IV.11</text>
+<text x="1725" y="1942" class="statement">Euclidean invariance of the Poisson average</text>
 <text x="2486" y="1942" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
 <circle cx="1300" cy="1768.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
@@ -285,82 +338,93 @@
 <path d="M1300 2254.0 C1155 2244.0 1120 2262.0 1080 2254.0" class="twig"/>
 <path d="M1300 2254.0 C1155 2244.0 1120 2262.0 1080 2254.0" class="twig2"/>
 <path d="M106 2034 C386 2020 794 2024 1038 2060 C1090 2170.8 1086 2362.32 1046 2458 C774 2489 346 2486 98 2462 C52 2353.2 54 2161.68 106 2034Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1080" y1="2254.0" x2="1020" y2="2254.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="2071" class="section">Gravity</text>
 <text x="1028" y="2070" text-anchor="end" class="summary">10 statements / 6 formal gaps</text>
 <g><title>V.1 Theorem: Relational diffeomorphism invariance. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 60.</title>
-<circle cx="120" cy="2117" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="2122" class="number">V.1</text>
-<text x="238" y="2122" class="statement">Relational diffeomorphism invariance</text>
-<text x="1026" y="2122" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="2117" x2="1002" y2="2117" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="2117" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="2122" class="number">V.1</text>
+<text x="205" y="2122" class="statement">Relational diffeomorphism invariance</text>
+<text x="968" y="2122" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="2127" x2="120" y2="2141" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="2117" x2="1020" y2="2151" stroke="#759c70" stroke-width="2"/>
 <g><title>V.2 Corollary: No graviton mass. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 61.</title>
-<circle cx="120" cy="2151" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="2156" class="number">V.2</text>
-<text x="238" y="2156" class="statement">No graviton mass</text>
-<text x="1026" y="2156" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="2151" x2="1002" y2="2151" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="2151" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="2156" class="number">V.2</text>
+<text x="205" y="2156" class="statement">No graviton mass</text>
+<text x="968" y="2156" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="2161" x2="120" y2="2175" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2151" x2="1020" y2="2185" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.3 Corollary: Local quadratic form of the Poisson ensemble. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 61.</title>
-<circle cx="120" cy="2185" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 2185H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="2190" class="number">V.3</text>
-<text x="238" y="2190" class="statement">Local quadratic form of the Poisson ensemble</text>
-<text x="1026" y="2190" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="2185" x2="1002" y2="2185" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="2185" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 2185H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="2190" class="number">V.3</text>
+<text x="205" y="2190" class="statement">Local quadratic form of the Poisson ensemble</text>
+<text x="968" y="2190" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="2195" x2="120" y2="2209" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2185" x2="1020" y2="2219" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.5 Theorem: Unimodular Einstein gravity at low energy. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 62.</title>
-<circle cx="120" cy="2219" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 2219H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="2224" class="number">V.5</text>
-<text x="238" y="2224" class="statement">Unimodular Einstein gravity at low energy</text>
-<text x="1026" y="2224" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="2219" x2="1002" y2="2219" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="2219" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 2219H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="2224" class="number">V.5</text>
+<text x="205" y="2224" class="statement">Unimodular Einstein gravity at low energy</text>
+<text x="968" y="2224" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="2229" x2="120" y2="2243" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2219" x2="1020" y2="2253" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.7 Proposition: No massless composite spin-2 in the minimal model. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 63.</title>
-<circle cx="120" cy="2253" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 2253H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="2258" class="number">V.7</text>
-<text x="238" y="2258" class="statement">No massless composite spin-2 in the minimal model</text>
-<text x="1026" y="2258" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="2253" x2="1002" y2="2253" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="2253" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 2253H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="2258" class="number">V.7</text>
+<text x="205" y="2258" class="statement">No massless composite spin-2 in the minimal model</text>
+<text x="968" y="2258" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="2263" x2="120" y2="2277" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2253" x2="1020" y2="2287" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.8 Proposition: Gravity--gauge relation; finite numerical evaluation. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2. Page 64.</title>
-<circle cx="120" cy="2287" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="144" y="2292" class="number">V.8</text>
-<text x="238" y="2292" class="statement">Gravity-gauge relation; finite numerical evaluation</text>
-<text x="1026" y="2292" text-anchor="end" class="status" fill="#c7b1df">support</text>
+<line x1="1020" y1="2287" x2="1002" y2="2287" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="2287" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="114" y="2292" class="number">V.8</text>
+<text x="205" y="2292" class="statement">Gravity-gauge relation; finite numerical evaluation</text>
+<text x="968" y="2292" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="120" y1="2297" x2="120" y2="2311" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2287" x2="1020" y2="2321" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.10 Proposition: Black-hole entropy; spectral-regularisation input. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 65.</title>
-<circle cx="120" cy="2321" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 2321H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="2326" class="number">V.10</text>
-<text x="238" y="2326" class="statement">Black-hole entropy; spectral-regularisation input</text>
-<text x="1026" y="2326" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="2321" x2="1002" y2="2321" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="2321" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 2321H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="2326" class="number">V.10</text>
+<text x="205" y="2326" class="statement">Black-hole entropy; spectral-regularisation input</text>
+<text x="968" y="2326" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="2331" x2="120" y2="2345" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2321" x2="1020" y2="2355" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.13 Theorem: Dynamical unimodular gravity. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 66.</title>
-<circle cx="120" cy="2355" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 2355H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="2360" class="number">V.13</text>
-<text x="238" y="2360" class="statement">Dynamical unimodular gravity</text>
-<text x="1026" y="2360" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="2355" x2="1002" y2="2355" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="2355" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 2355H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="2360" class="number">V.13</text>
+<text x="205" y="2360" class="statement">Dynamical unimodular gravity</text>
+<text x="968" y="2360" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="2365" x2="120" y2="2379" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2355" x2="1020" y2="2389" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.14 Proposition: Reflection positivity of the relational gravitational measure. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 69.</title>
-<circle cx="120" cy="2389" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="2394" class="number">V.14</text>
-<text x="238" y="2394" class="statement">Reflection positivity of the relational gravitational measure</text>
-<text x="1026" y="2394" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="2389" x2="1002" y2="2389" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="2389" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="2394" class="number">V.14</text>
+<text x="205" y="2394" class="statement">Reflection positivity of the relational gravitational measure</text>
+<text x="968" y="2394" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="2399" x2="120" y2="2413" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="2389" x2="1020" y2="2423" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>V.15 Proposition: Integer volume removes the singularity ambiguity. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 69.</title>
-<circle cx="120" cy="2423" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 2423H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="2428" class="number">V.15</text>
-<text x="238" y="2428" class="statement">Integer volume removes the singularity ambiguity</text>
-<text x="1026" y="2428" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="2423" x2="1002" y2="2423" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="2423" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 2423H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="2428" class="number">V.15</text>
+<text x="205" y="2428" class="statement">Integer volume removes the singularity ambiguity</text>
+<text x="968" y="2428" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
 <circle cx="1300" cy="2254.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
 <text x="1325" y="2249.0" text-anchor="start" class="label">V</text>
@@ -368,151 +432,172 @@
 <path d="M1300 2910.0 C1445 2900.0 1480 2918.0 1520 2910.0" class="twig"/>
 <path d="M1300 2910.0 C1445 2900.0 1480 2918.0 1520 2910.0" class="twig2"/>
 <path d="M1566 2520 C1846 2506 2254 2510 2498 2546 C2550 2758.8 2546 3093.12 2506 3284 C2234 3315 1806 3312 1558 3288 C1512 3077.2 1514 2742.88 1566 2520Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1520" y1="2910.0" x2="1580" y2="2910.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="2557" class="section">Gauge structure and chiral matter</text>
 <text x="2488" y="2556" text-anchor="end" class="summary">20 statements / 6 formal gaps</text>
 <g><title>VI.1 Definition: Source move operator. Formalisation: exact. Lean lookup keys: 1. Page 73.</title>
-<circle cx="1580" cy="2603" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="2608" class="number">VI.1</text>
-<text x="1698" y="2608" class="statement">Source move operator</text>
+<line x1="1580" y1="2603" x2="1598" y2="2603" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2603" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="2608" class="number">VI.1</text>
+<text x="1725" y="2608" class="statement">Source move operator</text>
 <text x="2486" y="2608" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="2613" x2="1580" y2="2627" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2603" x2="1580" y2="2637" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.2 Proposition: Spectrum and equivariance of the move operator. Formalisation: finite or conditional core. Lean lookup keys: 3. Page 73.</title>
-<circle cx="1580" cy="2637" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="2642" class="number">VI.2</text>
-<text x="1698" y="2642" class="statement">Spectrum and equivariance of the move operator</text>
+<line x1="1580" y1="2637" x2="1598" y2="2637" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2637" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="2642" class="number">VI.2</text>
+<text x="1725" y="2642" class="statement">Spectrum and equivariance of the move operator</text>
 <text x="2486" y="2642" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="2647" x2="1580" y2="2661" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2637" x2="1580" y2="2671" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.4 Theorem: Gauge group. Formalisation: supporting lemmas or cited results. Lean lookup keys: 1. Page 75.</title>
-<circle cx="1580" cy="2671" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="1604" y="2676" class="number">VI.4</text>
-<text x="1698" y="2676" class="statement">Gauge group</text>
+<line x1="1580" y1="2671" x2="1598" y2="2671" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2671" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="1630" y="2676" class="number">VI.4</text>
+<text x="1725" y="2676" class="statement">Gauge group</text>
 <text x="2486" y="2676" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="1580" y1="2681" x2="1580" y2="2695" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2671" x2="1580" y2="2705" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.6 Proposition: Minimal local right controls; exact finite calculation. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 77.</title>
-<circle cx="1580" cy="2705" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="2710" class="number">VI.6</text>
-<text x="1698" y="2710" class="statement">Minimal local right controls; exact finite calculation</text>
+<line x1="1580" y1="2705" x2="1598" y2="2705" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2705" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="2710" class="number">VI.6</text>
+<text x="1725" y="2710" class="statement">Minimal local right controls; exact finite calculation</text>
 <text x="2486" y="2710" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="2715" x2="1580" y2="2729" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="2705" x2="1580" y2="2739" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.7 Proposition: Covariant source-derived polar links. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 78.</title>
-<circle cx="1580" cy="2739" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 2739H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="2744" class="number">VI.7</text>
-<text x="1698" y="2744" class="statement">Covariant source-derived polar links</text>
+<line x1="1580" y1="2739" x2="1598" y2="2739" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="2739" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 2739H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="2744" class="number">VI.7</text>
+<text x="1725" y="2744" class="statement">Covariant source-derived polar links</text>
 <text x="2486" y="2744" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="2749" x2="1580" y2="2763" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="2739" x2="1580" y2="2773" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.8 Proposition: Classical scaling of the polar links. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 79.</title>
-<circle cx="1580" cy="2773" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 2773H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="2778" class="number">VI.8</text>
-<text x="1698" y="2778" class="statement">Classical scaling of the polar links</text>
+<line x1="1580" y1="2773" x2="1598" y2="2773" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="2773" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 2773H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="2778" class="number">VI.8</text>
+<text x="1725" y="2778" class="statement">Classical scaling of the polar links</text>
 <text x="2486" y="2778" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="2783" x2="1580" y2="2797" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="2773" x2="1580" y2="2807" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.9 Definition: Torus wave law. Formalisation: exact. Lean lookup keys: 1. Page 80.</title>
-<circle cx="1580" cy="2807" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="2812" class="number">VI.9</text>
-<text x="1698" y="2812" class="statement">Torus wave law</text>
+<line x1="1580" y1="2807" x2="1598" y2="2807" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2807" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="2812" class="number">VI.9</text>
+<text x="1725" y="2812" class="statement">Torus wave law</text>
 <text x="2486" y="2812" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="2817" x2="1580" y2="2831" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2807" x2="1580" y2="2841" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.10 Proposition: Uniform area-bath coupling. Formalisation: exact. Lean lookup keys: 7. Page 81.</title>
-<circle cx="1580" cy="2841" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="2846" class="number">VI.10</text>
-<text x="1698" y="2846" class="statement">Uniform area-bath coupling</text>
+<line x1="1580" y1="2841" x2="1598" y2="2841" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2841" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="2846" class="number">VI.10</text>
+<text x="1725" y="2846" class="statement">Uniform area-bath coupling</text>
 <text x="2486" y="2846" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="2851" x2="1580" y2="2865" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2841" x2="1580" y2="2875" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.11 Proposition: Contraction of the finite spatial-move renormalisation; computer-assisted. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 81.</title>
-<circle cx="1580" cy="2875" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="2880" class="number">VI.11</text>
-<text x="1698" y="2880" class="statement">Contraction of the finite spatial-move renormalisation; computer-assist…</text>
+<line x1="1580" y1="2875" x2="1598" y2="2875" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2875" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="2880" class="number">VI.11</text>
+<text x="1725" y="2880" class="statement">Contraction of the finite spatial-move renormalisation; computer-assist…</text>
 <text x="2486" y="2880" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="2885" x2="1580" y2="2899" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2875" x2="1580" y2="2909" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.12 Proposition: Leakage of the full append-word operator. Formalisation: exact. Lean lookup keys: 2. Page 82.</title>
-<circle cx="1580" cy="2909" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="2914" class="number">VI.12</text>
-<text x="1698" y="2914" class="statement">Leakage of the full append-word operator</text>
+<line x1="1580" y1="2909" x2="1598" y2="2909" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2909" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="2914" class="number">VI.12</text>
+<text x="1725" y="2914" class="statement">Leakage of the full append-word operator</text>
 <text x="2486" y="2914" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="2919" x2="1580" y2="2933" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2909" x2="1580" y2="2943" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.13 Theorem: Exact reduced history marginal for all-pair memory. Formalisation: exact. Lean lookup keys: 2. Page 83.</title>
-<circle cx="1580" cy="2943" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="2948" class="number">VI.13</text>
-<text x="1698" y="2948" class="statement">Exact reduced history marginal for all-pair memory</text>
+<line x1="1580" y1="2943" x2="1598" y2="2943" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2943" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="2948" class="number">VI.13</text>
+<text x="1725" y="2948" class="statement">Exact reduced history marginal for all-pair memory</text>
 <text x="2486" y="2948" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="2953" x2="1580" y2="2967" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="2943" x2="1580" y2="2977" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.14 Theorem: Physical-time lift. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 84.</title>
-<circle cx="1580" cy="2977" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="2982" class="number">VI.14</text>
-<text x="1698" y="2982" class="statement">Physical-time lift</text>
+<line x1="1580" y1="2977" x2="1598" y2="2977" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="2977" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="2982" class="number">VI.14</text>
+<text x="1725" y="2982" class="statement">Physical-time lift</text>
 <text x="2486" y="2982" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="2987" x2="1580" y2="3001" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="2977" x2="1580" y2="3011" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.15 Theorem: Closed-walk expansion of the induced measure. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 85.</title>
-<circle cx="1580" cy="3011" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 3011H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="3016" class="number">VI.15</text>
-<text x="1698" y="3016" class="statement">Closed-walk expansion of the induced measure</text>
+<line x1="1580" y1="3011" x2="1598" y2="3011" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="3011" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 3011H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="3016" class="number">VI.15</text>
+<text x="1725" y="3016" class="statement">Closed-walk expansion of the induced measure</text>
 <text x="2486" y="3016" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="3021" x2="1580" y2="3035" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3011" x2="1580" y2="3045" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.16 Lemma: Exponential decay of matter propagators. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 86.</title>
-<circle cx="1580" cy="3045" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="3050" class="number">VI.16</text>
-<text x="1698" y="3050" class="statement">Exponential decay of matter propagators</text>
+<line x1="1580" y1="3045" x2="1598" y2="3045" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3045" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="3050" class="number">VI.16</text>
+<text x="1725" y="3050" class="statement">Exponential decay of matter propagators</text>
 <text x="2486" y="3050" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="3055" x2="1580" y2="3069" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="3045" x2="1580" y2="3079" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.18 Theorem: Chirality, charges and anomalies. Formalisation: finite or conditional core. Lean lookup keys: 2. Page 87.</title>
-<circle cx="1580" cy="3079" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="3084" class="number">VI.18</text>
-<text x="1698" y="3084" class="statement">Chirality, charges and anomalies</text>
+<line x1="1580" y1="3079" x2="1598" y2="3079" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3079" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="3084" class="number">VI.18</text>
+<text x="1725" y="3084" class="statement">Chirality, charges and anomalies</text>
 <text x="2486" y="3084" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="3089" x2="1580" y2="3103" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3079" x2="1580" y2="3113" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.20 Proposition: Vacuum catalogue; exhaustive computation. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 89.</title>
-<circle cx="1580" cy="3113" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 3113H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="3118" class="number">VI.20</text>
-<text x="1698" y="3118" class="statement">Vacuum catalogue; exhaustive computation</text>
+<line x1="1580" y1="3113" x2="1598" y2="3113" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="3113" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 3113H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="3118" class="number">VI.20</text>
+<text x="1725" y="3118" class="statement">Vacuum catalogue; exhaustive computation</text>
 <text x="2486" y="3118" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="3123" x2="1580" y2="3137" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3113" x2="1580" y2="3147" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.21 Proposition: Minimal history-line realisation of hypercharge. Formalisation: exact. Lean lookup keys: 6. Page 90.</title>
-<circle cx="1580" cy="3147" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="3152" class="number">VI.21</text>
-<text x="1698" y="3152" class="statement">Minimal history-line realisation of hypercharge</text>
+<line x1="1580" y1="3147" x2="1598" y2="3147" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3147" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="3152" class="number">VI.21</text>
+<text x="1725" y="3152" class="statement">Minimal history-line realisation of hypercharge</text>
 <text x="2486" y="3152" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="3157" x2="1580" y2="3171" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="3147" x2="1580" y2="3181" stroke="#759c70" stroke-width="2"/>
 <g><title>VI.22 Proposition: No extra massless $U(1)$; computer-assisted. Formalisation: exact. Lean lookup keys: 1. Page 92.</title>
-<circle cx="1580" cy="3181" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="3186" class="number">VI.22</text>
-<text x="1698" y="3186" class="statement">No extra massless U(1); computer-assisted</text>
+<line x1="1580" y1="3181" x2="1598" y2="3181" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3181" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="3186" class="number">VI.22</text>
+<text x="1725" y="3186" class="statement">No extra massless U(1); computer-assisted</text>
 <text x="2486" y="3186" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="3191" x2="1580" y2="3205" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3181" x2="1580" y2="3215" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.23 Theorem: Coupling values are not fixed. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 93.</title>
-<circle cx="1580" cy="3215" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 3215H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="3220" class="number">VI.23</text>
-<text x="1698" y="3220" class="statement">Coupling values are not fixed</text>
+<line x1="1580" y1="3215" x2="1598" y2="3215" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="3215" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 3215H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="3220" class="number">VI.23</text>
+<text x="1725" y="3220" class="statement">Coupling values are not fixed</text>
 <text x="2486" y="3220" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="3225" x2="1580" y2="3239" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3215" x2="1580" y2="3249" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VI.24 Proposition: Failure of the reverse derivation in the declared catalogue. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 93.</title>
-<circle cx="1580" cy="3249" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 3249H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="3254" class="number">VI.24</text>
-<text x="1698" y="3254" class="statement">Failure of the reverse derivation in the declared catalogue</text>
+<line x1="1580" y1="3249" x2="1598" y2="3249" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="3249" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 3249H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="3254" class="number">VI.24</text>
+<text x="1725" y="3254" class="statement">Failure of the reverse derivation in the declared catalogue</text>
 <text x="2486" y="3254" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
 <circle cx="1300" cy="2910.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
@@ -521,34 +606,39 @@
 <path d="M1300 3464.0 C1155 3454.0 1120 3472.0 1080 3464.0" class="twig"/>
 <path d="M1300 3464.0 C1155 3454.0 1120 3472.0 1080 3464.0" class="twig2"/>
 <path d="M106 3346 C386 3332 794 3336 1038 3372 C1090 3421.6 1086 3527.44 1046 3566 C774 3597 346 3594 98 3570 C52 3522.4 54 3416.56 106 3346Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2"/>
+<line x1="1080" y1="3464.0" x2="1020" y2="3464.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="3383" class="section">Rotating waves and resonance</text>
 <text x="1028" y="3382" text-anchor="end" class="summary">4 statements / 0 formal gaps</text>
 <g><title>VII.1 Proposition: Helical pair. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2. Page 95.</title>
-<circle cx="120" cy="3429" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="144" y="3434" class="number">VII.1</text>
-<text x="238" y="3434" class="statement">Helical pair</text>
-<text x="1026" y="3434" text-anchor="end" class="status" fill="#c7b1df">support</text>
+<line x1="1020" y1="3429" x2="1002" y2="3429" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="3429" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="114" y="3434" class="number">VII.1</text>
+<text x="205" y="3434" class="statement">Helical pair</text>
+<text x="968" y="3434" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="120" y1="3439" x2="120" y2="3453" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="3429" x2="1020" y2="3463" stroke="#759c70" stroke-width="2"/>
 <g><title>VII.2 Proposition: Resonance makes spatial-move retention exact. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2. Page 96.</title>
-<circle cx="120" cy="3463" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="144" y="3468" class="number">VII.2</text>
-<text x="238" y="3468" class="statement">Resonance makes spatial-move retention exact</text>
-<text x="1026" y="3468" text-anchor="end" class="status" fill="#c7b1df">support</text>
+<line x1="1020" y1="3463" x2="1002" y2="3463" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="3463" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="114" y="3468" class="number">VII.2</text>
+<text x="205" y="3468" class="statement">Resonance makes spatial-move retention exact</text>
+<text x="968" y="3468" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="120" y1="3473" x2="120" y2="3487" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="3463" x2="1020" y2="3497" stroke="#759c70" stroke-width="2"/>
 <g><title>VII.4 Proposition: Stability of the wave--geometry Hamiltonian. Formalisation: exact. Lean lookup keys: 2. Page 97.</title>
-<circle cx="120" cy="3497" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="3502" class="number">VII.4</text>
-<text x="238" y="3502" class="statement">Stability of the wave-geometry Hamiltonian</text>
-<text x="1026" y="3502" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="3497" x2="1002" y2="3497" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="3497" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="3502" class="number">VII.4</text>
+<text x="205" y="3502" class="statement">Stability of the wave-geometry Hamiltonian</text>
+<text x="968" y="3502" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="3507" x2="120" y2="3521" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="3497" x2="1020" y2="3531" stroke="#759c70" stroke-width="2"/>
 <g><title>VII.6 Proposition: Properties of the wave--rotor Hamiltonian. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 98.</title>
-<circle cx="120" cy="3531" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="3536" class="number">VII.6</text>
-<text x="238" y="3536" class="statement">Properties of the wave-rotor Hamiltonian</text>
-<text x="1026" y="3536" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="3531" x2="1002" y2="3531" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="3531" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="3536" class="number">VII.6</text>
+<text x="205" y="3536" class="statement">Properties of the wave-rotor Hamiltonian</text>
+<text x="968" y="3536" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
 <circle cx="1300" cy="3464.0" r="15" fill="#4f8358" stroke="#b8d79e" stroke-width="2"/>
 <text x="1325" y="3459.0" text-anchor="start" class="label">VII</text>
@@ -556,116 +646,132 @@
 <path d="M1300 3933.0 C1445 3923.0 1480 3941.0 1520 3933.0" class="twig"/>
 <path d="M1300 3933.0 C1445 3923.0 1480 3941.0 1520 3933.0" class="twig2"/>
 <path d="M1566 3628 C1846 3614 2254 3618 2498 3654 C2550 3815.8 2546 4078.72 2506 4222 C2234 4253 1806 4250 1558 4226 C1512 4066.2 1514 3803.28 1566 3628Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1520" y1="3933.0" x2="1580" y2="3933.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="3665" class="section">Electromagnetic sector</text>
 <text x="2488" y="3664" text-anchor="end" class="summary">15 statements / 6 formal gaps</text>
 <g><title>VIII.1 Theorem: Uniqueness of the Maxwell form. Formalisation: exact. Lean lookup keys: 1. Page 104.</title>
-<circle cx="1580" cy="3711" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="3716" class="number">VIII.1</text>
-<text x="1698" y="3716" class="statement">Uniqueness of the Maxwell form</text>
+<line x1="1580" y1="3711" x2="1598" y2="3711" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3711" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="3716" class="number">VIII.1</text>
+<text x="1725" y="3716" class="statement">Uniqueness of the Maxwell form</text>
 <text x="2486" y="3716" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="3721" x2="1580" y2="3735" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3711" x2="1580" y2="3745" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.3 Theorem: No confinement of the Villain $U(1)$; computer-assisted. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 105.</title>
-<circle cx="1580" cy="3745" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 3745H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="3750" class="number">VIII.3</text>
-<text x="1698" y="3750" class="statement">No confinement of the Villain U(1); computer-assisted</text>
+<line x1="1580" y1="3745" x2="1598" y2="3745" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="3745" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 3745H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="3750" class="number">VIII.3</text>
+<text x="1725" y="3750" class="statement">No confinement of the Villain U(1); computer-assisted</text>
 <text x="2486" y="3750" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="3755" x2="1580" y2="3769" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3745" x2="1580" y2="3779" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.4 Lemma: Gauss-law lemma. Formalisation: exact. Lean lookup keys: 4. Page 106.</title>
-<circle cx="1580" cy="3779" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="3784" class="number">VIII.4</text>
-<text x="1698" y="3784" class="statement">Gauss-law lemma</text>
+<line x1="1580" y1="3779" x2="1598" y2="3779" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3779" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="3784" class="number">VIII.4</text>
+<text x="1725" y="3784" class="statement">Gauss-law lemma</text>
 <text x="2486" y="3784" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="3789" x2="1580" y2="3803" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="3779" x2="1580" y2="3813" stroke="#759c70" stroke-width="2"/>
 <g><title>VIII.5 Theorem: Villain photon; computer-assisted. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 108.</title>
-<circle cx="1580" cy="3813" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="3818" class="number">VIII.5</text>
-<text x="1698" y="3818" class="statement">Villain photon; computer-assisted</text>
+<line x1="1580" y1="3813" x2="1598" y2="3813" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3813" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="3818" class="number">VIII.5</text>
+<text x="1725" y="3818" class="statement">Villain photon; computer-assisted</text>
 <text x="2486" y="3818" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="3823" x2="1580" y2="3837" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3813" x2="1580" y2="3847" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.6 Lemma: Hartman--Watson mixture. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 108.</title>
-<circle cx="1580" cy="3847" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 3847H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="3852" class="number">VIII.6</text>
-<text x="1698" y="3852" class="statement">Hartman-Watson mixture</text>
+<line x1="1580" y1="3847" x2="1598" y2="3847" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="3847" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 3847H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="3852" class="number">VIII.6</text>
+<text x="1725" y="3852" class="statement">Hartman-Watson mixture</text>
 <text x="2486" y="3852" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="3857" x2="1580" y2="3871" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3847" x2="1580" y2="3881" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.7 Theorem: Continuous Wilson photon. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 109.</title>
-<circle cx="1580" cy="3881" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="3886" class="number">VIII.7</text>
-<text x="1698" y="3886" class="statement">Continuous Wilson photon</text>
+<line x1="1580" y1="3881" x2="1598" y2="3881" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3881" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="3886" class="number">VIII.7</text>
+<text x="1725" y="3886" class="statement">Continuous Wilson photon</text>
 <text x="2486" y="3886" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="3891" x2="1580" y2="3905" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="3881" x2="1580" y2="3915" stroke="#759c70" stroke-width="2"/>
 <g><title>VIII.9 Lemma: Rank-one defect. Formalisation: exact. Lean lookup keys: 1. Page 110.</title>
-<circle cx="1580" cy="3915" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="3920" class="number">VIII.9</text>
-<text x="1698" y="3920" class="statement">Rank-one defect</text>
+<line x1="1580" y1="3915" x2="1598" y2="3915" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3915" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="3920" class="number">VIII.9</text>
+<text x="1725" y="3920" class="statement">Rank-one defect</text>
 <text x="2486" y="3920" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="3925" x2="1580" y2="3939" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3915" x2="1580" y2="3949" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.10 Theorem: Poisson Gaussian photon. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 111.</title>
-<circle cx="1580" cy="3949" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 3949H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="3954" class="number">VIII.10</text>
-<text x="1698" y="3954" class="statement">Poisson Gaussian photon</text>
+<line x1="1580" y1="3949" x2="1598" y2="3949" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="3949" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 3949H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="3954" class="number">VIII.10</text>
+<text x="1725" y="3954" class="statement">Poisson Gaussian photon</text>
 <text x="2486" y="3954" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="3959" x2="1580" y2="3973" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3949" x2="1580" y2="3983" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.12 Lemma: Holonomies of holes decouple. Formalisation: exact. Lean lookup keys: 5. Page 113.</title>
-<circle cx="1580" cy="3983" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="3988" class="number">VIII.12</text>
-<text x="1698" y="3988" class="statement">Holonomies of holes decouple</text>
+<line x1="1580" y1="3983" x2="1598" y2="3983" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="3983" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="3988" class="number">VIII.12</text>
+<text x="1725" y="3988" class="statement">Holonomies of holes decouple</text>
 <text x="2486" y="3988" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="3993" x2="1580" y2="4007" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="3983" x2="1580" y2="4017" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.13 Theorem: Cell formula. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 113.</title>
-<circle cx="1580" cy="4017" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 4017H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="4022" class="number">VIII.13</text>
-<text x="1698" y="4022" class="statement">Cell formula</text>
+<line x1="1580" y1="4017" x2="1598" y2="4017" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="4017" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 4017H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="4022" class="number">VIII.13</text>
+<text x="1725" y="4022" class="statement">Cell formula</text>
 <text x="2486" y="4022" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="4027" x2="1580" y2="4041" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="4017" x2="1580" y2="4051" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.14 Theorem: Isotropy. Formalisation: exact. Lean lookup keys: 3. Page 114.</title>
-<circle cx="1580" cy="4051" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="4056" class="number">VIII.14</text>
-<text x="1698" y="4056" class="statement">Isotropy</text>
+<line x1="1580" y1="4051" x2="1598" y2="4051" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="4051" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="4056" class="number">VIII.14</text>
+<text x="1725" y="4056" class="statement">Isotropy</text>
 <text x="2486" y="4056" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="4061" x2="1580" y2="4075" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="4051" x2="1580" y2="4085" stroke="#759c70" stroke-width="2"/>
 <g><title>VIII.15 Theorem: Per-sample lower bound. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 114.</title>
-<circle cx="1580" cy="4085" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="4090" class="number">VIII.15</text>
-<text x="1698" y="4090" class="statement">Per-sample lower bound</text>
+<line x1="1580" y1="4085" x2="1598" y2="4085" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="4085" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="4090" class="number">VIII.15</text>
+<text x="1725" y="4090" class="statement">Per-sample lower bound</text>
 <text x="2486" y="4090" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="4095" x2="1580" y2="4109" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="4085" x2="1580" y2="4119" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.16 Proposition: Finite character-flux comparison. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 116.</title>
-<circle cx="1580" cy="4119" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 4119H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="4124" class="number">VIII.16</text>
-<text x="1698" y="4124" class="statement">Finite character-flux comparison</text>
+<line x1="1580" y1="4119" x2="1598" y2="4119" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="4119" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 4119H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="4124" class="number">VIII.16</text>
+<text x="1725" y="4124" class="statement">Finite character-flux comparison</text>
 <text x="2486" y="4124" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="4129" x2="1580" y2="4143" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="4119" x2="1580" y2="4153" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.17 Proposition: Periodic transverse projector. Formalisation: exact. Lean lookup keys: 3. Page 118.</title>
-<circle cx="1580" cy="4153" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="4158" class="number">VIII.17</text>
-<text x="1698" y="4158" class="statement">Periodic transverse projector</text>
+<line x1="1580" y1="4153" x2="1598" y2="4153" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="4153" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="4158" class="number">VIII.17</text>
+<text x="1725" y="4158" class="statement">Periodic transverse projector</text>
 <text x="2486" y="4158" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="4163" x2="1580" y2="4177" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="4153" x2="1580" y2="4187" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>VIII.18 Lemma: Periodic transverse-rank formula. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 118.</title>
-<circle cx="1580" cy="4187" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 4187H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="4192" class="number">VIII.18</text>
-<text x="1698" y="4192" class="statement">Periodic transverse-rank formula</text>
+<line x1="1580" y1="4187" x2="1598" y2="4187" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="4187" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 4187H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="4192" class="number">VIII.18</text>
+<text x="1725" y="4192" class="statement">Periodic transverse-rank formula</text>
 <text x="2486" y="4192" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
 <circle cx="1300" cy="3933.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
@@ -674,109 +780,124 @@
 <path d="M1300 4572.0 C1155 4562.0 1120 4580.0 1080 4572.0" class="twig"/>
 <path d="M1300 4572.0 C1155 4562.0 1120 4580.0 1080 4572.0" class="twig2"/>
 <path d="M106 4284 C386 4270 794 4274 1038 4310 C1090 4461.6 1086 4710.24 1046 4844 C774 4875 346 4872 98 4848 C52 4698.4 54 4449.76 106 4284Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1080" y1="4572.0" x2="1020" y2="4572.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="4321" class="section">Electroweak sector</text>
 <text x="1028" y="4320" text-anchor="end" class="summary">14 statements / 5 formal gaps</text>
 <g><title>IX.1 Proposition: Rank obstruction and compensated cycle completion. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 124.</title>
-<circle cx="120" cy="4367" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="4372" class="number">IX.1</text>
-<text x="238" y="4372" class="statement">Rank obstruction and compensated cycle completion</text>
-<text x="1026" y="4372" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="4367" x2="1002" y2="4367" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4367" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="4372" class="number">IX.1</text>
+<text x="205" y="4372" class="statement">Rank obstruction and compensated cycle completion</text>
+<text x="968" y="4372" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="4377" x2="120" y2="4391" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="4367" x2="1020" y2="4401" stroke="#759c70" stroke-width="2"/>
 <g><title>IX.2 Theorem: Structure of partial breaking. Formalisation: exact. Lean lookup keys: 5. Page 126.</title>
-<circle cx="120" cy="4401" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="4406" class="number">IX.2</text>
-<text x="238" y="4406" class="statement">Structure of partial breaking</text>
-<text x="1026" y="4406" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="4401" x2="1002" y2="4401" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4401" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="4406" class="number">IX.2</text>
+<text x="205" y="4406" class="statement">Structure of partial breaking</text>
+<text x="968" y="4406" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="4411" x2="120" y2="4425" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4401" x2="1020" y2="4435" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.3 Theorem: Reflection positivity in the finite certification lattice. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 127.</title>
-<circle cx="120" cy="4435" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 4435H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="4440" class="number">IX.3</text>
-<text x="238" y="4440" class="statement">Reflection positivity in the finite certification lattice</text>
-<text x="1026" y="4440" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="4435" x2="1002" y2="4435" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="4435" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 4435H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="4440" class="number">IX.3</text>
+<text x="205" y="4440" class="statement">Reflection positivity in the finite certification lattice</text>
+<text x="968" y="4440" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="4445" x2="120" y2="4459" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4435" x2="1020" y2="4469" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.4 Theorem: Gaussian level. Formalisation: finite or conditional core. Lean lookup keys: 8. Page 128.</title>
-<circle cx="120" cy="4469" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="4474" class="number">IX.4</text>
-<text x="238" y="4474" class="statement">Gaussian level</text>
-<text x="1026" y="4474" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="4469" x2="1002" y2="4469" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4469" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="4474" class="number">IX.4</text>
+<text x="205" y="4474" class="statement">Gaussian level</text>
+<text x="968" y="4474" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="4479" x2="120" y2="4493" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="4469" x2="1020" y2="4503" stroke="#759c70" stroke-width="2"/>
 <g><title>IX.5 Theorem: All orders of perturbation theory. Formalisation: finite or conditional core. Lean lookup keys: 2. Page 129.</title>
-<circle cx="120" cy="4503" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="4508" class="number">IX.5</text>
-<text x="238" y="4508" class="statement">All orders of perturbation theory</text>
-<text x="1026" y="4508" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="4503" x2="1002" y2="4503" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4503" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="4508" class="number">IX.5</text>
+<text x="205" y="4508" class="statement">All orders of perturbation theory</text>
+<text x="968" y="4508" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="4513" x2="120" y2="4527" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4503" x2="1020" y2="4537" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.6 Theorem: Uniqueness of the electroweak state. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 129.</title>
-<circle cx="120" cy="4537" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 4537H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="4542" class="number">IX.6</text>
-<text x="238" y="4542" class="statement">Uniqueness of the electroweak state</text>
-<text x="1026" y="4542" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="4537" x2="1002" y2="4537" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="4537" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 4537H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="4542" class="number">IX.6</text>
+<text x="205" y="4542" class="statement">Uniqueness of the electroweak state</text>
+<text x="968" y="4542" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="4547" x2="120" y2="4561" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4537" x2="1020" y2="4571" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.7 Proposition: Reduction. Formalisation: finite or conditional core. Lean lookup keys: 3. Page 130.</title>
-<circle cx="120" cy="4571" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="4576" class="number">IX.7</text>
-<text x="238" y="4576" class="statement">Reduction</text>
-<text x="1026" y="4576" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="4571" x2="1002" y2="4571" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4571" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="4576" class="number">IX.7</text>
+<text x="205" y="4576" class="statement">Reduction</text>
+<text x="968" y="4576" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="4581" x2="120" y2="4595" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4571" x2="1020" y2="4605" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.9 Proposition: Same-measure Ward and RP retention. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 132.</title>
-<circle cx="120" cy="4605" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 4605H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="4610" class="number">IX.9</text>
-<text x="238" y="4610" class="statement">Same-measure Ward and RP retention</text>
-<text x="1026" y="4610" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="4605" x2="1002" y2="4605" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="4605" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 4605H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="4610" class="number">IX.9</text>
+<text x="205" y="4610" class="statement">Same-measure Ward and RP retention</text>
+<text x="968" y="4610" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="4615" x2="120" y2="4629" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4605" x2="1020" y2="4639" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.12 Proposition: Finite low-order data do not prove the analytic polymer bound. Formalisation: exact. Lean lookup keys: 1. Page 136.</title>
-<circle cx="120" cy="4639" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="4644" class="number">IX.12</text>
-<text x="238" y="4644" class="statement">Finite low-order data do not prove the analytic polymer bound</text>
-<text x="1026" y="4644" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="4639" x2="1002" y2="4639" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4639" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="4644" class="number">IX.12</text>
+<text x="205" y="4644" class="statement">Finite low-order data do not prove the analytic polymer bound</text>
+<text x="968" y="4644" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="4649" x2="120" y2="4663" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="4639" x2="1020" y2="4673" stroke="#759c70" stroke-width="2"/>
 <g><title>IX.13 Lemma: Exact scalar Gaussian quartic fluctuation. Formalisation: exact. Lean lookup keys: 1. Page 136.</title>
-<circle cx="120" cy="4673" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="4678" class="number">IX.13</text>
-<text x="238" y="4678" class="statement">Exact scalar Gaussian quartic fluctuation</text>
-<text x="1026" y="4678" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="4673" x2="1002" y2="4673" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4673" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="4678" class="number">IX.13</text>
+<text x="205" y="4678" class="statement">Exact scalar Gaussian quartic fluctuation</text>
+<text x="968" y="4678" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="4683" x2="120" y2="4697" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="4673" x2="1020" y2="4707" stroke="#759c70" stroke-width="2"/>
 <g><title>IX.14 Lemma: Exact scalar Wilson remainder. Formalisation: exact. Lean lookup keys: 1. Page 137.</title>
-<circle cx="120" cy="4707" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="4712" class="number">IX.14</text>
-<text x="238" y="4712" class="statement">Exact scalar Wilson remainder</text>
-<text x="1026" y="4712" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="4707" x2="1002" y2="4707" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4707" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="4712" class="number">IX.14</text>
+<text x="205" y="4712" class="statement">Exact scalar Wilson remainder</text>
+<text x="968" y="4712" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="4717" x2="120" y2="4731" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4707" x2="1020" y2="4741" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.15 Proposition: The unspecialised source does not determine the EW gap. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 138.</title>
-<circle cx="120" cy="4741" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 4741H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="4746" class="number">IX.15</text>
-<text x="238" y="4746" class="statement">The unspecialised source does not determine the EW gap</text>
-<text x="1026" y="4746" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="4741" x2="1002" y2="4741" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="4741" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 4741H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="4746" class="number">IX.15</text>
+<text x="205" y="4746" class="statement">The unspecialised source does not determine the EW gap</text>
+<text x="968" y="4746" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="4751" x2="120" y2="4765" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4741" x2="1020" y2="4775" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.20 Definition: Higgs-stability condition. Formalisation: exact. Lean lookup keys: 1. Page 144.</title>
-<circle cx="120" cy="4775" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="4780" class="number">IX.20</text>
-<text x="238" y="4780" class="statement">Higgs-stability condition</text>
-<text x="1026" y="4780" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="4775" x2="1002" y2="4775" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="4775" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="4780" class="number">IX.20</text>
+<text x="205" y="4780" class="statement">Higgs-stability condition</text>
+<text x="968" y="4780" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="4785" x2="120" y2="4799" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="4775" x2="1020" y2="4809" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>IX.21 Proposition: Fixed-input stability benchmarks; numerical. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 144.</title>
-<circle cx="120" cy="4809" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 4809H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="4814" class="number">IX.21</text>
-<text x="238" y="4814" class="statement">Fixed-input stability benchmarks; numerical</text>
-<text x="1026" y="4814" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="4809" x2="1002" y2="4809" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="4809" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 4809H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="4814" class="number">IX.21</text>
+<text x="205" y="4814" class="statement">Fixed-input stability benchmarks; numerical</text>
+<text x="968" y="4814" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
 <circle cx="1300" cy="4572.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
 <text x="1325" y="4567.0" text-anchor="start" class="label">IX</text>
@@ -784,28 +905,32 @@
 <path d="M1300 5007.0 C1445 4997.0 1480 5015.0 1520 5007.0" class="twig"/>
 <path d="M1300 5007.0 C1445 4997.0 1480 5015.0 1520 5007.0" class="twig2"/>
 <path d="M1566 4906 C1846 4892 2254 4896 2498 4932 C2550 4971.4 2546 5062.96 2506 5092 C2234 5123 1806 5120 1558 5096 C1512 5058.6 1514 4967.04 1566 4906Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1520" y1="5007.0" x2="1580" y2="5007.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="4943" class="section">Strong sector</text>
 <text x="2488" y="4942" text-anchor="end" class="summary">3 statements / 2 formal gaps</text>
 <g><title>X.1 Theorem: Structure of the strong sector. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 147.</title>
-<circle cx="1580" cy="4989" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="4994" class="number">X.1</text>
-<text x="1698" y="4994" class="statement">Structure of the strong sector</text>
+<line x1="1580" y1="4989" x2="1598" y2="4989" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="4989" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="4994" class="number">X.1</text>
+<text x="1725" y="4994" class="statement">Structure of the strong sector</text>
 <text x="2486" y="4994" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="4999" x2="1580" y2="5013" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="4989" x2="1580" y2="5023" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>X.2 Proposition: The gap is the general Yang--Mills problem. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 149.</title>
-<circle cx="1580" cy="5023" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 5023H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="5028" class="number">X.2</text>
-<text x="1698" y="5028" class="statement">The gap is the general Yang-Mills problem</text>
+<line x1="1580" y1="5023" x2="1598" y2="5023" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="5023" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 5023H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="5028" class="number">X.2</text>
+<text x="1725" y="5028" class="statement">The gap is the general Yang-Mills problem</text>
 <text x="2486" y="5028" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="5033" x2="1580" y2="5047" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="5023" x2="1580" y2="5057" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>X.3 Proposition: Positive Wilson term on the source-derived finite links. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 149.</title>
-<circle cx="1580" cy="5057" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 5057H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="5062" class="number">X.3</text>
-<text x="1698" y="5062" class="statement">Positive Wilson term on the source-derived finite links</text>
+<line x1="1580" y1="5057" x2="1598" y2="5057" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="5057" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 5057H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="5062" class="number">X.3</text>
+<text x="1725" y="5062" class="statement">Positive Wilson term on the source-derived finite links</text>
 <text x="2486" y="5062" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
 <circle cx="1300" cy="5007.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
@@ -814,42 +939,48 @@
 <path d="M1300 5289.0 C1155 5279.0 1120 5297.0 1080 5289.0" class="twig"/>
 <path d="M1300 5289.0 C1155 5279.0 1120 5297.0 1080 5289.0" class="twig2"/>
 <path d="M106 5154 C386 5140 794 5144 1038 5180 C1090 5239.8 1086 5359.92 1046 5408 C774 5439 346 5436 98 5412 C52 5354.2 54 5234.08 106 5154Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1080" y1="5289.0" x2="1020" y2="5289.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="5191" class="section">Reflection positivity</text>
 <text x="1028" y="5190" text-anchor="end" class="summary">5 statements / 1 formal gap</text>
 <g><title>XI.2 Proposition: Reflection positivity under the stated finite assumptions. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2. Page 155.</title>
-<circle cx="120" cy="5237" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="144" y="5242" class="number">XI.2</text>
-<text x="238" y="5242" class="statement">Reflection positivity under the stated finite assumptions</text>
-<text x="1026" y="5242" text-anchor="end" class="status" fill="#c7b1df">support</text>
+<line x1="1020" y1="5237" x2="1002" y2="5237" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="5237" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="114" y="5242" class="number">XI.2</text>
+<text x="205" y="5242" class="statement">Reflection positivity under the stated finite assumptions</text>
+<text x="968" y="5242" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="120" y1="5247" x2="120" y2="5261" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="5237" x2="1020" y2="5271" stroke="#759c70" stroke-width="2"/>
 <g><title>XI.3 Theorem: K\&quot;all\&#x27;en--Lehmann marked-Poisson rotor reflection positivity. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 156.</title>
-<circle cx="120" cy="5271" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="5276" class="number">XI.3</text>
-<text x="238" y="5276" class="statement">K\&quot;all\&#x27;en-Lehmann marked-Poisson rotor reflection positivity</text>
-<text x="1026" y="5276" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="5271" x2="1002" y2="5271" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="5271" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="5276" class="number">XI.3</text>
+<text x="205" y="5276" class="statement">K\&quot;all\&#x27;en-Lehmann marked-Poisson rotor reflection positivity</text>
+<text x="968" y="5276" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="5281" x2="120" y2="5295" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="5271" x2="1020" y2="5305" stroke="#759c70" stroke-width="2"/>
 <g><title>XI.4 Corollary: Local Gaussian-bath realisation. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 157.</title>
-<circle cx="120" cy="5305" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="5310" class="number">XI.4</text>
-<text x="238" y="5310" class="statement">Local Gaussian-bath realisation</text>
-<text x="1026" y="5310" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="5305" x2="1002" y2="5305" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="5305" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="5310" class="number">XI.4</text>
+<text x="205" y="5310" class="statement">Local Gaussian-bath realisation</text>
+<text x="968" y="5310" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="5315" x2="120" y2="5329" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="5305" x2="1020" y2="5339" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XI.5 Theorem: Infinite-volume RP for the explicit Wilson--Higgs representative. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 158.</title>
-<circle cx="120" cy="5339" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 5339H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="5344" class="number">XI.5</text>
-<text x="238" y="5344" class="statement">Infinite-volume RP for the explicit Wilson-Higgs representative</text>
-<text x="1026" y="5344" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="5339" x2="1002" y2="5339" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="5339" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 5339H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="5344" class="number">XI.5</text>
+<text x="205" y="5344" class="statement">Infinite-volume RP for the explicit Wilson-Higgs representative</text>
+<text x="968" y="5344" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="5349" x2="120" y2="5363" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="5339" x2="1020" y2="5373" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XI.6 Theorem: Reflection-positive source-derived link states. Formalisation: exact. Lean lookup keys: 2. Page 158.</title>
-<circle cx="120" cy="5373" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="5378" class="number">XI.6</text>
-<text x="238" y="5378" class="statement">Reflection-positive source-derived link states</text>
-<text x="1026" y="5378" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="5373" x2="1002" y2="5373" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="5373" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="5378" class="number">XI.6</text>
+<text x="205" y="5378" class="statement">Reflection-positive source-derived link states</text>
+<text x="968" y="5378" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
 <circle cx="1300" cy="5289.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
 <text x="1325" y="5284.0" text-anchor="start" class="label">XI</text>
@@ -857,42 +988,48 @@
 <path d="M1300 5605.0 C1445 5595.0 1480 5613.0 1520 5605.0" class="twig"/>
 <path d="M1300 5605.0 C1445 5595.0 1480 5613.0 1520 5605.0" class="twig2"/>
 <path d="M1566 5470 C1846 5456 2254 5460 2498 5496 C2550 5555.8 2546 5675.92 2506 5724 C2234 5755 1806 5752 1558 5728 C1512 5670.2 1514 5550.08 1566 5470Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1520" y1="5605.0" x2="1580" y2="5605.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="5507" class="section">Source-to-continuum interface</text>
 <text x="2488" y="5506" text-anchor="end" class="summary">5 statements / 2 formal gaps</text>
 <g><title>XII.1 Theorem: Conditional source-to-continuum theorem. Formalisation: finite or conditional core. Lean lookup keys: 2. Page 170.</title>
-<circle cx="1580" cy="5553" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="5558" class="number">XII.1</text>
-<text x="1698" y="5558" class="statement">Conditional source-to-continuum theorem</text>
+<line x1="1580" y1="5553" x2="1598" y2="5553" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="5553" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="5558" class="number">XII.1</text>
+<text x="1725" y="5558" class="statement">Conditional source-to-continuum theorem</text>
 <text x="2486" y="5558" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="5563" x2="1580" y2="5577" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="5553" x2="1580" y2="5587" stroke="#759c70" stroke-width="2"/>
 <g><title>XII.2 Proposition: Same-source ordered-product link blocking. Formalisation: finite or conditional core. Lean lookup keys: 4. Page 181.</title>
-<circle cx="1580" cy="5587" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="5592" class="number">XII.2</text>
-<text x="1698" y="5592" class="statement">Same-source ordered-product link blocking</text>
+<line x1="1580" y1="5587" x2="1598" y2="5587" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="5587" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="5592" class="number">XII.2</text>
+<text x="1725" y="5592" class="statement">Same-source ordered-product link blocking</text>
 <text x="2486" y="5592" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="5597" x2="1580" y2="5611" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="5587" x2="1580" y2="5621" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XII.3 Proposition: All-volume Gibbs and reflection-positive state. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 183.</title>
-<circle cx="1580" cy="5621" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 5621H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="5626" class="number">XII.3</text>
-<text x="1698" y="5626" class="statement">All-volume Gibbs and reflection-positive state</text>
+<line x1="1580" y1="5621" x2="1598" y2="5621" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="5621" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 5621H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="5626" class="number">XII.3</text>
+<text x="1725" y="5626" class="statement">All-volume Gibbs and reflection-positive state</text>
 <text x="2486" y="5626" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="5631" x2="1580" y2="5645" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="5621" x2="1580" y2="5655" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XII.4 Proposition: Conditional Ward-transverse pole continuation. Formalisation: finite or conditional core. Lean lookup keys: 3. Page 184.</title>
-<circle cx="1580" cy="5655" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="5660" class="number">XII.4</text>
-<text x="1698" y="5660" class="statement">Conditional Ward-transverse pole continuation</text>
+<line x1="1580" y1="5655" x2="1598" y2="5655" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="5655" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="5660" class="number">XII.4</text>
+<text x="1725" y="5660" class="statement">Conditional Ward-transverse pole continuation</text>
 <text x="2486" y="5660" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="5665" x2="1580" y2="5679" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="5655" x2="1580" y2="5689" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XII.5 Theorem: Composite non-identifiability of the unrestricted raw data. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 188.</title>
-<circle cx="1580" cy="5689" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 5689H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="5694" class="number">XII.5</text>
-<text x="1698" y="5694" class="statement">Composite non-identifiability of the unrestricted raw data</text>
+<line x1="1580" y1="5689" x2="1598" y2="5689" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="5689" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 5689H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="5694" class="number">XII.5</text>
+<text x="1725" y="5694" class="statement">Composite non-identifiability of the unrestricted raw data</text>
 <text x="2486" y="5694" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
 <circle cx="1300" cy="5605.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
@@ -901,27 +1038,31 @@
 <path d="M1300 5887.0 C1155 5877.0 1120 5895.0 1080 5887.0" class="twig"/>
 <path d="M1300 5887.0 C1155 5877.0 1120 5895.0 1080 5887.0" class="twig2"/>
 <path d="M106 5786 C386 5772 794 5776 1038 5812 C1090 5851.4 1086 5942.96 1046 5972 C774 6003 346 6000 98 5976 C52 5938.6 54 5847.04 106 5786Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2"/>
+<line x1="1080" y1="5887.0" x2="1020" y2="5887.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="5823" class="section">Specialised coupled models</text>
 <text x="1028" y="5822" text-anchor="end" class="summary">3 statements / 0 formal gaps</text>
 <g><title>XIII.1 Proposition: Common physical block. Formalisation: exact. Lean lookup keys: 1. Page 197.</title>
-<circle cx="120" cy="5869" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="5874" class="number">XIII.1</text>
-<text x="238" y="5874" class="statement">Common physical block</text>
-<text x="1026" y="5874" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="5869" x2="1002" y2="5869" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="5869" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="5874" class="number">XIII.1</text>
+<text x="205" y="5874" class="statement">Common physical block</text>
+<text x="968" y="5874" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="5879" x2="120" y2="5893" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="5869" x2="1020" y2="5903" stroke="#759c70" stroke-width="2"/>
 <g><title>XIII.2 Proposition: Hecke cosets and the $D_4$ moves. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 198.</title>
-<circle cx="120" cy="5903" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="5908" class="number">XIII.2</text>
-<text x="238" y="5908" class="statement">Hecke cosets and the D_4 moves</text>
-<text x="1026" y="5908" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="5903" x2="1002" y2="5903" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="5903" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="5908" class="number">XIII.2</text>
+<text x="205" y="5908" class="statement">Hecke cosets and the D_4 moves</text>
+<text x="968" y="5908" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="120" y1="5913" x2="120" y2="5927" stroke="#759c70" stroke-width="2"/>
+<line x1="1020" y1="5903" x2="1020" y2="5937" stroke="#759c70" stroke-width="2"/>
 <g><title>XIII.3 Proposition: Gravitational normalisation in the projected coupled model. Formalisation: finite or conditional core. Lean lookup keys: 2. Page 199.</title>
-<circle cx="120" cy="5937" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="144" y="5942" class="number">XIII.3</text>
-<text x="238" y="5942" class="statement">Gravitational normalisation in the projected coupled model</text>
-<text x="1026" y="5942" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
+<line x1="1020" y1="5937" x2="1002" y2="5937" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="5937" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="114" y="5942" class="number">XIII.3</text>
+<text x="205" y="5942" class="statement">Gravitational normalisation in the projected coupled model</text>
+<text x="968" y="5942" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
 <circle cx="1300" cy="5887.0" r="15" fill="#4f8358" stroke="#b8d79e" stroke-width="2"/>
 <text x="1325" y="5882.0" text-anchor="start" class="label">XIII</text>
@@ -929,35 +1070,40 @@
 <path d="M1300 6152.0 C1445 6142.0 1480 6160.0 1520 6152.0" class="twig"/>
 <path d="M1300 6152.0 C1445 6142.0 1480 6160.0 1520 6152.0" class="twig2"/>
 <path d="M1566 6034 C1846 6020 2254 6024 2498 6060 C2550 6109.6 2546 6215.44 2506 6254 C2234 6285 1806 6282 1558 6258 C1512 6210.4 1514 6104.56 1566 6034Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1520" y1="6152.0" x2="1580" y2="6152.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="6071" class="section">Yang--Mills interface</text>
 <text x="2488" y="6070" text-anchor="end" class="summary">4 statements / 2 formal gaps</text>
 <g><title>XVII.1 Theorem: Confinement from the vortex condition. Formalisation: exact. Lean lookup keys: 2. Page 232.</title>
-<circle cx="1580" cy="6117" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="6122" class="number">XVII.1</text>
-<text x="1698" y="6122" class="statement">Confinement from the vortex condition</text>
+<line x1="1580" y1="6117" x2="1598" y2="6117" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="6117" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="6122" class="number">XVII.1</text>
+<text x="1725" y="6122" class="statement">Confinement from the vortex condition</text>
 <text x="2486" y="6122" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="6127" x2="1580" y2="6141" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="6117" x2="1580" y2="6151" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XVII.2 Lemma: The twist flows exactly. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 233.</title>
-<circle cx="1580" cy="6151" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 6151H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="6156" class="number">XVII.2</text>
-<text x="1698" y="6156" class="statement">The twist flows exactly</text>
+<line x1="1580" y1="6151" x2="1598" y2="6151" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="6151" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 6151H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="6156" class="number">XVII.2</text>
+<text x="1725" y="6156" class="statement">The twist flows exactly</text>
 <text x="2486" y="6156" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="6161" x2="1580" y2="6175" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="6151" x2="1580" y2="6185" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XVII.3 Lemma: The bounds hold in every twist sector. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 234.</title>
-<circle cx="1580" cy="6185" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M1576 6185H1584" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="1604" y="6190" class="number">XVII.3</text>
-<text x="1698" y="6190" class="statement">The bounds hold in every twist sector</text>
+<line x1="1580" y1="6185" x2="1598" y2="6185" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="1608" cy="6185" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M1604 6185H1612" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="1630" y="6190" class="number">XVII.3</text>
+<text x="1725" y="6190" class="statement">The bounds hold in every twist sector</text>
 <text x="2486" y="6190" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="1580" y1="6195" x2="1580" y2="6209" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1580" y1="6185" x2="1580" y2="6219" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>XVII.4 Lemma: Vortex free energy at the end of the flow. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 234.</title>
-<circle cx="1580" cy="6219" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="6224" class="number">XVII.4</text>
-<text x="1698" y="6224" class="statement">Vortex free energy at the end of the flow</text>
+<line x1="1580" y1="6219" x2="1598" y2="6219" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="6219" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="6224" class="number">XVII.4</text>
+<text x="1725" y="6224" class="statement">Vortex free energy at the end of the flow</text>
 <text x="2486" y="6224" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
 <circle cx="1300" cy="6152.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
@@ -966,53 +1112,60 @@
 <path d="M1300 6468.0 C1155 6458.0 1120 6476.0 1080 6468.0" class="twig"/>
 <path d="M1300 6468.0 C1155 6458.0 1120 6476.0 1080 6468.0" class="twig2"/>
 <path d="M106 6316 C386 6302 794 6306 1038 6342 C1090 6412.0 1086 6546.4 1046 6604 C774 6635 346 6632 98 6608 C52 6540.0 54 6405.6 106 6316Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2"/>
+<line x1="1080" y1="6468.0" x2="1020" y2="6468.0" stroke="#719a68" stroke-width="3"/>
 <text x="114" y="6353" class="section">Appendix A: percolation estimates</text>
 <text x="1028" y="6352" text-anchor="end" class="summary">6 statements / 5 formal gaps</text>
 <g><title>A.1 Lemma: Vertex addition. Formalisation: exact. Lean lookup keys: 1. Page 249.</title>
-<circle cx="120" cy="6399" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="144" y="6404" class="number">A.1</text>
-<text x="238" y="6404" class="statement">Vertex addition</text>
-<text x="1026" y="6404" text-anchor="end" class="status" fill="#a9cf94">exact</text>
+<line x1="1020" y1="6399" x2="1002" y2="6399" stroke="#759c70" stroke-width="2"/>
+<circle cx="992" cy="6399" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="114" y="6404" class="number">A.1</text>
+<text x="205" y="6404" class="statement">Vertex addition</text>
+<text x="968" y="6404" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="120" y1="6409" x2="120" y2="6423" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="6399" x2="1020" y2="6433" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>A.2 Lemma: Locality of births. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 250.</title>
-<circle cx="120" cy="6433" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 6433H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="6438" class="number">A.2</text>
-<text x="238" y="6438" class="statement">Locality of births</text>
-<text x="1026" y="6438" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="6433" x2="1002" y2="6433" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="6433" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 6433H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="6438" class="number">A.2</text>
+<text x="205" y="6438" class="statement">Locality of births</text>
+<text x="968" y="6438" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="6443" x2="120" y2="6457" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="6433" x2="1020" y2="6467" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>A.3 Lemma: Anchored dual. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 250.</title>
-<circle cx="120" cy="6467" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 6467H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="6472" class="number">A.3</text>
-<text x="238" y="6472" class="statement">Anchored dual</text>
-<text x="1026" y="6472" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="6467" x2="1002" y2="6467" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="6467" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 6467H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="6472" class="number">A.3</text>
+<text x="205" y="6472" class="statement">Anchored dual</text>
+<text x="968" y="6472" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="6477" x2="120" y2="6491" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="6467" x2="1020" y2="6501" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>A.4 Lemma: Stationary Weyl decomposition. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 251.</title>
-<circle cx="120" cy="6501" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 6501H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="6506" class="number">A.4</text>
-<text x="238" y="6506" class="statement">Stationary Weyl decomposition</text>
-<text x="1026" y="6506" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="6501" x2="1002" y2="6501" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="6501" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 6501H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="6506" class="number">A.4</text>
+<text x="205" y="6506" class="statement">Stationary Weyl decomposition</text>
+<text x="968" y="6506" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="6511" x2="120" y2="6525" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="6501" x2="1020" y2="6535" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>A.5 Theorem: Upper bound. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 252.</title>
-<circle cx="120" cy="6535" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 6535H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="6540" class="number">A.5</text>
-<text x="238" y="6540" class="statement">Upper bound</text>
-<text x="1026" y="6540" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="6535" x2="1002" y2="6535" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="6535" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 6535H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="6540" class="number">A.5</text>
+<text x="205" y="6540" class="statement">Upper bound</text>
+<text x="968" y="6540" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
-<line x1="120" y1="6545" x2="120" y2="6559" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="1020" y1="6535" x2="1020" y2="6569" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
 <g><title>A.6 Theorem: High density; conditional quantitative estimate. Formalisation: no Lean counterpart. Lean lookup keys: 0. Page 253.</title>
-<circle cx="120" cy="6569" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
-<path d="M116 6569H124" stroke="#94a4a8" stroke-width="1.5"/>
-<text x="144" y="6574" class="number">A.6</text>
-<text x="238" y="6574" class="statement">High density; conditional quantitative estimate</text>
-<text x="1026" y="6574" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
+<line x1="1020" y1="6569" x2="1002" y2="6569" stroke="#b1844b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="992" cy="6569" r="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M988 6569H996" stroke="#94a4a8" stroke-width="1.5"/>
+<text x="114" y="6574" class="number">A.6</text>
+<text x="205" y="6574" class="statement">High density; conditional quantitative estimate</text>
+<text x="968" y="6574" text-anchor="end" class="status" fill="#94a4a8">no counterpart</text>
 </g>
 <circle cx="1300" cy="6468.0" r="15" fill="#9a6e31" stroke="#efb258" stroke-width="2"/>
 <text x="1325" y="6463.0" text-anchor="start" class="label">A</text>
@@ -1020,33 +1173,38 @@
 <path d="M1300 6784.0 C1445 6774.0 1480 6792.0 1520 6784.0" class="twig"/>
 <path d="M1300 6784.0 C1445 6774.0 1480 6792.0 1520 6784.0" class="twig2"/>
 <path d="M1566 6666 C1846 6652 2254 6656 2498 6692 C2550 6741.6 2546 6847.44 2506 6886 C2234 6917 1806 6914 1558 6890 C1512 6842.4 1514 6736.56 1566 6666Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2"/>
+<line x1="1520" y1="6784.0" x2="1580" y2="6784.0" stroke="#719a68" stroke-width="3"/>
 <text x="1574" y="6703" class="section">Appendix E: finite completion results</text>
 <text x="2488" y="6702" text-anchor="end" class="summary">4 statements / 0 formal gaps</text>
 <g><title>E.1 Proposition: Minimal completion data. Formalisation: supporting lemmas or cited results. Lean lookup keys: 1. Page 271.</title>
-<circle cx="1580" cy="6749" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
-<text x="1604" y="6754" class="number">E.1</text>
-<text x="1698" y="6754" class="statement">Minimal completion data</text>
+<line x1="1580" y1="6749" x2="1598" y2="6749" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="6749" r="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="1630" y="6754" class="number">E.1</text>
+<text x="1725" y="6754" class="statement">Minimal completion data</text>
 <text x="2486" y="6754" text-anchor="end" class="status" fill="#c7b1df">support</text>
 </g>
-<line x1="1580" y1="6759" x2="1580" y2="6773" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="6749" x2="1580" y2="6783" stroke="#759c70" stroke-width="2"/>
 <g><title>E.2 Proposition: Summable finite Ward remainder. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 272.</title>
-<circle cx="1580" cy="6783" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="6788" class="number">E.2</text>
-<text x="1698" y="6788" class="statement">Summable finite Ward remainder</text>
+<line x1="1580" y1="6783" x2="1598" y2="6783" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="6783" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="6788" class="number">E.2</text>
+<text x="1725" y="6788" class="statement">Summable finite Ward remainder</text>
 <text x="2486" y="6788" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
-<line x1="1580" y1="6793" x2="1580" y2="6807" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="6783" x2="1580" y2="6817" stroke="#759c70" stroke-width="2"/>
 <g><title>E.3 Proposition: Combined finite gravity--Yang--Mills Ward remainder. Formalisation: exact. Lean lookup keys: 1. Page 272.</title>
-<circle cx="1580" cy="6817" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
-<text x="1604" y="6822" class="number">E.3</text>
-<text x="1698" y="6822" class="statement">Combined finite gravity-Yang-Mills Ward remainder</text>
+<line x1="1580" y1="6817" x2="1598" y2="6817" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="6817" r="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1630" y="6822" class="number">E.3</text>
+<text x="1725" y="6822" class="statement">Combined finite gravity-Yang-Mills Ward remainder</text>
 <text x="2486" y="6822" text-anchor="end" class="status" fill="#a9cf94">exact</text>
 </g>
-<line x1="1580" y1="6827" x2="1580" y2="6841" stroke="#759c70" stroke-width="2"/>
+<line x1="1580" y1="6817" x2="1580" y2="6851" stroke="#759c70" stroke-width="2"/>
 <g><title>E.4 Theorem: Periodic coexact compactness. Formalisation: finite or conditional core. Lean lookup keys: 1. Page 273.</title>
-<circle cx="1580" cy="6851" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
-<text x="1604" y="6856" class="number">E.4</text>
-<text x="1698" y="6856" class="statement">Periodic coexact compactness</text>
+<line x1="1580" y1="6851" x2="1598" y2="6851" stroke="#759c70" stroke-width="2"/>
+<circle cx="1608" cy="6851" r="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1630" y="6856" class="number">E.4</text>
+<text x="1725" y="6856" class="statement">Periodic coexact compactness</text>
 <text x="2486" y="6856" text-anchor="end" class="status" fill="#d0e4b5">finite/core</text>
 </g>
 <circle cx="1300" cy="6784.0" r="15" fill="#4f8358" stroke="#b8d79e" stroke-width="2"/>

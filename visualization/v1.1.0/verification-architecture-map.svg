@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4050" height="3100" viewBox="0 0 4050 3100" role="img" aria-labelledby="arch-title arch-desc">
+<title id="arch-title">Torus-Node v1.1.0 model architecture and formal-coverage map</title>
+<desc id="arch-desc">The main construction grows from the Torus node through the finite source toward the conditional continuum interface. Spacetime, gravity, gauge, electromagnetic, electroweak, strong and reflection-positive branches leave the core, sometimes merge again, and sometimes terminate at open hypotheses. Every manuscript statement is shown as a leaf within its sector.</desc>
+<defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131f"/><stop offset=".6" stop-color="#0b2630"/><stop offset="1" stop-color="#102d31"/></linearGradient>
+<marker id="ahead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1L8 5 1 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#edf5ee}.h{font:600 38px Georgia,serif}.sub{font-size:17px;fill:#bfd1c2}.boxh{font-size:22px;font-weight:600}.small{font-size:13px;fill:#aac0ad}.leaftext{font-size:12px;font-weight:600}.core{fill:none;stroke:#a4c982;stroke-width:10;stroke-linecap:round;marker-end:url(#ahead)}.branch{fill:none;stroke:#719b68;stroke-width:5;stroke-linecap:round;marker-end:url(#ahead)}.support{fill:none;stroke:#9d89b7;stroke-width:4;stroke-dasharray:9 7;marker-end:url(#ahead)}.open{fill:none;stroke:#d59a47;stroke-width:4;stroke-dasharray:10 7;marker-end:url(#ahead)}</style></defs>
+<rect width="4050" height="3100" rx="28" fill="url(#abg)"/>
+<text x="65" y="65" class="h">Torus-Node v1.1.0 - model architecture and proof-coverage branches</text>
+<text x="65" y="101" class="sub">The thick route is the common construction. Side branches may rejoin, remain auxiliary, or terminate at an open hypothesis.</text>
+<text x="65" y="132" class="small">Statement leaves show formal coverage. Section-level arrows describe the manuscript's construction, not declaration-level Lean proof dependencies.</text>
+<path d="M120 1300 C135 1300 150 1300 170 1300" class="core"/>
+<path d="M970 1220 C1600 1110 2270 1110 2900 1190" class="core"/>
+<path d="M3600 1190 C3640 1190 3660 1190 3700 1190" class="core"/>
+<path d="M760 990 C850 760 930 560 1030 420" class="branch"/>
+<path d="M1730 390 C1810 350 1870 350 1940 365" class="branch"/>
+<path d="M2640 365 C2740 360 2840 380 2920 410" class="branch"/>
+<path d="M3240 560 C3240 720 3240 850 3240 1000" class="branch"/>
+<path d="M970 1390 C1010 1500 1040 1600 1080 1660" class="branch"/>
+<path d="M1880 1600 C1950 1540 2010 1530 2070 1560" class="branch"/>
+<path d="M2770 1570 C2830 1570 2880 1600 2940 1660" class="branch"/>
+<path d="M1710 2040 C1850 2140 1940 2220 2070 2260" class="branch"/>
+<path d="M1450 2040 C1390 2140 1340 2210 1360 2290" class="branch"/>
+<path d="M1690 2440 C1760 2560 1810 2660 1870 2740" class="branch"/>
+<path d="M970 1100 C1350 850 1670 850 2050 895" class="branch"/>
+<path d="M2750 895 C2810 970 2850 1070 2900 1160" class="branch"/>
+<path d="M1880 1470 C2240 1040 2570 600 2920 430" class="branch"/>
+<path d="M470 530 C470 700 470 830 520 990" class="support"/>
+<path d="M1100 920 C980 930 900 1000 820 1080" class="support"/>
+<path d="M1800 920 C2200 920 2540 1030 2900 1160" class="support"/>
+<path d="M3640 1740 C3660 1740 3675 1740 3700 1740" class="open"/>
+<path d="M2770 2260 C2800 2260 2820 2260 2850 2260" class="open"/>
+<path d="M2570 2760 C2620 2760 2670 2760 2720 2760" class="open"/>
+<path d="M2750 840 C2780 840 2810 840 2840 840" class="open"/>
+<circle cx="88" cy="1300" r="31" fill="#9fc981" stroke="#e1efd3" stroke-width="3"/>
+<text x="88" y="1306" text-anchor="middle" class="boxh">S</text>
+<text x="58" y="1355" class="small">START: II.1 Torus node</text>
+<circle cx="3730" cy="1190" r="31" fill="#87ad70" stroke="#d9eac8" stroke-width="3"/>
+<text x="3730" y="1197" text-anchor="middle" class="boxh">E</text>
+<text x="3370" y="1242" class="small">END OF MAIN CONSTRUCTION: conditional continuum interface</text>
+<circle cx="3730" cy="1740" r="27" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="3730" y="1746" text-anchor="middle" class="leaftext">H1</text>
+<text x="3768" y="1745" class="small">Wilson photon - open</text>
+<circle cx="2880" cy="2260" r="27" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="2880" y="2266" text-anchor="middle" class="leaftext">H2</text>
+<text x="2918" y="2265" class="small">Electroweak gap - open</text>
+<circle cx="2750" cy="2760" r="27" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="2750" y="2766" text-anchor="middle" class="leaftext">H3</text>
+<text x="2788" y="2765" class="small">Yang--Mills gap - open</text>
+<circle cx="2870" cy="840" r="27" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="2870" y="846" text-anchor="middle" class="leaftext">H4</text>
+<text x="2908" y="845" class="small">Averaged reflection positivity - open</text>
+<path d="M162 170 C330.0 158 624.0 162 782 196 C828 285.2 825 429.2 788 512 C624.0 542 316.0 540 155 516 C113 422.0 115 270.8 162 170Z" fill="#0f2c2a" stroke="#9d89b7" stroke-width="2.2"/>
+<text x="165" y="213" class="boxh">Percolation support</text>
+<text x="778" y="212" text-anchor="end" class="small">6 statements / 5 gaps</text>
+<g><title>A.1 Lemma: Vertex addition. exact.</title><ellipse cx="172.0" cy="258" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="197.0" y="263" class="leaftext">A.1</text></g>
+<g><title>A.2 Lemma: Locality of births. no Lean counterpart.</title><ellipse cx="172.0" cy="296" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="197.0" y="301" class="leaftext">A.2</text></g>
+<g><title>A.3 Lemma: Anchored dual. no Lean counterpart.</title><ellipse cx="172.0" cy="334" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="197.0" y="339" class="leaftext">A.3</text></g>
+<g><title>A.4 Lemma: Stationary Weyl decomposition. no Lean counterpart.</title><ellipse cx="172.0" cy="372" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="197.0" y="377" class="leaftext">A.4</text></g>
+<g><title>A.5 Theorem: Upper bound. no Lean counterpart.</title><ellipse cx="172.0" cy="410" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="197.0" y="415" class="leaftext">A.5</text></g>
+<g><title>A.6 Theorem: High density; conditional quantitative estimate. no Lean counterpart.</title><ellipse cx="172.0" cy="448" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="197.0" y="453" class="leaftext">A.6</text></g>
+<path d="M1072 180 C1240.0 168 1534.0 172 1692 206 C1738 317.6 1735 489.59999999999997 1698 592 C1534.0 622 1226.0 620 1065 596 C1023 481.0 1025 300.4 1072 180Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="1075" y="223" class="boxh">Spacetime</text>
+<text x="1688" y="222" text-anchor="end" class="small">10 statements / 3 gaps</text>
+<g><title>IV.1 Theorem: Dimension of the marked cover. no Lean counterpart.</title><ellipse cx="1082.0" cy="268" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1107.0" y="273" class="leaftext">IV.1</text></g>
+<g><title>IV.2 Corollary: The modular quotient is an orbifold. supporting lemmas or cited results.</title><ellipse cx="1082.0" cy="306" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="1107.0" y="311" class="leaftext">IV.2</text></g>
+<g><title>IV.3 Theorem: Time axis and arrow of time. finite or conditional core.</title><ellipse cx="1082.0" cy="344" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1107.0" y="349" class="leaftext">IV.3</text></g>
+<g><title>IV.4 Lemma: Locality of the $D_4$ moves. exact.</title><ellipse cx="1082.0" cy="382" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1107.0" y="387" class="leaftext">IV.4</text></g>
+<g><title>IV.5 Theorem: Reflection positivity of the finite certification lattice. no Lean counterpart.</title><ellipse cx="1082.0" cy="420" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1107.0" y="425" class="leaftext">IV.5</text></g>
+<g><title>IV.7 Theorem: Signature. finite or conditional core.</title><ellipse cx="1432.0" cy="268" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1457.0" y="273" class="leaftext">IV.7</text></g>
+<g><title>IV.8 Theorem: Annealed reflection positivity. no Lean counterpart.</title><ellipse cx="1432.0" cy="306" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1457.0" y="311" class="leaftext">IV.8</text></g>
+<g><title>IV.9 Proposition: Common light cone. finite or conditional core.</title><ellipse cx="1432.0" cy="344" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1457.0" y="349" class="leaftext">IV.9</text></g>
+<g><title>IV.10 Lemma: Quartic term of the $D_4$ dispersion. exact.</title><ellipse cx="1432.0" cy="382" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1457.0" y="387" class="leaftext">IV.10</text></g>
+<g><title>IV.11 Theorem: Euclidean invariance of the Poisson average. finite or conditional core.</title><ellipse cx="1432.0" cy="420" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1457.0" y="425" class="leaftext">IV.11</text></g>
+<path d="M1982 150 C2150.0 138 2444.0 142 2602 176 C2648 287.6 2645 459.59999999999997 2608 562 C2444.0 592 2136.0 590 1975 566 C1933 451.0 1935 270.4 1982 150Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="1985" y="193" class="boxh">Gravity</text>
+<text x="2598" y="192" text-anchor="end" class="small">10 statements / 6 gaps</text>
+<g><title>V.1 Theorem: Relational diffeomorphism invariance. finite or conditional core.</title><ellipse cx="1992.0" cy="238" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2017.0" y="243" class="leaftext">V.1</text></g>
+<g><title>V.2 Corollary: No graviton mass. finite or conditional core.</title><ellipse cx="1992.0" cy="276" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2017.0" y="281" class="leaftext">V.2</text></g>
+<g><title>V.3 Corollary: Local quadratic form of the Poisson ensemble. no Lean counterpart.</title><ellipse cx="1992.0" cy="314" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2017.0" y="319" class="leaftext">V.3</text></g>
+<g><title>V.5 Theorem: Unimodular Einstein gravity at low energy. no Lean counterpart.</title><ellipse cx="1992.0" cy="352" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2017.0" y="357" class="leaftext">V.5</text></g>
+<g><title>V.7 Proposition: No massless composite spin-2 in the minimal model. no Lean counterpart.</title><ellipse cx="1992.0" cy="390" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2017.0" y="395" class="leaftext">V.7</text></g>
+<g><title>V.8 Proposition: Gravity--gauge relation; finite numerical evaluation. supporting lemmas or cited results.</title><ellipse cx="2342.0" cy="238" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="2367.0" y="243" class="leaftext">V.8</text></g>
+<g><title>V.10 Proposition: Black-hole entropy; spectral-regularisation input. no Lean counterpart.</title><ellipse cx="2342.0" cy="276" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2367.0" y="281" class="leaftext">V.10</text></g>
+<g><title>V.13 Theorem: Dynamical unimodular gravity. no Lean counterpart.</title><ellipse cx="2342.0" cy="314" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2367.0" y="319" class="leaftext">V.13</text></g>
+<g><title>V.14 Proposition: Reflection positivity of the relational gravitational measure. finite or conditional core.</title><ellipse cx="2342.0" cy="352" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2367.0" y="357" class="leaftext">V.14</text></g>
+<g><title>V.15 Proposition: Integer volume removes the singularity ambiguity. no Lean counterpart.</title><ellipse cx="2342.0" cy="390" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2367.0" y="395" class="leaftext">V.15</text></g>
+<path d="M2962 260 C3115.0 248 3388.0 252 3532 286 C3578 356.0 3575 476.0 3538 542 C3388.0 572 3102.0 570 2955 546 C2913 470.0 2915 344.0 2962 260Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2.2"/>
+<text x="2965" y="303" class="boxh">Coupled specialisations</text>
+<text x="3528" y="302" text-anchor="end" class="small">3 statements / 0 gaps</text>
+<g><title>XIII.1 Proposition: Common physical block. exact.</title><ellipse cx="2972.0" cy="348" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2997.0" y="353" class="leaftext">XIII.1</text></g>
+<g><title>XIII.2 Proposition: Hecke cosets and the $D_4$ moves. finite or conditional core.</title><ellipse cx="2972.0" cy="386" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2997.0" y="391" class="leaftext">XIII.2</text></g>
+<g><title>XIII.3 Proposition: Gravitational normalisation in the projected coupled model. finite or conditional core.</title><ellipse cx="2972.0" cy="424" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2997.0" y="429" class="leaftext">XIII.3</text></g>
+<path d="M1142 760 C1310.0 748 1604.0 752 1762 786 C1808 865.6 1805 997.6 1768 1072 C1604.0 1102 1296.0 1100 1135 1076 C1093 991.0 1095 852.4 1142 760Z" fill="#0f2c2a" stroke="#9d89b7" stroke-width="2.2"/>
+<text x="1145" y="803" class="boxh">Finite-completion support</text>
+<text x="1758" y="802" text-anchor="end" class="small">4 statements / 0 gaps</text>
+<g><title>E.1 Proposition: Minimal completion data. supporting lemmas or cited results.</title><ellipse cx="1152.0" cy="848" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="1177.0" y="853" class="leaftext">E.1</text></g>
+<g><title>E.2 Proposition: Summable finite Ward remainder. finite or conditional core.</title><ellipse cx="1152.0" cy="886" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1177.0" y="891" class="leaftext">E.2</text></g>
+<g><title>E.3 Proposition: Combined finite gravity--Yang--Mills Ward remainder. exact.</title><ellipse cx="1152.0" cy="924" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1177.0" y="929" class="leaftext">E.3</text></g>
+<g><title>E.4 Theorem: Periodic coexact compactness. finite or conditional core.</title><ellipse cx="1152.0" cy="962" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1177.0" y="967" class="leaftext">E.4</text></g>
+<path d="M2092 720 C2260.0 708 2554.0 712 2712 746 C2758 832.0 2755 972.0 2718 1052 C2554.0 1082 2246.0 1080 2085 1056 C2043 965.0 2045 818.0 2092 720Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="2095" y="763" class="boxh">Reflection positivity</text>
+<text x="2708" y="762" text-anchor="end" class="small">5 statements / 1 gaps</text>
+<g><title>XI.2 Proposition: Reflection positivity under the stated finite assumptions. supporting lemmas or cited results.</title><ellipse cx="2102.0" cy="808" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="2127.0" y="813" class="leaftext">XI.2</text></g>
+<g><title>XI.3 Theorem: K\&quot;all\&#x27;en--Lehmann marked-Poisson rotor reflection positivity. finite or conditional core.</title><ellipse cx="2102.0" cy="846" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2127.0" y="851" class="leaftext">XI.3</text></g>
+<g><title>XI.4 Corollary: Local Gaussian-bath realisation. finite or conditional core.</title><ellipse cx="2102.0" cy="884" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2127.0" y="889" class="leaftext">XI.4</text></g>
+<g><title>XI.5 Theorem: Infinite-volume RP for the explicit Wilson--Higgs representative. no Lean counterpart.</title><ellipse cx="2102.0" cy="922" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2127.0" y="927" class="leaftext">XI.5</text></g>
+<g><title>XI.6 Theorem: Reflection-positive source-derived link states. exact.</title><ellipse cx="2102.0" cy="960" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2127.0" y="965" class="leaftext">XI.6</text></g>
+<path d="M212 990 C410.0 978 746.0 982 932 1016 C978 1204.4 975 1472.4 938 1642 C746.0 1672 394.0 1670 205 1646 C163 1459.0 165 1177.6 212 990Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2.2"/>
+<text x="215" y="1033" class="boxh">Source and finite completion</text>
+<text x="928" y="1032" text-anchor="end" class="small">18 statements / 0 gaps</text>
+<g><title>III.1 Definition: Source configuration. exact.</title><ellipse cx="222.0" cy="1078" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1083" class="leaftext">III.1</text></g>
+<g><title>III.2 Proposition: Poisson law from void probabilities. exact.</title><ellipse cx="222.0" cy="1116" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1121" class="leaftext">III.2</text></g>
+<g><title>III.3 Lemma: Mapping theorem. exact.</title><ellipse cx="222.0" cy="1154" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1159" class="leaftext">III.3</text></g>
+<g><title>III.4 Lemma: Spatial independence. exact.</title><ellipse cx="222.0" cy="1192" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1197" class="leaftext">III.4</text></g>
+<g><title>III.5 Definition: Global data coordinates and the $D_4$ chart. exact.</title><ellipse cx="222.0" cy="1230" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1235" class="leaftext">III.5</text></g>
+<g><title>III.6 Proposition: Compatibility of area and $D_4$ valuations. exact.</title><ellipse cx="222.0" cy="1268" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1273" class="leaftext">III.6</text></g>
+<g><title>III.7 Definition: Determinant valuation and source weight. exact.</title><ellipse cx="222.0" cy="1306" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1311" class="leaftext">III.7</text></g>
+<g><title>III.9 Proposition: Sector split of the moves. exact.</title><ellipse cx="222.0" cy="1344" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1349" class="leaftext">III.9</text></g>
+<g><title>III.10 Corollary: A distinguished axis. exact.</title><ellipse cx="222.0" cy="1382" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="247.0" y="1387" class="leaftext">III.10</text></g>
+<g><title>III.12 Theorem: The unrestricted kernel does not define a source. finite or conditional core.</title><ellipse cx="622.0" cy="1078" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="647.0" y="1083" class="leaftext">III.12</text></g>
+<g><title>III.13 Proposition: Simultaneous finite retention. exact.</title><ellipse cx="622.0" cy="1116" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="647.0" y="1121" class="leaftext">III.13</text></g>
+<g><title>III.14 Definition: Finite source and probability law. exact.</title><ellipse cx="622.0" cy="1154" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="647.0" y="1159" class="leaftext">III.14</text></g>
+<g><title>III.15 Definition: Fields, state--field map and fixed input data. exact.</title><ellipse cx="622.0" cy="1192" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="647.0" y="1197" class="leaftext">III.15</text></g>
+<g><title>III.16 Definition: Action, reference measure and reflection. supporting lemmas or cited results.</title><ellipse cx="622.0" cy="1230" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="647.0" y="1235" class="leaftext">III.16</text></g>
+<g><title>III.17 Proposition: Well-defined finite model. finite or conditional core.</title><ellipse cx="622.0" cy="1268" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="647.0" y="1273" class="leaftext">III.17</text></g>
+<g><title>III.18 Lemma: Non-amplification after positive history blocking. exact.</title><ellipse cx="622.0" cy="1306" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="647.0" y="1311" class="leaftext">III.18</text></g>
+<g><title>III.19 Proposition: Uniform second moment of clock increments. exact.</title><ellipse cx="622.0" cy="1344" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="647.0" y="1349" class="leaftext">III.19</text></g>
+<g><title>III.20 Theorem: Continuum topology of the centred clock fluctuation. finite or conditional core.</title><ellipse cx="622.0" cy="1382" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="647.0" y="1387" class="leaftext">III.20</text></g>
+<path d="M2942 1000 C3110.0 988 3404.0 992 3562 1026 C3608 1124.8 3605 1280.8 3568 1372 C3404.0 1402 3096.0 1400 2935 1376 C2893 1273.0 2895 1109.2 2942 1000Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="2945" y="1043" class="boxh">Continuum interface</text>
+<text x="3558" y="1042" text-anchor="end" class="small">5 statements / 2 gaps</text>
+<g><title>XII.1 Theorem: Conditional source-to-continuum theorem. finite or conditional core.</title><ellipse cx="2952.0" cy="1088" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2977.0" y="1093" class="leaftext">XII.1</text></g>
+<g><title>XII.2 Proposition: Same-source ordered-product link blocking. finite or conditional core.</title><ellipse cx="2952.0" cy="1126" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2977.0" y="1131" class="leaftext">XII.2</text></g>
+<g><title>XII.3 Proposition: All-volume Gibbs and reflection-positive state. no Lean counterpart.</title><ellipse cx="2952.0" cy="1164" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2977.0" y="1169" class="leaftext">XII.3</text></g>
+<g><title>XII.4 Proposition: Conditional Ward-transverse pole continuation. finite or conditional core.</title><ellipse cx="2952.0" cy="1202" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2977.0" y="1207" class="leaftext">XII.4</text></g>
+<g><title>XII.5 Theorem: Composite non-identifiability of the unrestricted raw data. no Lean counterpart.</title><ellipse cx="2952.0" cy="1240" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2977.0" y="1245" class="leaftext">XII.5</text></g>
+<path d="M1122 1320 C1320.0 1308 1656.0 1312 1842 1346 C1888 1550.4 1885 1838.4 1848 2022 C1656.0 2052 1304.0 2050 1115 2026 C1073 1824.0 1075 1521.6 1122 1320Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="1125" y="1363" class="boxh">Gauge and chiral matter</text>
+<text x="1838" y="1362" text-anchor="end" class="small">20 statements / 6 gaps</text>
+<g><title>VI.1 Definition: Source move operator. exact.</title><ellipse cx="1132.0" cy="1408" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1157.0" y="1413" class="leaftext">VI.1</text></g>
+<g><title>VI.2 Proposition: Spectrum and equivariance of the move operator. finite or conditional core.</title><ellipse cx="1132.0" cy="1446" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1157.0" y="1451" class="leaftext">VI.2</text></g>
+<g><title>VI.4 Theorem: Gauge group. supporting lemmas or cited results.</title><ellipse cx="1132.0" cy="1484" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="1157.0" y="1489" class="leaftext">VI.4</text></g>
+<g><title>VI.6 Proposition: Minimal local right controls; exact finite calculation. finite or conditional core.</title><ellipse cx="1132.0" cy="1522" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1157.0" y="1527" class="leaftext">VI.6</text></g>
+<g><title>VI.7 Proposition: Covariant source-derived polar links. no Lean counterpart.</title><ellipse cx="1132.0" cy="1560" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1157.0" y="1565" class="leaftext">VI.7</text></g>
+<g><title>VI.8 Proposition: Classical scaling of the polar links. no Lean counterpart.</title><ellipse cx="1132.0" cy="1598" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1157.0" y="1603" class="leaftext">VI.8</text></g>
+<g><title>VI.9 Definition: Torus wave law. exact.</title><ellipse cx="1132.0" cy="1636" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1157.0" y="1641" class="leaftext">VI.9</text></g>
+<g><title>VI.10 Proposition: Uniform area-bath coupling. exact.</title><ellipse cx="1132.0" cy="1674" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1157.0" y="1679" class="leaftext">VI.10</text></g>
+<g><title>VI.11 Proposition: Contraction of the finite spatial-move renormalisation; computer-assisted. finite or conditional core.</title><ellipse cx="1132.0" cy="1712" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1157.0" y="1717" class="leaftext">VI.11</text></g>
+<g><title>VI.12 Proposition: Leakage of the full append-word operator. exact.</title><ellipse cx="1132.0" cy="1750" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1157.0" y="1755" class="leaftext">VI.12</text></g>
+<g><title>VI.13 Theorem: Exact reduced history marginal for all-pair memory. exact.</title><ellipse cx="1532.0" cy="1408" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1557.0" y="1413" class="leaftext">VI.13</text></g>
+<g><title>VI.14 Theorem: Physical-time lift. finite or conditional core.</title><ellipse cx="1532.0" cy="1446" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1557.0" y="1451" class="leaftext">VI.14</text></g>
+<g><title>VI.15 Theorem: Closed-walk expansion of the induced measure. no Lean counterpart.</title><ellipse cx="1532.0" cy="1484" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1557.0" y="1489" class="leaftext">VI.15</text></g>
+<g><title>VI.16 Lemma: Exponential decay of matter propagators. finite or conditional core.</title><ellipse cx="1532.0" cy="1522" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1557.0" y="1527" class="leaftext">VI.16</text></g>
+<g><title>VI.18 Theorem: Chirality, charges and anomalies. finite or conditional core.</title><ellipse cx="1532.0" cy="1560" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1557.0" y="1565" class="leaftext">VI.18</text></g>
+<g><title>VI.20 Proposition: Vacuum catalogue; exhaustive computation. no Lean counterpart.</title><ellipse cx="1532.0" cy="1598" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1557.0" y="1603" class="leaftext">VI.20</text></g>
+<g><title>VI.21 Proposition: Minimal history-line realisation of hypercharge. exact.</title><ellipse cx="1532.0" cy="1636" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1557.0" y="1641" class="leaftext">VI.21</text></g>
+<g><title>VI.22 Proposition: No extra massless $U(1)$; computer-assisted. exact.</title><ellipse cx="1532.0" cy="1674" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1557.0" y="1679" class="leaftext">VI.22</text></g>
+<g><title>VI.23 Theorem: Coupling values are not fixed. no Lean counterpart.</title><ellipse cx="1532.0" cy="1712" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1557.0" y="1717" class="leaftext">VI.23</text></g>
+<g><title>VI.24 Proposition: Failure of the reverse derivation in the declared catalogue. no Lean counterpart.</title><ellipse cx="1532.0" cy="1750" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1557.0" y="1755" class="leaftext">VI.24</text></g>
+<path d="M2112 1410 C2280.0 1398 2574.0 1402 2732 1436 C2778 1512.4 2775 1640.4 2738 1712 C2574.0 1742 2266.0 1740 2105 1716 C2063 1634.0 2065 1499.6 2112 1410Z" fill="#0f2c2a" stroke="#6f9f70" stroke-width="2.2"/>
+<text x="2115" y="1453" class="boxh">Wave and resonance</text>
+<text x="2728" y="1452" text-anchor="end" class="small">4 statements / 0 gaps</text>
+<g><title>VII.1 Proposition: Helical pair. supporting lemmas or cited results.</title><ellipse cx="2122.0" cy="1498" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="2147.0" y="1503" class="leaftext">VII.1</text></g>
+<g><title>VII.2 Proposition: Resonance makes spatial-move retention exact. supporting lemmas or cited results.</title><ellipse cx="2122.0" cy="1536" rx="17" ry="9" fill="#706487" stroke="#c7b1df" stroke-width="2"/><text x="2147.0" y="1541" class="leaftext">VII.2</text></g>
+<g><title>VII.4 Proposition: Stability of the wave--geometry Hamiltonian. exact.</title><ellipse cx="2122.0" cy="1574" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2147.0" y="1579" class="leaftext">VII.4</text></g>
+<g><title>VII.6 Proposition: Properties of the wave--rotor Hamiltonian. finite or conditional core.</title><ellipse cx="2122.0" cy="1612" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2147.0" y="1617" class="leaftext">VII.6</text></g>
+<path d="M2982 1480 C3150.0 1468 3444.0 1472 3602 1506 C3648 1646.4 3645 1854.4 3608 1982 C3444.0 2012 3136.0 2010 2975 1986 C2933 1844.0 2935 1625.6 2982 1480Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="2985" y="1523" class="boxh">Electromagnetism</text>
+<text x="3598" y="1522" text-anchor="end" class="small">15 statements / 6 gaps</text>
+<g><title>VIII.1 Theorem: Uniqueness of the Maxwell form. exact.</title><ellipse cx="2992.0" cy="1568" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="3017.0" y="1573" class="leaftext">VIII.1</text></g>
+<g><title>VIII.3 Theorem: No confinement of the Villain $U(1)$; computer-assisted. no Lean counterpart.</title><ellipse cx="2992.0" cy="1606" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="3017.0" y="1611" class="leaftext">VIII.3</text></g>
+<g><title>VIII.4 Lemma: Gauss-law lemma. exact.</title><ellipse cx="2992.0" cy="1644" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="3017.0" y="1649" class="leaftext">VIII.4</text></g>
+<g><title>VIII.5 Theorem: Villain photon; computer-assisted. finite or conditional core.</title><ellipse cx="2992.0" cy="1682" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="3017.0" y="1687" class="leaftext">VIII.5</text></g>
+<g><title>VIII.6 Lemma: Hartman--Watson mixture. no Lean counterpart.</title><ellipse cx="2992.0" cy="1720" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="3017.0" y="1725" class="leaftext">VIII.6</text></g>
+<g><title>VIII.7 Theorem: Continuous Wilson photon. finite or conditional core.</title><ellipse cx="2992.0" cy="1758" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="3017.0" y="1763" class="leaftext">VIII.7</text></g>
+<g><title>VIII.9 Lemma: Rank-one defect. exact.</title><ellipse cx="2992.0" cy="1796" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="3017.0" y="1801" class="leaftext">VIII.9</text></g>
+<g><title>VIII.10 Theorem: Poisson Gaussian photon. no Lean counterpart.</title><ellipse cx="2992.0" cy="1834" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="3017.0" y="1839" class="leaftext">VIII.10</text></g>
+<g><title>VIII.12 Lemma: Holonomies of holes decouple. exact.</title><ellipse cx="3342.0" cy="1568" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="3367.0" y="1573" class="leaftext">VIII.12</text></g>
+<g><title>VIII.13 Theorem: Cell formula. no Lean counterpart.</title><ellipse cx="3342.0" cy="1606" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="3367.0" y="1611" class="leaftext">VIII.13</text></g>
+<g><title>VIII.14 Theorem: Isotropy. exact.</title><ellipse cx="3342.0" cy="1644" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="3367.0" y="1649" class="leaftext">VIII.14</text></g>
+<g><title>VIII.15 Theorem: Per-sample lower bound. finite or conditional core.</title><ellipse cx="3342.0" cy="1682" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="3367.0" y="1687" class="leaftext">VIII.15</text></g>
+<g><title>VIII.16 Proposition: Finite character-flux comparison. no Lean counterpart.</title><ellipse cx="3342.0" cy="1720" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="3367.0" y="1725" class="leaftext">VIII.16</text></g>
+<g><title>VIII.17 Proposition: Periodic transverse projector. exact.</title><ellipse cx="3342.0" cy="1758" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="3367.0" y="1763" class="leaftext">VIII.17</text></g>
+<g><title>VIII.18 Lemma: Periodic transverse-rank formula. no Lean counterpart.</title><ellipse cx="3342.0" cy="1796" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="3367.0" y="1801" class="leaftext">VIII.18</text></g>
+<path d="M2112 2020 C2280.0 2008 2574.0 2012 2732 2046 C2778 2180.0 2775 2380.0 2738 2502 C2574.0 2532 2266.0 2530 2105 2506 C2063 2370.0 2065 2160.0 2112 2020Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="2115" y="2063" class="boxh">Electroweak sector</text>
+<text x="2728" y="2062" text-anchor="end" class="small">14 statements / 5 gaps</text>
+<g><title>IX.1 Proposition: Rank obstruction and compensated cycle completion. finite or conditional core.</title><ellipse cx="2122.0" cy="2108" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2147.0" y="2113" class="leaftext">IX.1</text></g>
+<g><title>IX.2 Theorem: Structure of partial breaking. exact.</title><ellipse cx="2122.0" cy="2146" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2147.0" y="2151" class="leaftext">IX.2</text></g>
+<g><title>IX.3 Theorem: Reflection positivity in the finite certification lattice. no Lean counterpart.</title><ellipse cx="2122.0" cy="2184" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2147.0" y="2189" class="leaftext">IX.3</text></g>
+<g><title>IX.4 Theorem: Gaussian level. finite or conditional core.</title><ellipse cx="2122.0" cy="2222" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2147.0" y="2227" class="leaftext">IX.4</text></g>
+<g><title>IX.5 Theorem: All orders of perturbation theory. finite or conditional core.</title><ellipse cx="2122.0" cy="2260" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2147.0" y="2265" class="leaftext">IX.5</text></g>
+<g><title>IX.6 Theorem: Uniqueness of the electroweak state. no Lean counterpart.</title><ellipse cx="2122.0" cy="2298" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2147.0" y="2303" class="leaftext">IX.6</text></g>
+<g><title>IX.7 Proposition: Reduction. finite or conditional core.</title><ellipse cx="2122.0" cy="2336" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="2147.0" y="2341" class="leaftext">IX.7</text></g>
+<g><title>IX.9 Proposition: Same-measure Ward and RP retention. no Lean counterpart.</title><ellipse cx="2472.0" cy="2108" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2497.0" y="2113" class="leaftext">IX.9</text></g>
+<g><title>IX.12 Proposition: Finite low-order data do not prove the analytic polymer bound. exact.</title><ellipse cx="2472.0" cy="2146" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2497.0" y="2151" class="leaftext">IX.12</text></g>
+<g><title>IX.13 Lemma: Exact scalar Gaussian quartic fluctuation. exact.</title><ellipse cx="2472.0" cy="2184" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2497.0" y="2189" class="leaftext">IX.13</text></g>
+<g><title>IX.14 Lemma: Exact scalar Wilson remainder. exact.</title><ellipse cx="2472.0" cy="2222" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2497.0" y="2227" class="leaftext">IX.14</text></g>
+<g><title>IX.15 Proposition: The unspecialised source does not determine the EW gap. no Lean counterpart.</title><ellipse cx="2472.0" cy="2260" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2497.0" y="2265" class="leaftext">IX.15</text></g>
+<g><title>IX.20 Definition: Higgs-stability condition. exact.</title><ellipse cx="2472.0" cy="2298" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="2497.0" y="2303" class="leaftext">IX.20</text></g>
+<g><title>IX.21 Proposition: Fixed-input stability benchmarks; numerical. no Lean counterpart.</title><ellipse cx="2472.0" cy="2336" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="2497.0" y="2341" class="leaftext">IX.21</text></g>
+<path d="M1082 2290 C1235.0 2278 1508.0 2282 1652 2316 C1698 2386.0 1695 2506.0 1658 2572 C1508.0 2602 1222.0 2600 1075 2576 C1033 2500.0 1035 2374.0 1082 2290Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="1085" y="2333" class="boxh">Strong sector</text>
+<text x="1648" y="2332" text-anchor="end" class="small">3 statements / 2 gaps</text>
+<g><title>X.1 Theorem: Structure of the strong sector. finite or conditional core.</title><ellipse cx="1092.0" cy="2378" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1117.0" y="2383" class="leaftext">X.1</text></g>
+<g><title>X.2 Proposition: The gap is the general Yang--Mills problem. no Lean counterpart.</title><ellipse cx="1092.0" cy="2416" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1117.0" y="2421" class="leaftext">X.2</text></g>
+<g><title>X.3 Proposition: Positive Wilson term on the source-derived finite links. no Lean counterpart.</title><ellipse cx="1092.0" cy="2454" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1117.0" y="2459" class="leaftext">X.3</text></g>
+<path d="M1912 2600 C2080.0 2588 2374.0 2592 2532 2626 C2578 2702.4 2575 2830.4 2538 2902 C2374.0 2932 2066.0 2930 1905 2906 C1863 2824.0 1865 2689.6 1912 2600Z" fill="#0f2c2a" stroke="#d39a4b" stroke-width="2.2"/>
+<text x="1915" y="2643" class="boxh">Yang--Mills interface</text>
+<text x="2528" y="2642" text-anchor="end" class="small">4 statements / 2 gaps</text>
+<g><title>XVII.1 Theorem: Confinement from the vortex condition. exact.</title><ellipse cx="1922.0" cy="2688" rx="17" ry="9" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/><text x="1947.0" y="2693" class="leaftext">XVII.1</text></g>
+<g><title>XVII.2 Lemma: The twist flows exactly. no Lean counterpart.</title><ellipse cx="1922.0" cy="2726" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1947.0" y="2731" class="leaftext">XVII.2</text></g>
+<g><title>XVII.3 Lemma: The bounds hold in every twist sector. no Lean counterpart.</title><ellipse cx="1922.0" cy="2764" rx="17" ry="9" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/><text x="1947.0" y="2769" class="leaftext">XVII.3</text></g>
+<g><title>XVII.4 Lemma: Vortex free energy at the end of the flow. finite or conditional core.</title><ellipse cx="1922.0" cy="2802" rx="17" ry="9" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/><text x="1947.0" y="2807" class="leaftext">XVII.4</text></g>
+<g transform="translate(65 3025)"><line x1="0" y1="0" x2="75" y2="0" class="core"/><text x="90" y="5" class="small">common construction</text><line x1="300" y1="0" x2="375" y2="0" class="branch"/><text x="390" y="5" class="small">derived branch or re-entry</text><line x1="680" y1="0" x2="755" y2="0" class="support"/><text x="770" y="5" class="small">auxiliary support</text><line x1="1010" y1="0" x2="1085" y2="0" class="open"/><text x="1100" y="5" class="small">open termination</text></g>
+<text x="3985" y="3060" text-anchor="end" class="small">All 126 statements are present: II.1 at START, 4 hypotheses at open endpoints, and 121 leaves inside the sector branches.</text>
+<text x="3985" y="3082" text-anchor="end" class="small">For exact declaration-level dependency, use a Lean dependency export; this architecture does not infer unrecorded theorem edges.</text>
+</svg>

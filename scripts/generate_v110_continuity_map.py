@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "visualization" / "v1.1.0" / "proof-map.json"
 OUTPUT = ROOT / "visualization" / "v1.1.0" / "verification-continuity-map.svg"
+ARCH_OUTPUT = ROOT / "visualization" / "v1.1.0" / "verification-architecture-map.svg"
 
 GROUP_NAMES = {
     "II": "Starting object",
@@ -91,7 +92,7 @@ def render(rows: list[dict[str, object]]) -> str:
 <rect width="{width}" height="{height}" rx="28" fill="url(#bg)"/>
 <text x="70" y="66" class="heading">Torus-Node v1.1.0 - 126-statement continuity map</text>
 <text x="70" y="101" class="subtitle">Start and endpoint are explicit; every theorem, proposition, lemma, corollary, definition and hypothesis is shown.</text>
-<text x="70" y="132" class="note">Central vine = manuscript order. Branches = sections. Node links = formal-coverage continuity, not proof dependency.</text><g transform="translate(72 176)">''']
+<text x="70" y="132" class="note">Thin central vine = manuscript order. Green segments = covered transitions. Amber dashes = transitions across formal gaps. Internal twigs = statements, not proof dependencies.</text><g transform="translate(72 176)">''']
     lx = 0
     for key in ("exact", "finite-core", "supporting", "hypothesis", "other"):
         fill, stroke, label = STATUS[key]
@@ -123,12 +124,23 @@ def render(rows: list[dict[str, object]]) -> str:
         mid = (a + b) / 2
         trunk += f' C{trunk_x - 18} {mid - 35} {trunk_x + 18} {mid + 35} {trunk_x} {b}'
     trunk += f' C{trunk_x - 18} {centres[-1] + 60} {trunk_x + 14} {end_y - 55} {trunk_x} {end_y}'
-    parts += [f'<path d="{trunk}" class="vine" marker-end="url(#arrow)"/>', f'<path d="{trunk}" class="vine2"/>']
+    parts.append(f'<path d="{trunk}" class="vine" opacity=".32"/>')
+    points = [start_y + 25, *centres, end_y]
+    point_gaps = [0, *(sum(str(item["status"]) in {"hypothesis", "other"} for item in items) for _, items, _, _, _ in layouts), 0]
+    for segment_index, (a, b) in enumerate(zip(points, points[1:])):
+        mid = (a + b) / 2
+        segment = f'M{trunk_x} {a} C{trunk_x - 18} {mid - 30} {trunk_x + 18} {mid + 30} {trunk_x} {b}'
+        broken = bool(point_gaps[segment_index] or point_gaps[segment_index + 1])
+        colour = "#d39a4b" if broken else "#a0c67f"
+        dash = ' stroke-dasharray="10 8"' if broken else ""
+        marker = ' marker-end="url(#arrow)"' if segment_index == len(points) - 2 else ""
+        parts.append(f'<path d="{segment}" fill="none" stroke="{colour}" stroke-width="3.2" stroke-linecap="round"{dash}{marker}/>' )
 
     for key, items, y0, block_h, side in layouts:
         cy = y0 + block_h / 2
         x = left_x if side == "left" else right_x
         leaf_edge = x + leaf_w if side == "left" else x
+        stem_x = x + leaf_w - 60 if side == "left" else x + 60
         control = trunk_x - 145 if side == "left" else trunk_x + 145
         branch = f'M{trunk_x} {cy} C{control} {cy - 10} {leaf_edge + (40 if side == "left" else -40)} {cy + 8} {leaf_edge} {cy}'
         parts += [f'<path d="{branch}" class="twig"/>', f'<path d="{branch}" class="twig2"/>']
@@ -145,12 +157,17 @@ def render(rows: list[dict[str, object]]) -> str:
         plural = "s" if gaps != 1 else ""
         parts += [
             f'<path d="{organic}" fill="#0f2c2a" stroke="{border}" stroke-width="2"/>',
+            f'<line x1="{leaf_edge}" y1="{cy}" x2="{stem_x}" y2="{cy}" stroke="#719a68" stroke-width="3"/>',
             f'<text x="{x + 54}" y="{y0 + 45}" class="section">{esc(GROUP_NAMES[key])}</text>',
             f'<text x="{x + leaf_w - 52}" y="{y0 + 44}" text-anchor="end" class="summary">{len(items)} statements / {gaps} formal gap{plural}</text>',
         ]
 
-        node_x, number_x = x + 60, x + 84
-        title_x, status_x = x + 178, x + leaf_w - 54
+        if side == "left":
+            node_x, number_x = stem_x - 28, x + 54
+            title_x, status_x = x + 145, x + leaf_w - 112
+        else:
+            node_x, number_x = stem_x + 28, x + 110
+            title_x, status_x = x + 205, x + leaf_w - 54
         first_y = y0 + 91
         previous_mapped: bool | None = None
 
@@ -160,11 +177,14 @@ def render(rows: list[dict[str, object]]) -> str:
             if row_index:
                 line_style = "" if is_mapped and previous_mapped else ' stroke-dasharray="5 5"'
                 line_colour = "#759c70" if is_mapped and previous_mapped else "#b1844b"
-                parts.append(f'<line x1="{node_x}" y1="{node_y - row_h + 10}" x2="{node_x}" y2="{node_y - 10}" stroke="{line_colour}" stroke-width="2"{line_style}/>')
+                parts.append(f'<line x1="{stem_x}" y1="{node_y - row_h}" x2="{stem_x}" y2="{node_y}" stroke="{line_colour}" stroke-width="2"{line_style}/>')
             previous_mapped = is_mapped
             status = str(row["status"])
             fill, stroke, label = STATUS[status]
             dash = ' stroke-dasharray="4 3"' if status == "other" else ""
+            twig_end = node_x + 10 if side == "left" else node_x - 10
+            twig_colour = "#759c70" if is_mapped else "#b1844b"
+            twig_dash = "" if is_mapped else ' stroke-dasharray="5 5"'
             tooltip = (
                 f'{row["number"]} {row["kind"]}: {row["title"]}. '
                 f'Formalisation: {row["formalisation"]}. '
@@ -172,6 +192,7 @@ def render(rows: list[dict[str, object]]) -> str:
             )
             parts += [
                 f'<g><title>{esc(tooltip)}</title>',
+                f'<line x1="{stem_x}" y1="{node_y}" x2="{twig_end}" y2="{node_y}" stroke="{twig_colour}" stroke-width="2"{twig_dash}/>',
                 f'<circle cx="{node_x}" cy="{node_y}" r="9" fill="{fill}" stroke="{stroke}" stroke-width="2"{dash}/>',
             ]
             if status == "other":
@@ -204,18 +225,155 @@ def render(rows: list[dict[str, object]]) -> str:
     return "\n".join(parts) + "\n"
 
 
+def render_architecture(rows: list[dict[str, object]]) -> str:
+    grouped = {key: items for key, items in build_groups(rows)}
+    width, height = 4050, 3100
+    boxes = {
+        "A": (120, 170, 700, 360),
+        "IV": (1030, 180, 700, 430),
+        "V": (1940, 150, 700, 430),
+        "XIII": (2920, 260, 650, 300),
+        "E": (1100, 760, 700, 330),
+        "XI": (2050, 720, 700, 350),
+        "III": (170, 990, 800, 670),
+        "XII": (2900, 1000, 700, 390),
+        "VI": (1080, 1320, 800, 720),
+        "VII": (2070, 1410, 700, 320),
+        "VIII": (2940, 1480, 700, 520),
+        "IX": (2070, 2020, 700, 500),
+        "X": (1040, 2290, 650, 300),
+        "XVII": (1870, 2600, 700, 320),
+    }
+    labels = {
+        "III": "Source and finite completion",
+        "IV": "Spacetime",
+        "V": "Gravity",
+        "VI": "Gauge and chiral matter",
+        "VII": "Wave and resonance",
+        "VIII": "Electromagnetism",
+        "IX": "Electroweak sector",
+        "X": "Strong sector",
+        "XI": "Reflection positivity",
+        "XII": "Continuum interface",
+        "XIII": "Coupled specialisations",
+        "XVII": "Yang--Mills interface",
+        "A": "Percolation support",
+        "E": "Finite-completion support",
+    }
+    parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="arch-title arch-desc">
+<title id="arch-title">Torus-Node v1.1.0 model architecture and formal-coverage map</title>
+<desc id="arch-desc">The main construction grows from the Torus node through the finite source toward the conditional continuum interface. Spacetime, gravity, gauge, electromagnetic, electroweak, strong and reflection-positive branches leave the core, sometimes merge again, and sometimes terminate at open hypotheses. Every manuscript statement is shown as a leaf within its sector.</desc>
+<defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131f"/><stop offset=".6" stop-color="#0b2630"/><stop offset="1" stop-color="#102d31"/></linearGradient>
+<marker id="ahead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M1 1L8 5 1 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker>
+<style>text{{font-family:Inter,Arial,sans-serif;fill:#edf5ee}}.h{{font:600 38px Georgia,serif}}.sub{{font-size:17px;fill:#bfd1c2}}.boxh{{font-size:22px;font-weight:600}}.small{{font-size:13px;fill:#aac0ad}}.leaftext{{font-size:12px;font-weight:600}}.core{{fill:none;stroke:#a4c982;stroke-width:10;stroke-linecap:round;marker-end:url(#ahead)}}.branch{{fill:none;stroke:#719b68;stroke-width:5;stroke-linecap:round;marker-end:url(#ahead)}}.support{{fill:none;stroke:#9d89b7;stroke-width:4;stroke-dasharray:9 7;marker-end:url(#ahead)}}.open{{fill:none;stroke:#d59a47;stroke-width:4;stroke-dasharray:10 7;marker-end:url(#ahead)}}</style></defs>
+<rect width="{width}" height="{height}" rx="28" fill="url(#abg)"/>
+<text x="65" y="65" class="h">Torus-Node v1.1.0 - model architecture and proof-coverage branches</text>
+<text x="65" y="101" class="sub">The thick route is the common construction. Side branches may rejoin, remain auxiliary, or terminate at an open hypothesis.</text>
+<text x="65" y="132" class="small">Statement leaves show formal coverage. Section-level arrows describe the manuscript's construction, not declaration-level Lean proof dependencies.</text>''']
+
+    def edge(path: str, kind: str) -> None:
+        parts.append(f'<path d="{path}" class="{kind}"/>')
+
+    # The shared construction and the branches that return to it.
+    edge("M120 1300 C135 1300 150 1300 170 1300", "core")
+    edge("M970 1220 C1600 1110 2270 1110 2900 1190", "core")
+    edge("M3600 1190 C3640 1190 3660 1190 3700 1190", "core")
+    edge("M760 990 C850 760 930 560 1030 420", "branch")
+    edge("M1730 390 C1810 350 1870 350 1940 365", "branch")
+    edge("M2640 365 C2740 360 2840 380 2920 410", "branch")
+    edge("M3240 560 C3240 720 3240 850 3240 1000", "branch")
+    edge("M970 1390 C1010 1500 1040 1600 1080 1660", "branch")
+    edge("M1880 1600 C1950 1540 2010 1530 2070 1560", "branch")
+    edge("M2770 1570 C2830 1570 2880 1600 2940 1660", "branch")
+    edge("M1710 2040 C1850 2140 1940 2220 2070 2260", "branch")
+    edge("M1450 2040 C1390 2140 1340 2210 1360 2290", "branch")
+    edge("M1690 2440 C1760 2560 1810 2660 1870 2740", "branch")
+    edge("M970 1100 C1350 850 1670 850 2050 895", "branch")
+    edge("M2750 895 C2810 970 2850 1070 2900 1160", "branch")
+    edge("M1880 1470 C2240 1040 2570 600 2920 430", "branch")
+
+    # Auxiliary inputs and explicitly open endpoints.
+    edge("M470 530 C470 700 470 830 520 990", "support")
+    edge("M1100 920 C980 930 900 1000 820 1080", "support")
+    edge("M1800 920 C2200 920 2540 1030 2900 1160", "support")
+    edge("M3640 1740 C3660 1740 3675 1740 3700 1740", "open")
+    edge("M2770 2260 C2800 2260 2820 2260 2850 2260", "open")
+    edge("M2570 2760 C2620 2760 2670 2760 2720 2760", "open")
+    edge("M2750 840 C2780 840 2810 840 2840 840", "open")
+
+    parts += [
+        '<circle cx="88" cy="1300" r="31" fill="#9fc981" stroke="#e1efd3" stroke-width="3"/>',
+        '<text x="88" y="1306" text-anchor="middle" class="boxh">S</text>',
+        '<text x="58" y="1355" class="small">START: II.1 Torus node</text>',
+        '<circle cx="3730" cy="1190" r="31" fill="#87ad70" stroke="#d9eac8" stroke-width="3"/>',
+        '<text x="3730" y="1197" text-anchor="middle" class="boxh">E</text>',
+        '<text x="3370" y="1242" class="small">END OF MAIN CONSTRUCTION: conditional continuum interface</text>',
+    ]
+    for x, y, code, text_value in (
+        (3730, 1740, "H1", "Wilson photon"),
+        (2880, 2260, "H2", "Electroweak gap"),
+        (2750, 2760, "H3", "Yang--Mills gap"),
+        (2870, 840, "H4", "Averaged reflection positivity"),
+    ):
+        parts.append(f'<circle cx="{x}" cy="{y}" r="27" fill="#8e672f" stroke="#efb258" stroke-width="3"/>')
+        parts.append(f'<text x="{x}" y="{y + 6}" text-anchor="middle" class="leaftext">{code}</text>')
+        parts.append(f'<text x="{x + 38}" y="{y + 5}" class="small">{esc(text_value)} - open</text>')
+
+    for key, (x, y, w, h) in boxes.items():
+        items = grouped[key]
+        gaps = sum(str(item["status"]) in {"hypothesis", "other"} for item in items)
+        border = "#9d89b7" if key in {"A", "E"} else ("#d39a4b" if gaps else "#6f9f70")
+        shape = (
+            f'M{x + 42} {y} C{x + w * .30} {y - 12} {x + w * .72} {y - 8} {x + w - 38} {y + 26} '
+            f'C{x + w + 8} {y + h * .32} {x + w + 5} {y + h * .72} {x + w - 32} {y + h - 18} '
+            f'C{x + w * .72} {y + h + 12} {x + w * .28} {y + h + 10} {x + 35} {y + h - 14} '
+            f'C{x - 7} {y + h * .70} {x - 5} {y + h * .28} {x + 42} {y}Z'
+        )
+        parts.append(f'<path d="{shape}" fill="#0f2c2a" stroke="{border}" stroke-width="2.2"/>')
+        parts.append(f'<text x="{x + 45}" y="{y + 43}" class="boxh">{esc(labels[key])}</text>')
+        parts.append(f'<text x="{x + w - 42}" y="{y + 42}" text-anchor="end" class="small">{len(items)} statements / {gaps} gaps</text>')
+        columns = 2 if len(items) > 8 else 1
+        rows_per_column = (len(items) + columns - 1) // columns
+        row_step = min(38, (h - 105) / max(1, rows_per_column - 1)) if rows_per_column > 1 else 36
+        for index, item in enumerate(items):
+            column = index // rows_per_column
+            row_index = index % rows_per_column
+            px = x + 52 + column * (w / columns)
+            py = y + 88 + row_index * row_step
+            status = str(item["status"])
+            fill, stroke, status_label = STATUS[status]
+            dash = ' stroke-dasharray="4 3"' if status == "other" else ""
+            tooltip = f'{item["number"]} {item["kind"]}: {item["title"]}. {item["formalisation"]}.'
+            parts.append(f'<g><title>{esc(tooltip)}</title><ellipse cx="{px}" cy="{py}" rx="17" ry="9" fill="{fill}" stroke="{stroke}" stroke-width="2"{dash}/><text x="{px + 25}" y="{py + 5}" class="leaftext">{esc(item["number"])}</text></g>')
+
+    parts += [
+        '<g transform="translate(65 3025)"><line x1="0" y1="0" x2="75" y2="0" class="core"/><text x="90" y="5" class="small">common construction</text><line x1="300" y1="0" x2="375" y2="0" class="branch"/><text x="390" y="5" class="small">derived branch or re-entry</text><line x1="680" y1="0" x2="755" y2="0" class="support"/><text x="770" y="5" class="small">auxiliary support</text><line x1="1010" y1="0" x2="1085" y2="0" class="open"/><text x="1100" y="5" class="small">open termination</text></g>',
+        f'<text x="{width - 65}" y="3060" text-anchor="end" class="small">All 126 statements are present: II.1 at START, 4 hypotheses at open endpoints, and 121 leaves inside the sector branches.</text>',
+        f'<text x="{width - 65}" y="3082" text-anchor="end" class="small">For exact declaration-level dependency, use a Lean dependency export; this architecture does not infer unrecorded theorem edges.</text>',
+        "</svg>",
+    ]
+    return "\n".join(parts) + "\n"
+
+
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     rows = json.loads(DATA.read_text(encoding="utf-8"))["statements"]
     svg = render(rows)
+    architecture_svg = render_architecture(rows)
     if args.check:
         if not OUTPUT.exists() or OUTPUT.read_text(encoding="utf-8") != svg:
             print("v1.1.0 continuity map is stale")
             return 1
+        if not ARCH_OUTPUT.exists() or ARCH_OUTPUT.read_text(encoding="utf-8") != architecture_svg:
+            print("v1.1.0 architecture map is stale")
+            return 1
         return 0
     OUTPUT.write_text(svg, encoding="utf-8")
+    ARCH_OUTPUT.write_text(architecture_svg, encoding="utf-8")
     return 0
 
 
