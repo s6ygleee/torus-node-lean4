@@ -30,7 +30,12 @@ def main() -> int:
         errors.append("unexpected manifest Mathlib revision")
     if not re.fullmatch(r"[0-9a-f]{40}", values.get("git_commit", "")):
         errors.append("missing Git commit identity")
+    for key in ("os_release", "kernel", "python_version", "git_version", "bubblewrap_version"):
+        if not values.get(key) or values.get(key) in {"MISSING", "UNREPORTED"}:
+            errors.append(f"missing {key} record")
     for key in ("lean", "lake"):
+        if not values.get(f"{key}_path"):
+            errors.append(f"missing {key} executable path")
         if not re.fullmatch(r"[0-9a-f]{64}", values.get(f"{key}_sha256", "")):
             errors.append(f"missing {key} SHA-256")
     for checker in CHECKERS:

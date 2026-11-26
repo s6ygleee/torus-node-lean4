@@ -60,3 +60,7 @@ The GitHub Actions workflow also runs on version tags.  Consequently the
 evidence commit is checked again before a GitHub release is used to create the
 archival deposit.  The workflow has read-only repository permission and
 retains the strict-verification output as a separate artifact.
+The action implementations are pinned by commit rather than a moving tag;
+their reviewed tag-to-commit correspondence is recorded in
+`verification/supply-chain.json`.  The strict run also records the runner OS,
+kernel, Python, Git and bubblewrap versions alongside the Lean toolchain.

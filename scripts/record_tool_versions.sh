@@ -45,13 +45,28 @@ record_checker() {
   date -u +%Y-%m-%dT%H:%M:%SZ
   printf 'git_commit='
   git -C "$ROOT" rev-parse HEAD
+  printf 'os_release='
+  if [ -f /etc/os-release ]; then
+    tr '\n' ';' < /etc/os-release
+    printf '\n'
+  else
+    printf 'UNREPORTED\n'
+  fi
+  uname -a | sed 's/^/kernel=/'
+  python3 --version 2>&1 | sed 's/^/python_version=/'
+  git --version | sed 's/^/git_version=/'
+  bwrap --version 2>&1 | head -n 1 | sed 's/^/bubblewrap_version=/'
   printf 'lean_toolchain='
   cat "$ROOT/lean-toolchain"
   printf 'lean_sysroot=%s\n' "$SYSROOT"
   lean --version | head -n 1 | sed 's/^/lean_version=/'
   lake --version | sed 's/^/lake_version=/'
-  printf 'lean_sha256=%s\n' "$(sha256sum "$(command -v lean)" | awk '{print $1}')"
-  printf 'lake_sha256=%s\n' "$(sha256sum "$(command -v lake)" | awk '{print $1}')"
+  lean_path="$(readlink -f "$(command -v lean)" || command -v lean)"
+  lake_path="$(readlink -f "$(command -v lake)" || command -v lake)"
+  printf 'lean_path=%s\n' "$lean_path"
+  printf 'lake_path=%s\n' "$lake_path"
+  printf 'lean_sha256=%s\n' "$(sha256sum "$lean_path" | awk '{print $1}')"
+  printf 'lake_sha256=%s\n' "$(sha256sum "$lake_path" | awk '{print $1}')"
   printf 'mathlib_requested_revision='
   python3 - "$ROOT/lakefile.toml" <<'PY'
 import re, sys

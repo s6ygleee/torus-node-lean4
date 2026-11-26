@@ -126,13 +126,30 @@ def main() -> int:
     )
     if "bash scripts/strict_verify.sh" not in workflow:
         fail("CI does not invoke strict verification")
+    supply = load_json("verification/supply-chain.json")
+    if not isinstance(supply, dict):
+        fail("supply-chain record must be a JSON object")
+    pinned_actions = {
+        entry.get("action"): entry.get("commit")
+        for entry in supply.get("github_actions", [])
+        if isinstance(entry, dict)
+    }
+    expected_actions = {
+        "actions/checkout": "11d5960a326750d5838078e36cf38b85af677262",
+        "leanprover/lean-action": "ba3fdfe5c4476c925da13bf11a005ddb47e47aee",
+        "actions/upload-artifact": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+    }
+    if pinned_actions != expected_actions:
+        fail("supply-chain action pins differ from the reviewed set")
     workflow_requirements = (
         'tags: ["v*"]',
+        "runs-on: ubuntu-24.04",
         "contents: read",
         "persist-credentials: false",
         "if-no-files-found: error",
         "retention-days: 90",
     )
+    workflow_requirements += tuple(f"{name}@{commit}" for name, commit in expected_actions.items())
     missing_workflow = [item for item in workflow_requirements if item not in workflow]
     if missing_workflow:
         fail(f"CI release evidence policy is incomplete: {missing_workflow}")
