@@ -7,6 +7,10 @@ preserved v1.1.0 proof sources.
 - `verification-overview.png`: 2320 by 1080 raster rendering of the SVG.
 - `verification-branch-map.svg`: organic common-trunk and sector-branch view.
 - `verification-branch-map.png`: high-resolution raster rendering of the branch map.
+- `verification-continuity-map.svg`: all 126 statements from the explicit start
+  to the current crosswalk endpoint, with formal-coverage gaps exposed.
+- `verification-continuity-map.png`: full-height raster rendering of the
+  statement continuity map.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.
@@ -17,3 +21,7 @@ conditional core must not be read as a proof of an open physical interface.
 
 Regenerate with `python3 scripts/generate_v110_visualization.py`. Use `--check`
 to compare deterministic output with the tracked files.
+
+Regenerate the full continuity map with
+`python3 scripts/generate_v110_continuity_map.py`; use `--check` to verify that
+its tracked SVG is current.
