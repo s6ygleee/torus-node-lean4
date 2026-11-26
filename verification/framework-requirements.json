@@ -1,0 +1,64 @@
+{
+  "schema": "torus-node-verification-framework-v1",
+  "release": "v1.2.0",
+  "paper_basis": "PRD v2",
+  "state": "framework-prepared",
+  "pass_claim": false,
+  "execution_deferred_until": "PRD v2 theorem-surface freeze",
+  "requirements": [
+    {
+      "id": 1,
+      "name": "Lean 4.36.0 and Mathlib migration",
+      "framework_evidence": ["lean-toolchain", "lakefile.toml", "scripts/prepare_v120_freeze.sh"],
+      "final_evidence": "regenerated manifest and successful clean full build"
+    },
+    {
+      "id": 2,
+      "name": "Major-theorem axiom audit",
+      "framework_evidence": ["verification/axiom-policy.json", "scripts/check_axiom_report.py", "scripts/sync_paper_lean_map.py"],
+      "final_evidence": "complete axiom report with no missing or forbidden dependency"
+    },
+    {
+      "id": 3,
+      "name": "Independent nanoda replay",
+      "framework_evidence": ["tools/nanoda-lock.json", "scripts/check_comparator_report.py", "scripts/check_tool_versions.py"],
+      "final_evidence": "successful nanoda report and executable SHA-256"
+    },
+    {
+      "id": 4,
+      "name": "Challenge statement surface",
+      "framework_evidence": ["lean/Challenge.lean", "lean/Solution.lean", "verification/challenge-paper-map.tsv"],
+      "final_evidence": "Comparator statement equality for every configured challenge"
+    },
+    {
+      "id": 5,
+      "name": "Comparator policy",
+      "framework_evidence": ["comparator.json", "scripts/check_comparator_report.py"],
+      "final_evidence": "sandboxed accepted report with all stages and kernels successful"
+    },
+    {
+      "id": 6,
+      "name": "Strict verification mode",
+      "framework_evidence": ["scripts/strict_verify.sh", "scripts/check_framework_consistency.py", "scripts/check_public_tree.py"],
+      "final_evidence": "PASS-only strict summary with no skipped gate"
+    },
+    {
+      "id": 7,
+      "name": "Paper-to-Lean correspondence",
+      "framework_evidence": ["scripts/freeze_prd_v2_interface.py", "scripts/check_frozen_interface.py", "verification/paper-lean-map.json"],
+      "final_evidence": "frozen PRD v2 surface, complete lookup audit and matching source hashes"
+    },
+    {
+      "id": 8,
+      "name": "GitHub Actions CI",
+      "framework_evidence": [".github/workflows/strict-verification.yml", "verification/supply-chain.json"],
+      "final_evidence": "successful branch and v1.2.0 tag workflows"
+    },
+    {
+      "id": 9,
+      "name": "con-leche and lean4lean cross-check",
+      "framework_evidence": ["comparator.json", "tools/nanoda-lock.json", "scripts/check_comparator_report.py"],
+      "final_evidence": "successful con-leche, con-ron and lean4lean kernel reports with tool hashes"
+    }
+  ]
+}

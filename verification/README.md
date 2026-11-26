@@ -23,6 +23,11 @@ seven advertised statements: `scripts/sync_paper_lean_map.py` reads
 and generates Lean files containing `#check` and `#print axioms` commands for
 every mapped declaration.
 
+`framework-requirements.json` enumerates the nine requested v1.2.0 gates and
+their prepared files.  It explicitly carries `pass_claim: false`; only the
+post-freeze evidence described for each row can support a completed-verification
+claim.
+
 Strict verification is fail-closed.  It requires:
 
 1. the pinned Lean 4.36.0 and Mathlib revisions;

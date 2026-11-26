@@ -41,6 +41,19 @@ def theorem_names(relative: str) -> tuple[set[str], str]:
 
 
 def main() -> int:
+    requirements = load_json("verification/framework-requirements.json")
+    if not isinstance(requirements, dict):
+        fail("framework requirement record must be a JSON object")
+    if requirements.get("state") != "framework-prepared" or requirements.get("pass_claim") is not False:
+        fail("framework requirement record makes an executed-verification claim")
+    requirement_rows = requirements.get("requirements", [])
+    if [row.get("id") for row in requirement_rows if isinstance(row, dict)] != list(range(1, 10)):
+        fail("framework requirement identifiers must be exactly 1 through 9")
+    for row in requirement_rows:
+        for relative in row.get("framework_evidence", []):
+            if not (ROOT / relative).is_file():
+                fail(f"missing framework evidence for requirement {row.get('id')}: {relative}")
+
     if (ROOT / "lean-toolchain").read_text(encoding="utf-8").strip() != LEAN_VERSION:
         fail("unexpected Lean toolchain")
 
@@ -165,6 +178,7 @@ def main() -> int:
             {
                 "release": "v1.2.0",
                 "challenge_statements": len(expected),
+                "framework_requirements": len(requirement_rows),
                 "permitted_axioms": sorted(policy.get("permitted_axioms", [])),
                 "status": "framework-consistent",
             },
