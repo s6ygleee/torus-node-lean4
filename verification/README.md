@@ -34,6 +34,11 @@ Strict verification is fail-closed.  It requires:
 7. Lean paranoid, nanoda, con-leche and lean4lean replay;
 8. recorded tool versions, logs, manifest and SHA-256 values.
 
+The strict command uses Lean 4.36 Comparator's `--paranoid` checker set rather
+than registering duplicate external commands.  The tool record resolves each
+bundled executable from the toolchain, records its SHA-256 value, and fails if
+any required checker identity is missing.
+
 Run `scripts/strict_verify.sh` only after the PRD v2 source freeze.  Until that
 run succeeds, v1.2.0 is a development framework and must not be described as a
 completed independent re-verification.

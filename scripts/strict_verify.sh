@@ -47,11 +47,15 @@ python3 scripts/check_frozen_interface.py > "$OUT/prd-v2-interface.json" ||
 record PASS "Frozen PRD v2 theorem surface"
 
 bash scripts/record_tool_versions.sh "$OUT/tool-versions.txt"
+python3 scripts/check_tool_versions.py "$OUT/tool-versions.txt" ||
+  die "Tool identity and checker hashes"
+record PASS "Tool identity and checker hashes"
 
 lake comparator --config comparator.json --paranoid --json \
   > "$OUT/comparator.json" 2> "$OUT/comparator.stderr.log" ||
   die "Comparator or an independent kernel rejected the solution"
-python3 scripts/check_comparator_report.py "$OUT/comparator.json" ||
+python3 scripts/check_comparator_report.py "$OUT/comparator.json" \
+  > "$OUT/comparator-summary.log" ||
   die "Required independent-kernel coverage"
 record PASS "Comparator statement equality and all independent kernels"
 

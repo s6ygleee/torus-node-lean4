@@ -88,6 +88,8 @@ def main() -> int:
         fail("Comparator challenge module is not Challenge")
     if comparator.get("solution_module") != "Solution":
         fail("Comparator solution module is not Solution")
+    if comparator.get("external_kernels"):
+        fail("Comparator must use the Lean 4.36 --paranoid bundled checker set")
     if set(comparator.get("permitted_axioms", [])) != set(policy.get("permitted_axioms", [])):
         fail("Comparator and axiom policy permit different axioms")
     if set(policy.get("permitted_axioms", [])) & set(policy.get("forbidden_axioms", [])):
@@ -107,6 +109,7 @@ def main() -> int:
         "check_framework_consistency.py",
         "check_public_tree.py",
         "check_frozen_interface.py",
+        "check_tool_versions.py",
         "sync_paper_lean_map.py --check",
         "lake comparator --config comparator.json --paranoid --json",
         "lake build -K jobs=1",

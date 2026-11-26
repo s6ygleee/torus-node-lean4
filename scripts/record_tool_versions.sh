@@ -4,6 +4,41 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="${1:-$ROOT/verification-output/v1.2.0/tool-versions.txt}"
 mkdir -p "$(dirname "$OUT")"
+SYSROOT="$(lean --print-prefix)"
+
+resolve_binary() {
+  local candidate
+  for candidate in "$@"; do
+    if command -v "$candidate" >/dev/null 2>&1; then
+      command -v "$candidate"
+      return 0
+    fi
+    if [ -x "$SYSROOT/bin/$candidate" ]; then
+      printf '%s\n' "$SYSROOT/bin/$candidate"
+      return 0
+    fi
+  done
+  return 1
+}
+
+record_checker() {
+  local key="$1"
+  shift
+  local path
+  if path="$(resolve_binary "$@")"; then
+    printf '%s_path=%s\n' "$key" "$path"
+    printf '%s_sha256=%s\n' "$key" "$(sha256sum "$path" | awk '{print $1}')"
+    local version
+    version="$("$path" --version 2>&1 | head -n 1 || true)"
+    printf '%s_version=%s\n' "$key" "${version:-UNREPORTED}"
+    printf '%s_bundle=%s\n' "$key" 'leanprover/lean4:v4.36.0'
+  else
+    printf '%s_path=MISSING\n' "$key"
+    printf '%s_sha256=MISSING\n' "$key"
+    printf '%s_version=MISSING\n' "$key"
+    printf '%s_bundle=MISSING\n' "$key"
+  fi
+}
 
 {
   printf 'recorded_utc='
@@ -12,8 +47,11 @@ mkdir -p "$(dirname "$OUT")"
   git -C "$ROOT" rev-parse HEAD
   printf 'lean_toolchain='
   cat "$ROOT/lean-toolchain"
-  lean --version | head -n 1
-  lake --version
+  printf 'lean_sysroot=%s\n' "$SYSROOT"
+  lean --version | head -n 1 | sed 's/^/lean_version=/'
+  lake --version | sed 's/^/lake_version=/'
+  printf 'lean_sha256=%s\n' "$(sha256sum "$(command -v lean)" | awk '{print $1}')"
+  printf 'lake_sha256=%s\n' "$(sha256sum "$(command -v lake)" | awk '{print $1}')"
   printf 'mathlib_requested_revision='
   python3 - "$ROOT/lakefile.toml" <<'PY'
 import re, sys
@@ -32,13 +70,9 @@ for package in p.get('packages', []):
 else:
     print('MISSING')
 PY
-  for tool in leanchecker-paranoid nanoda_bin con-leche con-ron lean4lean; do
-    if command -v "$tool" >/dev/null 2>&1; then
-      printf '%s_path=%s\n' "$tool" "$(command -v "$tool")"
-      printf '%s_sha256=%s\n' "$tool" "$(sha256sum "$(command -v "$tool")" | awk '{print $1}')"
-      "$tool" --version 2>&1 | head -n 1 | sed "s/^/${tool}_version=/" || true
-    else
-      printf '%s_path=MISSING\n' "$tool"
-    fi
-  done
+  record_checker lean_paranoid leanchecker-paranoid leanchecker
+  record_checker nanoda nanoda nanoda_bin
+  record_checker con_leche con-leche
+  record_checker con_ron con-ron
+  record_checker lean4lean lean4lean
 } > "$OUT"

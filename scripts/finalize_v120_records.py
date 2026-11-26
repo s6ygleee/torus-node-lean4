@@ -27,6 +27,7 @@ REQUIRED = (
     "tool-versions.txt",
     "mapping-generation.log",
     "comparator.json",
+    "comparator-summary.log",
     "comparator.stderr.log",
     "lake-build.log",
     "placeholders.log",
