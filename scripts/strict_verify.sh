@@ -42,6 +42,10 @@ python3 scripts/sync_paper_lean_map.py --check || die "PRD v2 paper-Lean snapsho
 python3 scripts/sync_paper_lean_map.py > "$OUT/mapping-generation.log"
 record PASS "PRD v2 statement mapping snapshot"
 
+python3 scripts/check_frozen_interface.py > "$OUT/prd-v2-interface.json" ||
+  die "Frozen PRD v2 theorem surface"
+record PASS "Frozen PRD v2 theorem surface"
+
 bash scripts/record_tool_versions.sh "$OUT/tool-versions.txt"
 
 lake comparator --config comparator.json --paranoid --json \

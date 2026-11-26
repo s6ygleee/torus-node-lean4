@@ -5,6 +5,16 @@ The framework is prepared before the manuscript is frozen; generated records
 and pass/fail claims are produced only after the final PRD v2 statement table
 has been synchronised.
 
+`scripts/freeze_prd_v2_interface.py` reads the final paper from an explicitly
+provided external directory.  It records no local absolute path.  Instead it
+stores the theorem-surface hash, relative source names, source hashes, and the
+generated statement crosswalk.  It also checks that the counts stated in the
+verification supplement agree with the actual theorem environments.
+The later strict run uses `scripts/check_frozen_interface.py`, which requires
+the crosswalk, counts, classifications, relative source list and hashes to
+remain internally consistent even though the manuscript itself is distributed
+separately.
+
 The trusted statement surface is `lean/Challenge.lean`.  Its seven deliberate
 proof holes are filled by declarations in `lean/Solution.lean` and compared by
 Lean 4.36 Comparator.  The complete paper mapping remains broader than those

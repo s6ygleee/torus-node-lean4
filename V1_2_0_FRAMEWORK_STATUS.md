@@ -26,8 +26,11 @@ is not counted as v1.2.0 verification evidence.
 
 1. Finish the PRD v2 manuscript and update
    `report/STATEMENT_DECLARATION_TABLE.md` from its final supplement.
-2. Run `scripts/prepare_v120_freeze.sh` to regenerate the mapping snapshots,
-   Lake manifest and repository SHA-256 manifest.
+2. Run `scripts/prepare_v120_freeze.sh /path/to/prd_submission`.  It follows
+   the paper's TeX input graph, verifies the supplement's statement counts,
+   freezes the theorem surface without recording a local absolute path, and
+   regenerates the mapping snapshots, Lake manifest and repository SHA-256
+   manifest.
 3. Commit those deterministic inputs.
 4. Use a clean Linux clone with no `.lake` directory.
 5. Run `scripts/strict_verify.sh` or the GitHub Actions workflow.

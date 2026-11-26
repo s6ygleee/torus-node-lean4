@@ -106,6 +106,7 @@ def main() -> int:
     required_steps = (
         "check_framework_consistency.py",
         "check_public_tree.py",
+        "check_frozen_interface.py",
         "sync_paper_lean_map.py --check",
         "lake comparator --config comparator.json --paranoid --json",
         "lake build -K jobs=1",
@@ -124,6 +125,10 @@ def main() -> int:
         fail("CI does not invoke strict verification")
     if not (ROOT / "scripts" / "finalize_v120_records.py").is_file():
         fail("release-record finalizer is missing")
+    if not (ROOT / "scripts" / "freeze_prd_v2_interface.py").is_file():
+        fail("PRD v2 interface freezer is missing")
+    if not (ROOT / "scripts" / "check_frozen_interface.py").is_file():
+        fail("frozen PRD v2 interface checker is missing")
 
     print(
         json.dumps(
