@@ -15,6 +15,11 @@ preserved v1.1.0 proof sources.
   auxiliary branches and open endpoints, with all 126 statements represented.
 - `verification-architecture-map.png`: raster rendering of the architecture
   map for overview reading.
+- `verification-proof-tree.svg`: top-to-bottom proof-architecture tree with a
+  dominant construction trunk, statement-level twigs, re-entry paths and open
+  physical endpoints.
+- `verification-proof-tree.png`: raster rendering of the proof tree for
+  zoomable overview reading.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.

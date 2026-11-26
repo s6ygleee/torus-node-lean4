@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "visualization" / "v1.1.0" / "proof-map.json"
 OUTPUT = ROOT / "visualization" / "v1.1.0" / "verification-continuity-map.svg"
 ARCH_OUTPUT = ROOT / "visualization" / "v1.1.0" / "verification-architecture-map.svg"
+TREE_OUTPUT = ROOT / "visualization" / "v1.1.0" / "verification-proof-tree.svg"
 
 GROUP_NAMES = {
     "II": "Starting object",
@@ -357,6 +358,147 @@ def render_architecture(rows: list[dict[str, object]]) -> str:
 
 
 
+def render_proof_tree(rows: list[dict[str, object]]) -> str:
+    """Render a unidirectional botanical map of the manuscript proof architecture."""
+    grouped = {key: items for key, items in build_groups(rows)}
+    width, height = 4000, 5100
+    anchors = {
+        "A": (570, 650, "left"), "III": (2000, 850, "left"),
+        "E": (3260, 900, "right"), "IV": (2000, 1530, "left"),
+        "V": (1080, 2180, "left"), "XIII": (520, 2860, "left"),
+        "VI": (2730, 2140, "right"), "VII": (3060, 2820, "right"),
+        "VIII": (3260, 3440, "right"), "IX": (2480, 3390, "left"),
+        "X": (1560, 2910, "left"), "XVII": (1510, 3540, "left"),
+        "XI": (760, 3780, "left"), "XII": (2000, 4310, "right"),
+    }
+    names = {
+        "A": "Percolation estimates", "III": "Source and finite completion",
+        "E": "Finite-completion results", "IV": "Emergent spacetime",
+        "V": "Gravity", "XIII": "Coupled specialisations",
+        "VI": "Gauge structure and chiral matter", "VII": "Rotating waves and resonance",
+        "VIII": "Electromagnetic sector", "IX": "Electroweak sector",
+        "X": "Strong sector", "XVII": "Yang--Mills interface",
+        "XI": "Reflection positivity", "XII": "Source-to-continuum interface",
+    }
+    parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="tree-title tree-desc">
+<title id="tree-title">Torus-Node v1.1.0 unidirectional proof tree</title>
+<desc id="tree-desc">A top-to-bottom map with one dominant construction trunk, returning physical branches, auxiliary inputs, 121 statement leaves and four open physical endpoints.</desc>
+<defs><linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131f"/><stop offset=".58" stop-color="#0a252d"/><stop offset="1" stop-color="#102d31"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<marker id="thead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L8 5 1 9" fill="none" stroke="context-stroke" stroke-width="1.4"/></marker>
+<style>text{{font-family:Inter,Arial,sans-serif;fill:#edf5ee}}.h{{font:600 40px Georgia,serif}}.sub{{font-size:17px;fill:#bed2c1}}.sector{{font-size:21px;font-weight:600}}.code{{font-size:12px;font-weight:600}}.note{{font-size:13px;fill:#abc0ae}}.trunk{{fill:none;stroke:#a4ca82;stroke-width:15;stroke-linecap:round}}.trunk-hi{{fill:none;stroke:#deedc8;stroke-width:2.5;stroke-linecap:round}}.branch{{fill:none;stroke:#739c69;stroke-width:6;stroke-linecap:round}}.twig{{fill:none;stroke:#88aa76;stroke-width:2;stroke-linecap:round}}.support{{fill:none;stroke:#9d89b7;stroke-width:4;stroke-dasharray:10 8}}.open{{fill:none;stroke:#d59a47;stroke-width:4;stroke-dasharray:11 8}}</style></defs>
+<rect width="{width}" height="{height}" rx="28" fill="url(#tbg)"/>
+<text x="70" y="70" class="h">Torus-Node v1.1.0 - proof architecture as a branching tree</text>
+<text x="70" y="109" class="sub">Read downward: the common construction is the thick trunk; physical sectors branch, re-enter, or end at an open hypothesis.</text>
+<text x="70" y="140" class="note">Every numbered leaf is a manuscript statement. Section-level branches express the model architecture, not unrecorded declaration-level Lean dependencies.</text>''']
+
+    def path(d: str, cls: str) -> None:
+        parts.append(f'<path d="{d}" class="{cls}"/>')
+
+    trunk = "M2000 255 C1980 430 2025 620 2000 850 C1980 1080 2020 1320 2000 1530 C1980 2030 2025 3650 2000 4310 C1990 4540 2000 4710 2000 4860"
+    path(trunk, "trunk")
+    path(trunk, "trunk-hi")
+
+    for d in (
+        "M2000 850 C1620 1160 1310 1660 1080 2180",
+        "M1080 2180 C820 2420 630 2640 520 2860",
+        "M520 2860 C650 3500 1120 4050 2000 4310",
+        "M2000 1530 C2320 1710 2520 1910 2730 2140",
+        "M2730 2140 C2870 2400 2970 2620 3060 2820",
+        "M3060 2820 C3140 3010 3210 3220 3260 3440",
+        "M2730 2140 C2630 2540 2540 2980 2480 3390",
+        "M2000 1530 C1820 2050 1650 2550 1560 2910",
+        "M1560 2910 C1540 3140 1520 3350 1510 3540",
+        "M1510 3540 C1620 3860 1790 4140 2000 4310",
+        "M2000 1530 C1490 2110 1030 2990 760 3780",
+        "M760 3780 C1040 4000 1460 4200 2000 4310",
+    ):
+        path(d, "branch")
+
+    path("M570 650 C1030 620 1510 700 2000 850", "support")
+    path("M3260 900 C2800 900 2400 880 2000 850", "support")
+    path("M3260 900 C2920 1850 2580 3370 2000 4310", "support")
+    path("M3260 3440 C3450 3600 3550 3810 3630 4010", "open")
+    path("M2480 3390 C2600 3690 2710 3920 2790 4100", "open")
+    path("M1510 3540 C1380 3790 1300 4010 1250 4210", "open")
+    path("M760 3780 C560 3960 440 4140 370 4340", "open")
+
+    for key, (root_x, root_y, side) in anchors.items():
+        items = grouped[key]
+        direction = -1 if side == "left" else 1
+        branch_count = (len(items) + 3) // 4
+        leaf_anchor = "end" if side == "left" else "start"
+        title_anchor = "start" if side == "left" else "end"
+        label_x = root_x - direction * 28
+        parts.append(f'<circle cx="{root_x}" cy="{root_y}" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>')
+        parts.append(f'<text x="{label_x}" y="{root_y - 25}" text-anchor="{title_anchor}" class="sector">{esc(key)}  {esc(names[key])}</text>')
+        parts.append(f'<text x="{label_x}" y="{root_y - 4}" text-anchor="{title_anchor}" class="note">{len(items)} statement leaves</text>')
+        for branch_index in range(branch_count):
+            chunk = items[branch_index * 4 : branch_index * 4 + 4]
+            branch_y = root_y + (branch_index - (branch_count - 1) / 2) * 108
+            fork_x = root_x + direction * (105 + 14 * abs(branch_index - (branch_count - 1) / 2))
+            parts.append(
+                f'<path d="M{root_x} {root_y} Q{root_x + direction * 45} {branch_y} {fork_x} {branch_y}" class="twig"/>'
+            )
+            for leaf_index, item in enumerate(chunk):
+                leaf_y = branch_y + (leaf_index - (len(chunk) - 1) / 2) * 27
+                leaf_x = root_x + direction * (260 + leaf_index * 24)
+                status = str(item["status"])
+                fill, stroke, _ = STATUS[status]
+                dash = ' stroke-dasharray="4 3"' if status == "other" else ""
+                tooltip = (
+                    f'{item["number"]} {item["kind"]}: {item["title"]}. '
+                    f'Formalisation: {item["formalisation"]}. '
+                    f'Lean lookup keys: {len(item["declarations"])}.'
+                )
+                parts.append(f'<g><title>{esc(tooltip)}</title>')
+                parts.append(
+                    f'<path d="M{fork_x} {branch_y} Q{root_x + direction * 190} {leaf_y} {leaf_x} {leaf_y}" class="twig"/>'
+                )
+                parts.append(
+                    f'<ellipse cx="{leaf_x}" cy="{leaf_y}" rx="13" ry="8" fill="{fill}" stroke="{stroke}" stroke-width="2"{dash}/>'
+                )
+                text_x = leaf_x + direction * 19
+                parts.append(
+                    f'<text x="{text_x}" y="{leaf_y + 4}" text-anchor="{leaf_anchor}" class="code">{esc(item["number"])}</text></g>'
+                )
+
+    first = rows[0]
+    parts += [
+        f'<g><title>{esc(first["number"])} {esc(first["kind"])}: {esc(first["title"])}</title>',
+        '<circle cx="2000" cy="255" r="29" fill="#9fc981" stroke="#e1efd3" stroke-width="3" filter="url(#glow)"/>',
+        '<text x="2000" y="261" text-anchor="middle" class="code">START</text></g>',
+        '<text x="2045" y="245" class="sector">II.1 Torus node</text>',
+        '<text x="2045" y="270" class="note">first object in the manuscript-to-Lean crosswalk</text>',
+    ]
+    hypotheses = grouped["HYP"]
+    endpoints = [
+        (3630, 4010, "H1", "Wilson photon"),
+        (2790, 4100, "H2", "Electroweak gap"),
+        (1250, 4210, "H3", "Yang--Mills gap"),
+        (370, 4340, "H4", "Averaged reflection positivity"),
+    ]
+    for item, (x, y, code, label) in zip(hypotheses, endpoints):
+        tooltip = f'{item["number"]} {item["kind"]}: {item["title"]}. {item["formalisation"]}.'
+        parts += [
+            f'<g><title>{esc(tooltip)}</title><circle cx="{x}" cy="{y}" r="25" fill="#8e672f" stroke="#efb258" stroke-width="3"/>',
+            f'<text x="{x}" y="{y + 5}" text-anchor="middle" class="code">{code}</text></g>',
+            f'<text x="{x + 38}" y="{y + 5}" class="note">{esc(label)} - open endpoint</text>',
+        ]
+
+    parts += [
+        '<circle cx="2000" cy="4860" r="29" fill="#87ad70" stroke="#d9eac8" stroke-width="3" filter="url(#glow)"/>',
+        '<path d="M1989 4860L1997 4868 2012 4850" fill="none" stroke="#f0f7e9" stroke-width="3"/>',
+        '<text x="2045" y="4850" class="sector">END OF THE CURRENT CONSTRUCTION</text>',
+        '<text x="2045" y="4875" class="note">conditional source-to-continuum interface; not a claim that the open physical hypotheses are solved</text>',
+        '<g transform="translate(70 5005)"><line x1="0" y1="0" x2="78" y2="0" class="trunk"/><text x="95" y="5" class="note">common construction</text><line x1="330" y1="0" x2="408" y2="0" class="branch"/><text x="425" y="5" class="note">derived branch / re-entry</text><line x1="760" y1="0" x2="838" y2="0" class="support"/><text x="855" y="5" class="note">auxiliary input</text><line x1="1100" y1="0" x2="1178" y2="0" class="open"/><text x="1195" y="5" class="note">open termination</text></g>',
+        '<text x="3930" y="5010" text-anchor="end" class="note">126 statements: 1 start + 121 sector leaves + 4 open hypotheses</text>',
+        '<text x="3930" y="5040" text-anchor="end" class="note">Exact declaration dependencies require a Lean dependency export; this map preserves that distinction.</text>',
+        '</svg>',
+    ]
+    return "\n".join(parts) + "\n"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
@@ -364,6 +506,7 @@ def main() -> int:
     rows = json.loads(DATA.read_text(encoding="utf-8"))["statements"]
     svg = render(rows)
     architecture_svg = render_architecture(rows)
+    proof_tree_svg = render_proof_tree(rows)
     if args.check:
         if not OUTPUT.exists() or OUTPUT.read_text(encoding="utf-8") != svg:
             print("v1.1.0 continuity map is stale")
@@ -371,9 +514,13 @@ def main() -> int:
         if not ARCH_OUTPUT.exists() or ARCH_OUTPUT.read_text(encoding="utf-8") != architecture_svg:
             print("v1.1.0 architecture map is stale")
             return 1
+        if not TREE_OUTPUT.exists() or TREE_OUTPUT.read_text(encoding="utf-8") != proof_tree_svg:
+            print("v1.1.0 proof tree is stale")
+            return 1
         return 0
     OUTPUT.write_text(svg, encoding="utf-8")
     ARCH_OUTPUT.write_text(architecture_svg, encoding="utf-8")
+    TREE_OUTPUT.write_text(proof_tree_svg, encoding="utf-8")
     return 0
 
 

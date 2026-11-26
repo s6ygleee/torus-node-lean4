@@ -1,0 +1,618 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="5100" viewBox="0 0 4000 5100" role="img" aria-labelledby="tree-title tree-desc">
+<title id="tree-title">Torus-Node v1.1.0 unidirectional proof tree</title>
+<desc id="tree-desc">A top-to-bottom map with one dominant construction trunk, returning physical branches, auxiliary inputs, 121 statement leaves and four open physical endpoints.</desc>
+<defs><linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131f"/><stop offset=".58" stop-color="#0a252d"/><stop offset="1" stop-color="#102d31"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<marker id="thead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L8 5 1 9" fill="none" stroke="context-stroke" stroke-width="1.4"/></marker>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#edf5ee}.h{font:600 40px Georgia,serif}.sub{font-size:17px;fill:#bed2c1}.sector{font-size:21px;font-weight:600}.code{font-size:12px;font-weight:600}.note{font-size:13px;fill:#abc0ae}.trunk{fill:none;stroke:#a4ca82;stroke-width:15;stroke-linecap:round}.trunk-hi{fill:none;stroke:#deedc8;stroke-width:2.5;stroke-linecap:round}.branch{fill:none;stroke:#739c69;stroke-width:6;stroke-linecap:round}.twig{fill:none;stroke:#88aa76;stroke-width:2;stroke-linecap:round}.support{fill:none;stroke:#9d89b7;stroke-width:4;stroke-dasharray:10 8}.open{fill:none;stroke:#d59a47;stroke-width:4;stroke-dasharray:11 8}</style></defs>
+<rect width="4000" height="5100" rx="28" fill="url(#tbg)"/>
+<text x="70" y="70" class="h">Torus-Node v1.1.0 - proof architecture as a branching tree</text>
+<text x="70" y="109" class="sub">Read downward: the common construction is the thick trunk; physical sectors branch, re-enter, or end at an open hypothesis.</text>
+<text x="70" y="140" class="note">Every numbered leaf is a manuscript statement. Section-level branches express the model architecture, not unrecorded declaration-level Lean dependencies.</text>
+<path d="M2000 255 C1980 430 2025 620 2000 850 C1980 1080 2020 1320 2000 1530 C1980 2030 2025 3650 2000 4310 C1990 4540 2000 4710 2000 4860" class="trunk"/>
+<path d="M2000 255 C1980 430 2025 620 2000 850 C1980 1080 2020 1320 2000 1530 C1980 2030 2025 3650 2000 4310 C1990 4540 2000 4710 2000 4860" class="trunk-hi"/>
+<path d="M2000 850 C1620 1160 1310 1660 1080 2180" class="branch"/>
+<path d="M1080 2180 C820 2420 630 2640 520 2860" class="branch"/>
+<path d="M520 2860 C650 3500 1120 4050 2000 4310" class="branch"/>
+<path d="M2000 1530 C2320 1710 2520 1910 2730 2140" class="branch"/>
+<path d="M2730 2140 C2870 2400 2970 2620 3060 2820" class="branch"/>
+<path d="M3060 2820 C3140 3010 3210 3220 3260 3440" class="branch"/>
+<path d="M2730 2140 C2630 2540 2540 2980 2480 3390" class="branch"/>
+<path d="M2000 1530 C1820 2050 1650 2550 1560 2910" class="branch"/>
+<path d="M1560 2910 C1540 3140 1520 3350 1510 3540" class="branch"/>
+<path d="M1510 3540 C1620 3860 1790 4140 2000 4310" class="branch"/>
+<path d="M2000 1530 C1490 2110 1030 2990 760 3780" class="branch"/>
+<path d="M760 3780 C1040 4000 1460 4200 2000 4310" class="branch"/>
+<path d="M570 650 C1030 620 1510 700 2000 850" class="support"/>
+<path d="M3260 900 C2800 900 2400 880 2000 850" class="support"/>
+<path d="M3260 900 C2920 1850 2580 3370 2000 4310" class="support"/>
+<path d="M3260 3440 C3450 3600 3550 3810 3630 4010" class="open"/>
+<path d="M2480 3390 C2600 3690 2710 3920 2790 4100" class="open"/>
+<path d="M1510 3540 C1380 3790 1300 4010 1250 4210" class="open"/>
+<path d="M760 3780 C560 3960 440 4140 370 4340" class="open"/>
+<circle cx="570" cy="650" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="598" y="625" text-anchor="start" class="sector">A  Percolation estimates</text>
+<text x="598" y="646" text-anchor="start" class="note">6 statement leaves</text>
+<path d="M570 650 Q525 596.0 458.0 596.0" class="twig"/>
+<g><title>A.1 Lemma: Vertex addition. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M458.0 596.0 Q380 555.5 310 555.5" class="twig"/>
+<ellipse cx="310" cy="555.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="291" y="559.5" text-anchor="end" class="code">A.1</text></g>
+<g><title>A.2 Lemma: Locality of births. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M458.0 596.0 Q380 582.5 286 582.5" class="twig"/>
+<ellipse cx="286" cy="582.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="267" y="586.5" text-anchor="end" class="code">A.2</text></g>
+<g><title>A.3 Lemma: Anchored dual. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M458.0 596.0 Q380 609.5 262 609.5" class="twig"/>
+<ellipse cx="262" cy="609.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="243" y="613.5" text-anchor="end" class="code">A.3</text></g>
+<g><title>A.4 Lemma: Stationary Weyl decomposition. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M458.0 596.0 Q380 636.5 238 636.5" class="twig"/>
+<ellipse cx="238" cy="636.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="219" y="640.5" text-anchor="end" class="code">A.4</text></g>
+<path d="M570 650 Q525 704.0 458.0 704.0" class="twig"/>
+<g><title>A.5 Theorem: Upper bound. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M458.0 704.0 Q380 690.5 310 690.5" class="twig"/>
+<ellipse cx="310" cy="690.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="291" y="694.5" text-anchor="end" class="code">A.5</text></g>
+<g><title>A.6 Theorem: High density; conditional quantitative estimate. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M458.0 704.0 Q380 717.5 286 717.5" class="twig"/>
+<ellipse cx="286" cy="717.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="267" y="721.5" text-anchor="end" class="code">A.6</text></g>
+<circle cx="2000" cy="850" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="2028" y="825" text-anchor="start" class="sector">III  Source and finite completion</text>
+<text x="2028" y="846" text-anchor="start" class="note">18 statement leaves</text>
+<path d="M2000 850 Q1955 634.0 1867.0 634.0" class="twig"/>
+<g><title>III.1 Definition: Source configuration. Formalisation: exact. Lean lookup keys: 4.</title>
+<path d="M1867.0 634.0 Q1810 593.5 1740 593.5" class="twig"/>
+<ellipse cx="1740" cy="593.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1721" y="597.5" text-anchor="end" class="code">III.1</text></g>
+<g><title>III.2 Proposition: Poisson law from void probabilities. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1867.0 634.0 Q1810 620.5 1716 620.5" class="twig"/>
+<ellipse cx="1716" cy="620.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1697" y="624.5" text-anchor="end" class="code">III.2</text></g>
+<g><title>III.3 Lemma: Mapping theorem. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M1867.0 634.0 Q1810 647.5 1692 647.5" class="twig"/>
+<ellipse cx="1692" cy="647.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1673" y="651.5" text-anchor="end" class="code">III.3</text></g>
+<g><title>III.4 Lemma: Spatial independence. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1867.0 634.0 Q1810 674.5 1668 674.5" class="twig"/>
+<ellipse cx="1668" cy="674.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1649" y="678.5" text-anchor="end" class="code">III.4</text></g>
+<path d="M2000 850 Q1955 742.0 1881.0 742.0" class="twig"/>
+<g><title>III.5 Definition: Global data coordinates and the $D_4$ chart. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1881.0 742.0 Q1810 701.5 1740 701.5" class="twig"/>
+<ellipse cx="1740" cy="701.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1721" y="705.5" text-anchor="end" class="code">III.5</text></g>
+<g><title>III.6 Proposition: Compatibility of area and $D_4$ valuations. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1881.0 742.0 Q1810 728.5 1716 728.5" class="twig"/>
+<ellipse cx="1716" cy="728.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1697" y="732.5" text-anchor="end" class="code">III.6</text></g>
+<g><title>III.7 Definition: Determinant valuation and source weight. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1881.0 742.0 Q1810 755.5 1692 755.5" class="twig"/>
+<ellipse cx="1692" cy="755.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1673" y="759.5" text-anchor="end" class="code">III.7</text></g>
+<g><title>III.9 Proposition: Sector split of the moves. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1881.0 742.0 Q1810 782.5 1668 782.5" class="twig"/>
+<ellipse cx="1668" cy="782.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1649" y="786.5" text-anchor="end" class="code">III.9</text></g>
+<path d="M2000 850 Q1955 850.0 1895.0 850.0" class="twig"/>
+<g><title>III.10 Corollary: A distinguished axis. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1895.0 850.0 Q1810 809.5 1740 809.5" class="twig"/>
+<ellipse cx="1740" cy="809.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1721" y="813.5" text-anchor="end" class="code">III.10</text></g>
+<g><title>III.12 Theorem: The unrestricted kernel does not define a source. Formalisation: finite or conditional core. Lean lookup keys: 5.</title>
+<path d="M1895.0 850.0 Q1810 836.5 1716 836.5" class="twig"/>
+<ellipse cx="1716" cy="836.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1697" y="840.5" text-anchor="end" class="code">III.12</text></g>
+<g><title>III.13 Proposition: Simultaneous finite retention. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1895.0 850.0 Q1810 863.5 1692 863.5" class="twig"/>
+<ellipse cx="1692" cy="863.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1673" y="867.5" text-anchor="end" class="code">III.13</text></g>
+<g><title>III.14 Definition: Finite source and probability law. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M1895.0 850.0 Q1810 890.5 1668 890.5" class="twig"/>
+<ellipse cx="1668" cy="890.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1649" y="894.5" text-anchor="end" class="code">III.14</text></g>
+<path d="M2000 850 Q1955 958.0 1881.0 958.0" class="twig"/>
+<g><title>III.15 Definition: Fields, state--field map and fixed input data. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1881.0 958.0 Q1810 917.5 1740 917.5" class="twig"/>
+<ellipse cx="1740" cy="917.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1721" y="921.5" text-anchor="end" class="code">III.15</text></g>
+<g><title>III.16 Definition: Action, reference measure and reflection. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2.</title>
+<path d="M1881.0 958.0 Q1810 944.5 1716 944.5" class="twig"/>
+<ellipse cx="1716" cy="944.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="1697" y="948.5" text-anchor="end" class="code">III.16</text></g>
+<g><title>III.17 Proposition: Well-defined finite model. Formalisation: finite or conditional core. Lean lookup keys: 4.</title>
+<path d="M1881.0 958.0 Q1810 971.5 1692 971.5" class="twig"/>
+<ellipse cx="1692" cy="971.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1673" y="975.5" text-anchor="end" class="code">III.17</text></g>
+<g><title>III.18 Lemma: Non-amplification after positive history blocking. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M1881.0 958.0 Q1810 998.5 1668 998.5" class="twig"/>
+<ellipse cx="1668" cy="998.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1649" y="1002.5" text-anchor="end" class="code">III.18</text></g>
+<path d="M2000 850 Q1955 1066.0 1867.0 1066.0" class="twig"/>
+<g><title>III.19 Proposition: Uniform second moment of clock increments. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1867.0 1066.0 Q1810 1052.5 1740 1052.5" class="twig"/>
+<ellipse cx="1740" cy="1052.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1721" y="1056.5" text-anchor="end" class="code">III.19</text></g>
+<g><title>III.20 Theorem: Continuum topology of the centred clock fluctuation. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M1867.0 1066.0 Q1810 1079.5 1716 1079.5" class="twig"/>
+<ellipse cx="1716" cy="1079.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1697" y="1083.5" text-anchor="end" class="code">III.20</text></g>
+<circle cx="3260" cy="900" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="3232" y="875" text-anchor="end" class="sector">E  Finite-completion results</text>
+<text x="3232" y="896" text-anchor="end" class="note">4 statement leaves</text>
+<path d="M3260 900 Q3305 900.0 3365.0 900.0" class="twig"/>
+<g><title>E.1 Proposition: Minimal completion data. Formalisation: supporting lemmas or cited results. Lean lookup keys: 1.</title>
+<path d="M3365.0 900.0 Q3450 859.5 3520 859.5" class="twig"/>
+<ellipse cx="3520" cy="859.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="3539" y="863.5" text-anchor="start" class="code">E.1</text></g>
+<g><title>E.2 Proposition: Summable finite Ward remainder. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M3365.0 900.0 Q3450 886.5 3544 886.5" class="twig"/>
+<ellipse cx="3544" cy="886.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3563" y="890.5" text-anchor="start" class="code">E.2</text></g>
+<g><title>E.3 Proposition: Combined finite gravity--Yang--Mills Ward remainder. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M3365.0 900.0 Q3450 913.5 3568 913.5" class="twig"/>
+<ellipse cx="3568" cy="913.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3587" y="917.5" text-anchor="start" class="code">E.3</text></g>
+<g><title>E.4 Theorem: Periodic coexact compactness. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M3365.0 900.0 Q3450 940.5 3592 940.5" class="twig"/>
+<ellipse cx="3592" cy="940.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3611" y="944.5" text-anchor="start" class="code">E.4</text></g>
+<circle cx="2000" cy="1530" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="2028" y="1505" text-anchor="start" class="sector">IV  Emergent spacetime</text>
+<text x="2028" y="1526" text-anchor="start" class="note">10 statement leaves</text>
+<path d="M2000 1530 Q1955 1422.0 1881.0 1422.0" class="twig"/>
+<g><title>IV.1 Theorem: Dimension of the marked cover. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M1881.0 1422.0 Q1810 1381.5 1740 1381.5" class="twig"/>
+<ellipse cx="1740" cy="1381.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="1721" y="1385.5" text-anchor="end" class="code">IV.1</text></g>
+<g><title>IV.2 Corollary: The modular quotient is an orbifold. Formalisation: supporting lemmas or cited results. Lean lookup keys: 3.</title>
+<path d="M1881.0 1422.0 Q1810 1408.5 1716 1408.5" class="twig"/>
+<ellipse cx="1716" cy="1408.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="1697" y="1412.5" text-anchor="end" class="code">IV.2</text></g>
+<g><title>IV.3 Theorem: Time axis and arrow of time. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M1881.0 1422.0 Q1810 1435.5 1692 1435.5" class="twig"/>
+<ellipse cx="1692" cy="1435.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1673" y="1439.5" text-anchor="end" class="code">IV.3</text></g>
+<g><title>IV.4 Lemma: Locality of the $D_4$ moves. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M1881.0 1422.0 Q1810 1462.5 1668 1462.5" class="twig"/>
+<ellipse cx="1668" cy="1462.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1649" y="1466.5" text-anchor="end" class="code">IV.4</text></g>
+<path d="M2000 1530 Q1955 1530.0 1895.0 1530.0" class="twig"/>
+<g><title>IV.5 Theorem: Reflection positivity of the finite certification lattice. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M1895.0 1530.0 Q1810 1489.5 1740 1489.5" class="twig"/>
+<ellipse cx="1740" cy="1489.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="1721" y="1493.5" text-anchor="end" class="code">IV.5</text></g>
+<g><title>IV.7 Theorem: Signature. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M1895.0 1530.0 Q1810 1516.5 1716 1516.5" class="twig"/>
+<ellipse cx="1716" cy="1516.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1697" y="1520.5" text-anchor="end" class="code">IV.7</text></g>
+<g><title>IV.8 Theorem: Annealed reflection positivity. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M1895.0 1530.0 Q1810 1543.5 1692 1543.5" class="twig"/>
+<ellipse cx="1692" cy="1543.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="1673" y="1547.5" text-anchor="end" class="code">IV.8</text></g>
+<g><title>IV.9 Proposition: Common light cone. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M1895.0 1530.0 Q1810 1570.5 1668 1570.5" class="twig"/>
+<ellipse cx="1668" cy="1570.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1649" y="1574.5" text-anchor="end" class="code">IV.9</text></g>
+<path d="M2000 1530 Q1955 1638.0 1881.0 1638.0" class="twig"/>
+<g><title>IV.10 Lemma: Quartic term of the $D_4$ dispersion. Formalisation: exact. Lean lookup keys: 3.</title>
+<path d="M1881.0 1638.0 Q1810 1624.5 1740 1624.5" class="twig"/>
+<ellipse cx="1740" cy="1624.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1721" y="1628.5" text-anchor="end" class="code">IV.10</text></g>
+<g><title>IV.11 Theorem: Euclidean invariance of the Poisson average. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M1881.0 1638.0 Q1810 1651.5 1716 1651.5" class="twig"/>
+<ellipse cx="1716" cy="1651.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1697" y="1655.5" text-anchor="end" class="code">IV.11</text></g>
+<circle cx="1080" cy="2180" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="1108" y="2155" text-anchor="start" class="sector">V  Gravity</text>
+<text x="1108" y="2176" text-anchor="start" class="note">10 statement leaves</text>
+<path d="M1080 2180 Q1035 2072.0 961.0 2072.0" class="twig"/>
+<g><title>V.1 Theorem: Relational diffeomorphism invariance. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M961.0 2072.0 Q890 2031.5 820 2031.5" class="twig"/>
+<ellipse cx="820" cy="2031.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="801" y="2035.5" text-anchor="end" class="code">V.1</text></g>
+<g><title>V.2 Corollary: No graviton mass. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M961.0 2072.0 Q890 2058.5 796 2058.5" class="twig"/>
+<ellipse cx="796" cy="2058.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="777" y="2062.5" text-anchor="end" class="code">V.2</text></g>
+<g><title>V.3 Corollary: Local quadratic form of the Poisson ensemble. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M961.0 2072.0 Q890 2085.5 772 2085.5" class="twig"/>
+<ellipse cx="772" cy="2085.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="753" y="2089.5" text-anchor="end" class="code">V.3</text></g>
+<g><title>V.5 Theorem: Unimodular Einstein gravity at low energy. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M961.0 2072.0 Q890 2112.5 748 2112.5" class="twig"/>
+<ellipse cx="748" cy="2112.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="729" y="2116.5" text-anchor="end" class="code">V.5</text></g>
+<path d="M1080 2180 Q1035 2180.0 975.0 2180.0" class="twig"/>
+<g><title>V.7 Proposition: No massless composite spin-2 in the minimal model. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M975.0 2180.0 Q890 2139.5 820 2139.5" class="twig"/>
+<ellipse cx="820" cy="2139.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="801" y="2143.5" text-anchor="end" class="code">V.7</text></g>
+<g><title>V.8 Proposition: Gravity--gauge relation; finite numerical evaluation. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2.</title>
+<path d="M975.0 2180.0 Q890 2166.5 796 2166.5" class="twig"/>
+<ellipse cx="796" cy="2166.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="777" y="2170.5" text-anchor="end" class="code">V.8</text></g>
+<g><title>V.10 Proposition: Black-hole entropy; spectral-regularisation input. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M975.0 2180.0 Q890 2193.5 772 2193.5" class="twig"/>
+<ellipse cx="772" cy="2193.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="753" y="2197.5" text-anchor="end" class="code">V.10</text></g>
+<g><title>V.13 Theorem: Dynamical unimodular gravity. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M975.0 2180.0 Q890 2220.5 748 2220.5" class="twig"/>
+<ellipse cx="748" cy="2220.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="729" y="2224.5" text-anchor="end" class="code">V.13</text></g>
+<path d="M1080 2180 Q1035 2288.0 961.0 2288.0" class="twig"/>
+<g><title>V.14 Proposition: Reflection positivity of the relational gravitational measure. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M961.0 2288.0 Q890 2274.5 820 2274.5" class="twig"/>
+<ellipse cx="820" cy="2274.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="801" y="2278.5" text-anchor="end" class="code">V.14</text></g>
+<g><title>V.15 Proposition: Integer volume removes the singularity ambiguity. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M961.0 2288.0 Q890 2301.5 796 2301.5" class="twig"/>
+<ellipse cx="796" cy="2301.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="777" y="2305.5" text-anchor="end" class="code">V.15</text></g>
+<circle cx="520" cy="2860" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="548" y="2835" text-anchor="start" class="sector">XIII  Coupled specialisations</text>
+<text x="548" y="2856" text-anchor="start" class="note">3 statement leaves</text>
+<path d="M520 2860 Q475 2860.0 415.0 2860.0" class="twig"/>
+<g><title>XIII.1 Proposition: Common physical block. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M415.0 2860.0 Q330 2833.0 260 2833.0" class="twig"/>
+<ellipse cx="260" cy="2833.0" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="241" y="2837.0" text-anchor="end" class="code">XIII.1</text></g>
+<g><title>XIII.2 Proposition: Hecke cosets and the $D_4$ moves. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M415.0 2860.0 Q330 2860.0 236 2860.0" class="twig"/>
+<ellipse cx="236" cy="2860.0" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="217" y="2864.0" text-anchor="end" class="code">XIII.2</text></g>
+<g><title>XIII.3 Proposition: Gravitational normalisation in the projected coupled model. Formalisation: finite or conditional core. Lean lookup keys: 2.</title>
+<path d="M415.0 2860.0 Q330 2887.0 212 2887.0" class="twig"/>
+<ellipse cx="212" cy="2887.0" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="193" y="2891.0" text-anchor="end" class="code">XIII.3</text></g>
+<circle cx="2730" cy="2140" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="2702" y="2115" text-anchor="end" class="sector">VI  Gauge structure and chiral matter</text>
+<text x="2702" y="2136" text-anchor="end" class="note">20 statement leaves</text>
+<path d="M2730 2140 Q2775 1924.0 2863.0 1924.0" class="twig"/>
+<g><title>VI.1 Definition: Source move operator. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M2863.0 1924.0 Q2920 1883.5 2990 1883.5" class="twig"/>
+<ellipse cx="2990" cy="1883.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3009" y="1887.5" text-anchor="start" class="code">VI.1</text></g>
+<g><title>VI.2 Proposition: Spectrum and equivariance of the move operator. Formalisation: finite or conditional core. Lean lookup keys: 3.</title>
+<path d="M2863.0 1924.0 Q2920 1910.5 3014 1910.5" class="twig"/>
+<ellipse cx="3014" cy="1910.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3033" y="1914.5" text-anchor="start" class="code">VI.2</text></g>
+<g><title>VI.4 Theorem: Gauge group. Formalisation: supporting lemmas or cited results. Lean lookup keys: 1.</title>
+<path d="M2863.0 1924.0 Q2920 1937.5 3038 1937.5" class="twig"/>
+<ellipse cx="3038" cy="1937.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="3057" y="1941.5" text-anchor="start" class="code">VI.4</text></g>
+<g><title>VI.6 Proposition: Minimal local right controls; exact finite calculation. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M2863.0 1924.0 Q2920 1964.5 3062 1964.5" class="twig"/>
+<ellipse cx="3062" cy="1964.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3081" y="1968.5" text-anchor="start" class="code">VI.6</text></g>
+<path d="M2730 2140 Q2775 2032.0 2849.0 2032.0" class="twig"/>
+<g><title>VI.7 Proposition: Covariant source-derived polar links. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2849.0 2032.0 Q2920 1991.5 2990 1991.5" class="twig"/>
+<ellipse cx="2990" cy="1991.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3009" y="1995.5" text-anchor="start" class="code">VI.7</text></g>
+<g><title>VI.8 Proposition: Classical scaling of the polar links. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2849.0 2032.0 Q2920 2018.5 3014 2018.5" class="twig"/>
+<ellipse cx="3014" cy="2018.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3033" y="2022.5" text-anchor="start" class="code">VI.8</text></g>
+<g><title>VI.9 Definition: Torus wave law. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M2849.0 2032.0 Q2920 2045.5 3038 2045.5" class="twig"/>
+<ellipse cx="3038" cy="2045.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3057" y="2049.5" text-anchor="start" class="code">VI.9</text></g>
+<g><title>VI.10 Proposition: Uniform area-bath coupling. Formalisation: exact. Lean lookup keys: 7.</title>
+<path d="M2849.0 2032.0 Q2920 2072.5 3062 2072.5" class="twig"/>
+<ellipse cx="3062" cy="2072.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3081" y="2076.5" text-anchor="start" class="code">VI.10</text></g>
+<path d="M2730 2140 Q2775 2140.0 2835.0 2140.0" class="twig"/>
+<g><title>VI.11 Proposition: Contraction of the finite spatial-move renormalisation; computer-assisted. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M2835.0 2140.0 Q2920 2099.5 2990 2099.5" class="twig"/>
+<ellipse cx="2990" cy="2099.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3009" y="2103.5" text-anchor="start" class="code">VI.11</text></g>
+<g><title>VI.12 Proposition: Leakage of the full append-word operator. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M2835.0 2140.0 Q2920 2126.5 3014 2126.5" class="twig"/>
+<ellipse cx="3014" cy="2126.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3033" y="2130.5" text-anchor="start" class="code">VI.12</text></g>
+<g><title>VI.13 Theorem: Exact reduced history marginal for all-pair memory. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M2835.0 2140.0 Q2920 2153.5 3038 2153.5" class="twig"/>
+<ellipse cx="3038" cy="2153.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3057" y="2157.5" text-anchor="start" class="code">VI.13</text></g>
+<g><title>VI.14 Theorem: Physical-time lift. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M2835.0 2140.0 Q2920 2180.5 3062 2180.5" class="twig"/>
+<ellipse cx="3062" cy="2180.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3081" y="2184.5" text-anchor="start" class="code">VI.14</text></g>
+<path d="M2730 2140 Q2775 2248.0 2849.0 2248.0" class="twig"/>
+<g><title>VI.15 Theorem: Closed-walk expansion of the induced measure. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2849.0 2248.0 Q2920 2207.5 2990 2207.5" class="twig"/>
+<ellipse cx="2990" cy="2207.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3009" y="2211.5" text-anchor="start" class="code">VI.15</text></g>
+<g><title>VI.16 Lemma: Exponential decay of matter propagators. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M2849.0 2248.0 Q2920 2234.5 3014 2234.5" class="twig"/>
+<ellipse cx="3014" cy="2234.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3033" y="2238.5" text-anchor="start" class="code">VI.16</text></g>
+<g><title>VI.18 Theorem: Chirality, charges and anomalies. Formalisation: finite or conditional core. Lean lookup keys: 2.</title>
+<path d="M2849.0 2248.0 Q2920 2261.5 3038 2261.5" class="twig"/>
+<ellipse cx="3038" cy="2261.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3057" y="2265.5" text-anchor="start" class="code">VI.18</text></g>
+<g><title>VI.20 Proposition: Vacuum catalogue; exhaustive computation. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2849.0 2248.0 Q2920 2288.5 3062 2288.5" class="twig"/>
+<ellipse cx="3062" cy="2288.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3081" y="2292.5" text-anchor="start" class="code">VI.20</text></g>
+<path d="M2730 2140 Q2775 2356.0 2863.0 2356.0" class="twig"/>
+<g><title>VI.21 Proposition: Minimal history-line realisation of hypercharge. Formalisation: exact. Lean lookup keys: 6.</title>
+<path d="M2863.0 2356.0 Q2920 2315.5 2990 2315.5" class="twig"/>
+<ellipse cx="2990" cy="2315.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3009" y="2319.5" text-anchor="start" class="code">VI.21</text></g>
+<g><title>VI.22 Proposition: No extra massless $U(1)$; computer-assisted. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M2863.0 2356.0 Q2920 2342.5 3014 2342.5" class="twig"/>
+<ellipse cx="3014" cy="2342.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3033" y="2346.5" text-anchor="start" class="code">VI.22</text></g>
+<g><title>VI.23 Theorem: Coupling values are not fixed. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2863.0 2356.0 Q2920 2369.5 3038 2369.5" class="twig"/>
+<ellipse cx="3038" cy="2369.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3057" y="2373.5" text-anchor="start" class="code">VI.23</text></g>
+<g><title>VI.24 Proposition: Failure of the reverse derivation in the declared catalogue. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2863.0 2356.0 Q2920 2396.5 3062 2396.5" class="twig"/>
+<ellipse cx="3062" cy="2396.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3081" y="2400.5" text-anchor="start" class="code">VI.24</text></g>
+<circle cx="3060" cy="2820" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="3032" y="2795" text-anchor="end" class="sector">VII  Rotating waves and resonance</text>
+<text x="3032" y="2816" text-anchor="end" class="note">4 statement leaves</text>
+<path d="M3060 2820 Q3105 2820.0 3165.0 2820.0" class="twig"/>
+<g><title>VII.1 Proposition: Helical pair. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2.</title>
+<path d="M3165.0 2820.0 Q3250 2779.5 3320 2779.5" class="twig"/>
+<ellipse cx="3320" cy="2779.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="3339" y="2783.5" text-anchor="start" class="code">VII.1</text></g>
+<g><title>VII.2 Proposition: Resonance makes spatial-move retention exact. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2.</title>
+<path d="M3165.0 2820.0 Q3250 2806.5 3344 2806.5" class="twig"/>
+<ellipse cx="3344" cy="2806.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="3363" y="2810.5" text-anchor="start" class="code">VII.2</text></g>
+<g><title>VII.4 Proposition: Stability of the wave--geometry Hamiltonian. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M3165.0 2820.0 Q3250 2833.5 3368 2833.5" class="twig"/>
+<ellipse cx="3368" cy="2833.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3387" y="2837.5" text-anchor="start" class="code">VII.4</text></g>
+<g><title>VII.6 Proposition: Properties of the wave--rotor Hamiltonian. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M3165.0 2820.0 Q3250 2860.5 3392 2860.5" class="twig"/>
+<ellipse cx="3392" cy="2860.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3411" y="2864.5" text-anchor="start" class="code">VII.6</text></g>
+<circle cx="3260" cy="3440" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="3232" y="3415" text-anchor="end" class="sector">VIII  Electromagnetic sector</text>
+<text x="3232" y="3436" text-anchor="end" class="note">15 statement leaves</text>
+<path d="M3260 3440 Q3305 3278.0 3386.0 3278.0" class="twig"/>
+<g><title>VIII.1 Theorem: Uniqueness of the Maxwell form. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M3386.0 3278.0 Q3450 3237.5 3520 3237.5" class="twig"/>
+<ellipse cx="3520" cy="3237.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3539" y="3241.5" text-anchor="start" class="code">VIII.1</text></g>
+<g><title>VIII.3 Theorem: No confinement of the Villain $U(1)$; computer-assisted. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M3386.0 3278.0 Q3450 3264.5 3544 3264.5" class="twig"/>
+<ellipse cx="3544" cy="3264.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3563" y="3268.5" text-anchor="start" class="code">VIII.3</text></g>
+<g><title>VIII.4 Lemma: Gauss-law lemma. Formalisation: exact. Lean lookup keys: 4.</title>
+<path d="M3386.0 3278.0 Q3450 3291.5 3568 3291.5" class="twig"/>
+<ellipse cx="3568" cy="3291.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3587" y="3295.5" text-anchor="start" class="code">VIII.4</text></g>
+<g><title>VIII.5 Theorem: Villain photon; computer-assisted. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M3386.0 3278.0 Q3450 3318.5 3592 3318.5" class="twig"/>
+<ellipse cx="3592" cy="3318.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3611" y="3322.5" text-anchor="start" class="code">VIII.5</text></g>
+<path d="M3260 3440 Q3305 3386.0 3372.0 3386.0" class="twig"/>
+<g><title>VIII.6 Lemma: Hartman--Watson mixture. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M3372.0 3386.0 Q3450 3345.5 3520 3345.5" class="twig"/>
+<ellipse cx="3520" cy="3345.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3539" y="3349.5" text-anchor="start" class="code">VIII.6</text></g>
+<g><title>VIII.7 Theorem: Continuous Wilson photon. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M3372.0 3386.0 Q3450 3372.5 3544 3372.5" class="twig"/>
+<ellipse cx="3544" cy="3372.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3563" y="3376.5" text-anchor="start" class="code">VIII.7</text></g>
+<g><title>VIII.9 Lemma: Rank-one defect. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M3372.0 3386.0 Q3450 3399.5 3568 3399.5" class="twig"/>
+<ellipse cx="3568" cy="3399.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3587" y="3403.5" text-anchor="start" class="code">VIII.9</text></g>
+<g><title>VIII.10 Theorem: Poisson Gaussian photon. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M3372.0 3386.0 Q3450 3426.5 3592 3426.5" class="twig"/>
+<ellipse cx="3592" cy="3426.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3611" y="3430.5" text-anchor="start" class="code">VIII.10</text></g>
+<path d="M3260 3440 Q3305 3494.0 3372.0 3494.0" class="twig"/>
+<g><title>VIII.12 Lemma: Holonomies of holes decouple. Formalisation: exact. Lean lookup keys: 5.</title>
+<path d="M3372.0 3494.0 Q3450 3453.5 3520 3453.5" class="twig"/>
+<ellipse cx="3520" cy="3453.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3539" y="3457.5" text-anchor="start" class="code">VIII.12</text></g>
+<g><title>VIII.13 Theorem: Cell formula. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M3372.0 3494.0 Q3450 3480.5 3544 3480.5" class="twig"/>
+<ellipse cx="3544" cy="3480.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3563" y="3484.5" text-anchor="start" class="code">VIII.13</text></g>
+<g><title>VIII.14 Theorem: Isotropy. Formalisation: exact. Lean lookup keys: 3.</title>
+<path d="M3372.0 3494.0 Q3450 3507.5 3568 3507.5" class="twig"/>
+<ellipse cx="3568" cy="3507.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3587" y="3511.5" text-anchor="start" class="code">VIII.14</text></g>
+<g><title>VIII.15 Theorem: Per-sample lower bound. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M3372.0 3494.0 Q3450 3534.5 3592 3534.5" class="twig"/>
+<ellipse cx="3592" cy="3534.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="3611" y="3538.5" text-anchor="start" class="code">VIII.15</text></g>
+<path d="M3260 3440 Q3305 3602.0 3386.0 3602.0" class="twig"/>
+<g><title>VIII.16 Proposition: Finite character-flux comparison. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M3386.0 3602.0 Q3450 3575.0 3520 3575.0" class="twig"/>
+<ellipse cx="3520" cy="3575.0" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3539" y="3579.0" text-anchor="start" class="code">VIII.16</text></g>
+<g><title>VIII.17 Proposition: Periodic transverse projector. Formalisation: exact. Lean lookup keys: 3.</title>
+<path d="M3386.0 3602.0 Q3450 3602.0 3544 3602.0" class="twig"/>
+<ellipse cx="3544" cy="3602.0" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="3563" y="3606.0" text-anchor="start" class="code">VIII.17</text></g>
+<g><title>VIII.18 Lemma: Periodic transverse-rank formula. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M3386.0 3602.0 Q3450 3629.0 3568 3629.0" class="twig"/>
+<ellipse cx="3568" cy="3629.0" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="3587" y="3633.0" text-anchor="start" class="code">VIII.18</text></g>
+<circle cx="2480" cy="3390" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="2508" y="3365" text-anchor="start" class="sector">IX  Electroweak sector</text>
+<text x="2508" y="3386" text-anchor="start" class="note">14 statement leaves</text>
+<path d="M2480 3390 Q2435 3228.0 2354.0 3228.0" class="twig"/>
+<g><title>IX.1 Proposition: Rank obstruction and compensated cycle completion. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M2354.0 3228.0 Q2290 3187.5 2220 3187.5" class="twig"/>
+<ellipse cx="2220" cy="3187.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="2201" y="3191.5" text-anchor="end" class="code">IX.1</text></g>
+<g><title>IX.2 Theorem: Structure of partial breaking. Formalisation: exact. Lean lookup keys: 5.</title>
+<path d="M2354.0 3228.0 Q2290 3214.5 2196 3214.5" class="twig"/>
+<ellipse cx="2196" cy="3214.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="2177" y="3218.5" text-anchor="end" class="code">IX.2</text></g>
+<g><title>IX.3 Theorem: Reflection positivity in the finite certification lattice. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2354.0 3228.0 Q2290 3241.5 2172 3241.5" class="twig"/>
+<ellipse cx="2172" cy="3241.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="2153" y="3245.5" text-anchor="end" class="code">IX.3</text></g>
+<g><title>IX.4 Theorem: Gaussian level. Formalisation: finite or conditional core. Lean lookup keys: 8.</title>
+<path d="M2354.0 3228.0 Q2290 3268.5 2148 3268.5" class="twig"/>
+<ellipse cx="2148" cy="3268.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="2129" y="3272.5" text-anchor="end" class="code">IX.4</text></g>
+<path d="M2480 3390 Q2435 3336.0 2368.0 3336.0" class="twig"/>
+<g><title>IX.5 Theorem: All orders of perturbation theory. Formalisation: finite or conditional core. Lean lookup keys: 2.</title>
+<path d="M2368.0 3336.0 Q2290 3295.5 2220 3295.5" class="twig"/>
+<ellipse cx="2220" cy="3295.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="2201" y="3299.5" text-anchor="end" class="code">IX.5</text></g>
+<g><title>IX.6 Theorem: Uniqueness of the electroweak state. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2368.0 3336.0 Q2290 3322.5 2196 3322.5" class="twig"/>
+<ellipse cx="2196" cy="3322.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="2177" y="3326.5" text-anchor="end" class="code">IX.6</text></g>
+<g><title>IX.7 Proposition: Reduction. Formalisation: finite or conditional core. Lean lookup keys: 3.</title>
+<path d="M2368.0 3336.0 Q2290 3349.5 2172 3349.5" class="twig"/>
+<ellipse cx="2172" cy="3349.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="2153" y="3353.5" text-anchor="end" class="code">IX.7</text></g>
+<g><title>IX.9 Proposition: Same-measure Ward and RP retention. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2368.0 3336.0 Q2290 3376.5 2148 3376.5" class="twig"/>
+<ellipse cx="2148" cy="3376.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="2129" y="3380.5" text-anchor="end" class="code">IX.9</text></g>
+<path d="M2480 3390 Q2435 3444.0 2368.0 3444.0" class="twig"/>
+<g><title>IX.12 Proposition: Finite low-order data do not prove the analytic polymer bound. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M2368.0 3444.0 Q2290 3403.5 2220 3403.5" class="twig"/>
+<ellipse cx="2220" cy="3403.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="2201" y="3407.5" text-anchor="end" class="code">IX.12</text></g>
+<g><title>IX.13 Lemma: Exact scalar Gaussian quartic fluctuation. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M2368.0 3444.0 Q2290 3430.5 2196 3430.5" class="twig"/>
+<ellipse cx="2196" cy="3430.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="2177" y="3434.5" text-anchor="end" class="code">IX.13</text></g>
+<g><title>IX.14 Lemma: Exact scalar Wilson remainder. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M2368.0 3444.0 Q2290 3457.5 2172 3457.5" class="twig"/>
+<ellipse cx="2172" cy="3457.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="2153" y="3461.5" text-anchor="end" class="code">IX.14</text></g>
+<g><title>IX.15 Proposition: The unspecialised source does not determine the EW gap. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2368.0 3444.0 Q2290 3484.5 2148 3484.5" class="twig"/>
+<ellipse cx="2148" cy="3484.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="2129" y="3488.5" text-anchor="end" class="code">IX.15</text></g>
+<path d="M2480 3390 Q2435 3552.0 2354.0 3552.0" class="twig"/>
+<g><title>IX.20 Definition: Higgs-stability condition. Formalisation: exact. Lean lookup keys: 1.</title>
+<path d="M2354.0 3552.0 Q2290 3538.5 2220 3538.5" class="twig"/>
+<ellipse cx="2220" cy="3538.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="2201" y="3542.5" text-anchor="end" class="code">IX.20</text></g>
+<g><title>IX.21 Proposition: Fixed-input stability benchmarks; numerical. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2354.0 3552.0 Q2290 3565.5 2196 3565.5" class="twig"/>
+<ellipse cx="2196" cy="3565.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="2177" y="3569.5" text-anchor="end" class="code">IX.21</text></g>
+<circle cx="1560" cy="2910" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="1588" y="2885" text-anchor="start" class="sector">X  Strong sector</text>
+<text x="1588" y="2906" text-anchor="start" class="note">3 statement leaves</text>
+<path d="M1560 2910 Q1515 2910.0 1455.0 2910.0" class="twig"/>
+<g><title>X.1 Theorem: Structure of the strong sector. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M1455.0 2910.0 Q1370 2883.0 1300 2883.0" class="twig"/>
+<ellipse cx="1300" cy="2883.0" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1281" y="2887.0" text-anchor="end" class="code">X.1</text></g>
+<g><title>X.2 Proposition: The gap is the general Yang--Mills problem. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M1455.0 2910.0 Q1370 2910.0 1276 2910.0" class="twig"/>
+<ellipse cx="1276" cy="2910.0" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="1257" y="2914.0" text-anchor="end" class="code">X.2</text></g>
+<g><title>X.3 Proposition: Positive Wilson term on the source-derived finite links. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M1455.0 2910.0 Q1370 2937.0 1252 2937.0" class="twig"/>
+<ellipse cx="1252" cy="2937.0" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="1233" y="2941.0" text-anchor="end" class="code">X.3</text></g>
+<circle cx="1510" cy="3540" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="1538" y="3515" text-anchor="start" class="sector">XVII  Yang--Mills interface</text>
+<text x="1538" y="3536" text-anchor="start" class="note">4 statement leaves</text>
+<path d="M1510 3540 Q1465 3540.0 1405.0 3540.0" class="twig"/>
+<g><title>XVII.1 Theorem: Confinement from the vortex condition. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M1405.0 3540.0 Q1320 3499.5 1250 3499.5" class="twig"/>
+<ellipse cx="1250" cy="3499.5" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="1231" y="3503.5" text-anchor="end" class="code">XVII.1</text></g>
+<g><title>XVII.2 Lemma: The twist flows exactly. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M1405.0 3540.0 Q1320 3526.5 1226 3526.5" class="twig"/>
+<ellipse cx="1226" cy="3526.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="1207" y="3530.5" text-anchor="end" class="code">XVII.2</text></g>
+<g><title>XVII.3 Lemma: The bounds hold in every twist sector. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M1405.0 3540.0 Q1320 3553.5 1202 3553.5" class="twig"/>
+<ellipse cx="1202" cy="3553.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="1183" y="3557.5" text-anchor="end" class="code">XVII.3</text></g>
+<g><title>XVII.4 Lemma: Vortex free energy at the end of the flow. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M1405.0 3540.0 Q1320 3580.5 1178 3580.5" class="twig"/>
+<ellipse cx="1178" cy="3580.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="1159" y="3584.5" text-anchor="end" class="code">XVII.4</text></g>
+<circle cx="760" cy="3780" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="788" y="3755" text-anchor="start" class="sector">XI  Reflection positivity</text>
+<text x="788" y="3776" text-anchor="start" class="note">5 statement leaves</text>
+<path d="M760 3780 Q715 3726.0 648.0 3726.0" class="twig"/>
+<g><title>XI.2 Proposition: Reflection positivity under the stated finite assumptions. Formalisation: supporting lemmas or cited results. Lean lookup keys: 2.</title>
+<path d="M648.0 3726.0 Q570 3685.5 500 3685.5" class="twig"/>
+<ellipse cx="500" cy="3685.5" rx="13" ry="8" fill="#706487" stroke="#c7b1df" stroke-width="2"/>
+<text x="481" y="3689.5" text-anchor="end" class="code">XI.2</text></g>
+<g><title>XI.3 Theorem: K\&quot;all\&#x27;en--Lehmann marked-Poisson rotor reflection positivity. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M648.0 3726.0 Q570 3712.5 476 3712.5" class="twig"/>
+<ellipse cx="476" cy="3712.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="457" y="3716.5" text-anchor="end" class="code">XI.3</text></g>
+<g><title>XI.4 Corollary: Local Gaussian-bath realisation. Formalisation: finite or conditional core. Lean lookup keys: 1.</title>
+<path d="M648.0 3726.0 Q570 3739.5 452 3739.5" class="twig"/>
+<ellipse cx="452" cy="3739.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="433" y="3743.5" text-anchor="end" class="code">XI.4</text></g>
+<g><title>XI.5 Theorem: Infinite-volume RP for the explicit Wilson--Higgs representative. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M648.0 3726.0 Q570 3766.5 428 3766.5" class="twig"/>
+<ellipse cx="428" cy="3766.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="409" y="3770.5" text-anchor="end" class="code">XI.5</text></g>
+<path d="M760 3780 Q715 3834.0 648.0 3834.0" class="twig"/>
+<g><title>XI.6 Theorem: Reflection-positive source-derived link states. Formalisation: exact. Lean lookup keys: 2.</title>
+<path d="M648.0 3834.0 Q570 3834.0 500 3834.0" class="twig"/>
+<ellipse cx="500" cy="3834.0" rx="13" ry="8" fill="#4f8358" stroke="#a9cf94" stroke-width="2"/>
+<text x="481" y="3838.0" text-anchor="end" class="code">XI.6</text></g>
+<circle cx="2000" cy="4310" r="15" fill="#547d58" stroke="#c4dda9" stroke-width="2.5"/>
+<text x="1972" y="4285" text-anchor="end" class="sector">XII  Source-to-continuum interface</text>
+<text x="1972" y="4306" text-anchor="end" class="note">5 statement leaves</text>
+<path d="M2000 4310 Q2045 4256.0 2112.0 4256.0" class="twig"/>
+<g><title>XII.1 Theorem: Conditional source-to-continuum theorem. Formalisation: finite or conditional core. Lean lookup keys: 2.</title>
+<path d="M2112.0 4256.0 Q2190 4215.5 2260 4215.5" class="twig"/>
+<ellipse cx="2260" cy="4215.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="2279" y="4219.5" text-anchor="start" class="code">XII.1</text></g>
+<g><title>XII.2 Proposition: Same-source ordered-product link blocking. Formalisation: finite or conditional core. Lean lookup keys: 4.</title>
+<path d="M2112.0 4256.0 Q2190 4242.5 2284 4242.5" class="twig"/>
+<ellipse cx="2284" cy="4242.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="2303" y="4246.5" text-anchor="start" class="code">XII.2</text></g>
+<g><title>XII.3 Proposition: All-volume Gibbs and reflection-positive state. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2112.0 4256.0 Q2190 4269.5 2308 4269.5" class="twig"/>
+<ellipse cx="2308" cy="4269.5" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="2327" y="4273.5" text-anchor="start" class="code">XII.3</text></g>
+<g><title>XII.4 Proposition: Conditional Ward-transverse pole continuation. Formalisation: finite or conditional core. Lean lookup keys: 3.</title>
+<path d="M2112.0 4256.0 Q2190 4296.5 2332 4296.5" class="twig"/>
+<ellipse cx="2332" cy="4296.5" rx="13" ry="8" fill="#799b66" stroke="#d0e4b5" stroke-width="2"/>
+<text x="2351" y="4300.5" text-anchor="start" class="code">XII.4</text></g>
+<path d="M2000 4310 Q2045 4364.0 2112.0 4364.0" class="twig"/>
+<g><title>XII.5 Theorem: Composite non-identifiability of the unrestricted raw data. Formalisation: no Lean counterpart. Lean lookup keys: 0.</title>
+<path d="M2112.0 4364.0 Q2190 4364.0 2260 4364.0" class="twig"/>
+<ellipse cx="2260" cy="4364.0" rx="13" ry="8" fill="#0b1c25" stroke="#94a4a8" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="2279" y="4368.0" text-anchor="start" class="code">XII.5</text></g>
+<g><title>II.1 Definition: Torus node</title>
+<circle cx="2000" cy="255" r="29" fill="#9fc981" stroke="#e1efd3" stroke-width="3" filter="url(#glow)"/>
+<text x="2000" y="261" text-anchor="middle" class="code">START</text></g>
+<text x="2045" y="245" class="sector">II.1 Torus node</text>
+<text x="2045" y="270" class="note">first object in the manuscript-to-Lean crosswalk</text>
+<g><title>1 Hypothesis: Photon masslessness for the Wilson action. hypothesis (not formalised).</title><circle cx="3630" cy="4010" r="25" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="3630" y="4015" text-anchor="middle" class="code">H1</text></g>
+<text x="3668" y="4015" class="note">Wilson photon - open endpoint</text>
+<g><title>2 Hypothesis: Electroweak gap at fixed background. hypothesis (not formalised).</title><circle cx="2790" cy="4100" r="25" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="2790" y="4105" text-anchor="middle" class="code">H2</text></g>
+<text x="2828" y="4105" class="note">Electroweak gap - open endpoint</text>
+<g><title>3 Hypothesis: Yang--Mills mass gap. hypothesis (not formalised).</title><circle cx="1250" cy="4210" r="25" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="1250" y="4215" text-anchor="middle" class="code">H3</text></g>
+<text x="1288" y="4215" class="note">Yang--Mills gap - open endpoint</text>
+<g><title>4 Hypothesis: Averaged reflection positivity. hypothesis (not formalised).</title><circle cx="370" cy="4340" r="25" fill="#8e672f" stroke="#efb258" stroke-width="3"/>
+<text x="370" y="4345" text-anchor="middle" class="code">H4</text></g>
+<text x="408" y="4345" class="note">Averaged reflection positivity - open endpoint</text>
+<circle cx="2000" cy="4860" r="29" fill="#87ad70" stroke="#d9eac8" stroke-width="3" filter="url(#glow)"/>
+<path d="M1989 4860L1997 4868 2012 4850" fill="none" stroke="#f0f7e9" stroke-width="3"/>
+<text x="2045" y="4850" class="sector">END OF THE CURRENT CONSTRUCTION</text>
+<text x="2045" y="4875" class="note">conditional source-to-continuum interface; not a claim that the open physical hypotheses are solved</text>
+<g transform="translate(70 5005)"><line x1="0" y1="0" x2="78" y2="0" class="trunk"/><text x="95" y="5" class="note">common construction</text><line x1="330" y1="0" x2="408" y2="0" class="branch"/><text x="425" y="5" class="note">derived branch / re-entry</text><line x1="760" y1="0" x2="838" y2="0" class="support"/><text x="855" y="5" class="note">auxiliary input</text><line x1="1100" y1="0" x2="1178" y2="0" class="open"/><text x="1195" y="5" class="note">open termination</text></g>
+<text x="3930" y="5010" text-anchor="end" class="note">126 statements: 1 start + 121 sector leaves + 4 open hypotheses</text>
+<text x="3930" y="5040" text-anchor="end" class="note">Exact declaration dependencies require a Lean dependency export; this map preserves that distinction.</text>
+</svg>
