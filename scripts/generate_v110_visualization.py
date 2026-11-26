@@ -159,6 +159,7 @@ This directory is a derived documentation view. It does not modify the
 preserved v1.1.0 proof sources.
 
 - `verification-overview.svg`: compact publication figure.
+- `verification-overview.png`: 2320 by 1080 raster rendering of the SVG.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.
@@ -183,7 +184,11 @@ def generate(out: Path) -> None:
 
 
 def snapshot(root: Path) -> dict[str, bytes]:
-    return {p.relative_to(root).as_posix(): p.read_bytes() for p in root.rglob("*") if p.is_file()}
+    return {
+        p.relative_to(root).as_posix(): p.read_bytes()
+        for p in root.rglob("*")
+        if p.is_file() and p.suffix.lower() != ".png"
+    }
 
 
 def main() -> int:

@@ -4,6 +4,7 @@ This directory is a derived documentation view. It does not modify the
 preserved v1.1.0 proof sources.
 
 - `verification-overview.svg`: compact publication figure.
+- `verification-overview.png`: 2320 by 1080 raster rendering of the SVG.
 - `index.html`: searchable statement and module view.
 - `proof-map.json`: machine-readable paper correspondence.
 - `module-dependencies.json`: syntactic project-import graph.

@@ -116,7 +116,8 @@ mixed-carrier representation boundary are recorded in
 The preserved v1.1.0 statement crosswalk and Lean import structure are
 available as a derived visual index in `visualization/v1.1.0/`.  The compact
 SVG is suitable for static documentation, while `index.html` provides a
-searchable statement-to-declaration view.  These files describe the release;
+searchable statement-to-declaration view.  A 2320 by 1080 PNG rendering is
+included for presentations and ordinary image viewers.  These files describe the release;
 they do not replace kernel verification or broaden a conditional physical
 claim.
 
