@@ -1,0 +1,8 @@
+{
+  "name": "torus-node-lean4",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "hostRequirements": { "cpus": 4, "memory": "16gb" },
+  "postCreateCommand": "curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none && . $HOME/.elan/env && lake exe cache get",
+  "remoteEnv": { "PATH": "${containerEnv:HOME}/.elan/bin:${containerEnv:PATH}" },
+  "customizations": { "vscode": { "extensions": ["leanprover.lean4"] } }
+}

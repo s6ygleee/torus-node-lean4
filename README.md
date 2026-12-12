@@ -7,6 +7,14 @@ package.
 
 Project website — Torus-Node: [https://s6ygleee.github.io/torus-node/](https://s6ygleee.github.io/torus-node/)
 
+## Check it in your browser
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/s6ygleee/torus-node-lean4)
+
+The container installs the pinned Lean toolchain and downloads the Mathlib cache. Then run
+`./verify_all.sh`. Report the result, pass or fail, through
+[challenge TN-C002](https://github.com/s6ygleee/torus-node/issues/26).
+
 ## Contents
 
 - `lean/`: the Lean 4 source tree;
