@@ -1,0 +1,4492 @@
+{
+  "hypercharge_vector": "(1/6,0,-1/2,1/2)",
+  "rows": [
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -2,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V1"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          -3,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -2,
+        "nb1": 0,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V2"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          -12,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V3"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          -6,
+          -4,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -2,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V4"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V5"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V6"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V7"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V8"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          6,
+          -4,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": -2,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V9"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V10"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -3,
+          -3,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": -3,
+        "nd2": -2,
+        "r": "1"
+      },
+      "row": "V11"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -3,
+          3,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": 3,
+        "nd2": 2,
+        "r": "1"
+      },
+      "row": "V12"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          3,
+          -3,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": -3,
+        "nd2": -2,
+        "r": "1"
+      },
+      "row": "V13"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": 3,
+        "nd2": 2,
+        "r": "1"
+      },
+      "row": "V14"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          -6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V15"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          -6,
+          4,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": 2,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V16"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V17"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V18"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V19"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V20"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          6,
+          4,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 2,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V21"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          12,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V22"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          3,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 2,
+        "nb1": 0,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V23"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          -1
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 2,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V24"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -2,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1/3"
+      },
+      "row": "V25"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          -6
+        ],
+        [
+          -3,
+          -6,
+          -2,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1/3"
+      },
+      "row": "V26"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          -6
+        ],
+        [
+          -3,
+          -6,
+          -2,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1/3"
+      },
+      "row": "V27"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          0,
+          -2,
+          -1,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": -1,
+        "nd2": -2,
+        "r": "1/3"
+      },
+      "row": "V28"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          0,
+          -2,
+          1,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 2,
+        "r": "1/3"
+      },
+      "row": "V29"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          0,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -2,
+        "r": "1/3"
+      },
+      "row": "V30"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": 1,
+        "nd2": 2,
+        "r": "1/3"
+      },
+      "row": "V31"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          -6
+        ],
+        [
+          3,
+          6,
+          2,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1/3"
+      },
+      "row": "V32"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          -6
+        ],
+        [
+          3,
+          6,
+          2,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1/3"
+      },
+      "row": "V33"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": 1,
+        "na2": 2,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1/3"
+      },
+      "row": "V34"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -8,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          -3,
+          -4,
+          -4,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -288,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1/2",
+        "e": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -3,
+        "r": "1/3"
+      },
+      "row": "V35"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -8,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          -3
+        ],
+        [
+          3,
+          4,
+          4,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 288,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1/2",
+        "e": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 3,
+        "r": "1/3"
+      },
+      "row": "V36"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1/2",
+        "b2": "1",
+        "e": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V37"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          -2
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1/2",
+        "b2": "1",
+        "e": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V38"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -2,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V39"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          -3,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -2,
+        "nb1": 0,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V40"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          -12,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V41"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          -6,
+          -4,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -2,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V42"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V43"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V44"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V45"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          -6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V46"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          6,
+          -4,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": -2,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V47"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          6,
+          2,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V48"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -3,
+          -3,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": -3,
+        "nd2": -2,
+        "r": "1"
+      },
+      "row": "V49"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -3,
+          3,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": 3,
+        "nd2": 2,
+        "r": "1"
+      },
+      "row": "V50"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          -3,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": -3,
+        "nd2": -2,
+        "r": "1"
+      },
+      "row": "V51"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": 3,
+        "nd2": 2,
+        "r": "1"
+      },
+      "row": "V52"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          -6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V53"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          -6,
+          4,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": 2,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V54"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V55"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V56"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V57"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          6,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V58"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          6,
+          4,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 96,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 2,
+        "nd2": 1,
+        "r": "1"
+      },
+      "row": "V59"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          12,
+          -2,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -48,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1"
+      },
+      "row": "V60"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 2,
+        "nb1": 0,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V61"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 2,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V62"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -2,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1/3"
+      },
+      "row": "V63"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -18,
+          0,
+          0,
+          6
+        ],
+        [
+          -3,
+          -6,
+          -2,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1/3"
+      },
+      "row": "V64"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -18,
+          0,
+          0,
+          6
+        ],
+        [
+          -3,
+          -6,
+          -2,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1,
+        "r": "1/3"
+      },
+      "row": "V65"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          -2,
+          -1,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": -1,
+        "nd2": -2,
+        "r": "1/3"
+      },
+      "row": "V66"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          -2,
+          1,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 2,
+        "r": "1/3"
+      },
+      "row": "V67"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -2,
+        "r": "1/3"
+      },
+      "row": "V68"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": 1,
+        "nd2": 2,
+        "r": "1/3"
+      },
+      "row": "V69"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -18,
+          0,
+          0,
+          6
+        ],
+        [
+          3,
+          6,
+          2,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1/3"
+      },
+      "row": "V70"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          -18,
+          0,
+          0,
+          6
+        ],
+        [
+          3,
+          6,
+          2,
+          1
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 144,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1,
+        "r": "1/3"
+      },
+      "row": "V71"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 18,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1",
+        "e": -1,
+        "na2": 2,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1/3"
+      },
+      "row": "V72"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          -3,
+          -4,
+          -4,
+          -3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -288,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1/2",
+        "e": -1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -3,
+        "r": "1/3"
+      },
+      "row": "V73"
+    },
+    {
+      "common_denominator": 2,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          -9,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          4,
+          3
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 288,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1",
+        "b2": "1/2",
+        "e": -1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 3,
+        "r": "1/3"
+      },
+      "row": "V74"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": -6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1/2",
+        "b2": "1",
+        "e": -1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V75"
+    },
+    {
+      "common_denominator": 1,
+      "hypercharge_integer_vector": [
+        1,
+        0,
+        -3,
+        3
+      ],
+      "integer_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          3,
+          1,
+          0
+        ]
+      ],
+      "nonzero_3x3_minor": {
+        "columns": [
+          0,
+          1,
+          2
+        ],
+        "determinant": 6,
+        "rows": [
+          1,
+          2,
+          3
+        ]
+      },
+      "parameters": {
+        "b1": "1/2",
+        "b2": "1",
+        "e": -1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0,
+        "r": "1"
+      },
+      "row": "V76"
+    }
+  ],
+  "selection_scope": "The 76 selected rows were chosen by the published floating physical-matching scan. This certificate checks exact algebra only after that selection.",
+  "symbolic_minor": "Rows (1,2,3), columns (a,b,c): determinant = 6 nc1/(r b2).",
+  "title": "Exact rational Green--Schwarz rank for selected wrapped vacua"
+}

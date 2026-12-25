@@ -1,8 +1,9 @@
-// Physical-time lift defect (S-2 lift, operator level): for the operator algebra actually used by the source candidate (left regular operators L_g
-// composed with the diagonal history-weight operator D_c, c(w) = t^4[A + u B(w) + u^2 C(w)] from the source data, History-RG Sturm certificate),
-//  (i) verify the exact identity  T - E(T) = sum_g a_g L_g D_{c_perp}  (E = average over the right S4 action), and
-//  (ii) the relative operator defect  ||T - E(T)|| / ||E(T)||  <= K * f(u)/sqrt(1 - f^2)  with f(u) = ||c_perp||/||c|| (S-1 Sturm-certified increasing),
-// so the operator defect contracts to 0 in the IR (u -> u/2 per block) with asymptotic ratio 1/2.
+// Finite history-weight lift diagnostic on the 24-state S4 regular representation.
+// The sampled family is c(u) = a0 1 + u b + u^2 d from the specified inputs.
+// For T = (sum_g a_g L_g) D_c, the right average gives E(T) = T(c_parallel).
+// Floating-point samples check this linear identity and illustrate the relative
+// defect as u decreases. They do not certify a physical blocking flow or the
+// infrared scaling of the unrestricted microscopic source.
 'use strict';
 const cfg = JSON.parse(require('fs').readFileSync(__dirname + '/inputs/source_config.json', 'utf8'));
 const CH = ['Z', 'A', 'B', 'C', 'D'], L4 = ['A', 'B', 'C', 'D'];
@@ -10,7 +11,6 @@ const a = L4.map(k => +cfg.one_step_amplitudes[k]), G = cfg.bath_couplings.map(r
 const J = L4.map(x => L4.map(y => { const i = CH.indexOf(x), j = CH.indexOf(y); let s = 0; for (let b = 0; b < Om.length; b++) s += G[i][b] * G[j][b] / Om[b]; return eps * eps * s; }));
 const perms = (arr) => arr.length <= 1 ? [arr] : arr.flatMap((x, i) => perms(arr.slice(0, i).concat(arr.slice(i + 1))).map(p => [x].concat(p)));
 const W = perms([0, 1, 2, 3]), key = (p) => p.join(''), WI = new Map(W.map((p, i) => [key(p), i]));
-const comp = (p, q) => p.map(x => q[x]);            // (p∘q)? word action convention: left mult L_g: w -> g∘w ; right R_h: w -> w∘h
 const Lg = (g) => { const M = Array.from({length: 24}, () => new Float64Array(24)); W.forEach((w, j) => { M[WI.get(key(w.map(x => g[x])))][j] = 1; }); return M; };
 const Rh = (h) => { const M = Array.from({length: 24}, () => new Float64Array(24)); W.forEach((w, j) => { M[WI.get(key(h.map(x => w[x])))][j] = 1; }); return M; };
 const mm = (A, B) => A.map((r, i) => Array.from({length: 24}, (_, j) => r.reduce((s, v, k) => s + v * B[k][j], 0)));

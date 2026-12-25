@@ -13,7 +13,7 @@ and
  x_6^*+x_8^*<1.
 \]
 
-This removes ordinary floating-point rounding from an earlier calculation/an earlier calculation.  The
+The Arb intervals control rounding in the reported finite Gaussian calculation. The
 certificate is for the finite Gaussian/ward-projected sector.  It does not
 prove the transfer of this local bound to the interacting quartic
 Wilson--Higgs block measure.

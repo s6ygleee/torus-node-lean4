@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that the v1.2.0 verification framework is internally consistent.
+"""Check that the v2.0.0 verification framework is internally consistent.
 
 This script performs no Lean elaboration.  It protects the later verification
 run from configuration drift between the challenge, solution, Comparator,
@@ -110,22 +110,67 @@ def main() -> int:
 
     map_path = ROOT / "verification" / "challenge-paper-map.tsv"
     with map_path.open(encoding="utf-8", newline="") as stream:
-        mapped = {row["challenge_declaration"] for row in csv.DictReader(stream, delimiter="\t")}
+        challenge_rows = list(csv.DictReader(stream, delimiter="\t"))
+    mapped = {row["challenge_declaration"] for row in challenge_rows}
+    if len(mapped) != len(challenge_rows):
+        fail("challenge-paper map has duplicate challenge declarations")
     if mapped != expected:
         fail(
             "challenge-paper map differs from Challenge: "
             f"missing={sorted(expected - mapped)}, extra={sorted(mapped - expected)}"
         )
 
+    with (ROOT / "verification" / "paper-lean-map.tsv").open(
+        encoding="utf-8", newline=""
+    ) as stream:
+        paper_rows = list(csv.DictReader(stream, delimiter="\t"))
+    paper_by_id = {}
+    for paper_row in paper_rows:
+        paper_id = paper_row["paper_id"]
+        if paper_id in paper_by_id:
+            fail(f"duplicate numbered paper statement {paper_id}")
+        paper_by_id[paper_id] = paper_row
+
+    id_pattern = re.compile(
+        r"\b(?:Definition|Theorem|Proposition|Lemma|Corollary|Construction|Numerical)"
+        r"\s+([IVX]+\.\d+)\b"
+    )
+    for row in challenge_rows:
+        description = row["paper_statement"]
+        proof_key = row["proof_declaration"]
+        paper_ids = id_pattern.findall(description)
+        if not paper_ids:
+            if not description.startswith("Unnumbered supporting"):
+                fail(f"challenge paper reference lacks a numbered ID: {description}")
+            if any(
+                proof_key in paper_row["declarations"].split(";")
+                for paper_row in paper_rows
+            ):
+                fail(f"mapped proof key described as unnumbered: {proof_key}")
+            continue
+        if description.startswith("Unnumbered"):
+            fail(f"ambiguous challenge paper reference: {description}")
+        for paper_id in paper_ids:
+            paper_row = paper_by_id.get(paper_id)
+            if paper_row is None:
+                fail(f"challenge cites absent paper statement {paper_id}")
+            if proof_key not in paper_row["declarations"].split(";"):
+                fail(
+                    f"challenge proof key {proof_key} is not mapped to "
+                    f"paper statement {paper_id}"
+                )
     strict = (ROOT / "scripts" / "strict_verify.sh").read_text(encoding="utf-8")
     required_steps = (
         "check_framework_consistency.py",
         "check_public_tree.py",
+        "check_module_coverage.py",
         "check_frozen_interface.py",
         "check_tool_versions.py",
         "sync_paper_lean_map.py --check",
         "lake comparator --config comparator.json --paranoid --json",
         "lake build -K jobs=1",
+        "lake check --paranoid --json",
+        "check_project_report.py",
         "check_placeholders.sh",
         "AxiomAudit.lean",
         "make_release_manifest.py --check",
@@ -176,7 +221,7 @@ def main() -> int:
     print(
         json.dumps(
             {
-                "release": "v1.2.0",
+                "release": "v2.0.0",
                 "challenge_statements": len(expected),
                 "framework_requirements": len(requirement_rows),
                 "permitted_axioms": sorted(policy.get("permitted_axioms", [])),

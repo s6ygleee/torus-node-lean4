@@ -50,4 +50,48 @@ theorem combined_ward_tail
     _ = (Cg + Cy) ^ r * ∑' n, wardDecay n ^ r :=
         (ward_decay_pow_summable r hr).tsum_mul_left _
 
+/-- Combined Ward remainder: L¹ bound (r = 1). -/
+theorem combined_ward_tail_L1
+    {E : Type*} [NormedAddCommGroup E]
+    (Rg Ry : ℕ → E) (Cg Cy : ℝ)
+    (hRg : ∀ n, ‖Rg n‖ ≤ Cg * wardDecay n)
+    (hRy : ∀ n, ‖Ry n‖ ≤ Cy * wardDecay n) :
+    Summable (fun n => ‖Rg n + Ry n‖) ∧
+      ∑' n, ‖Rg n + Ry n‖ ≤ (Cg + Cy) * ∑' n, wardDecay n := by
+  have h := combined_ward_tail Rg Ry Cg Cy hRg hRy 1 le_rfl
+  simp only [pow_one] at h
+  exact h
+
+/-- Combined Ward remainder: L² bound (r = 2). -/
+theorem combined_ward_tail_L2
+    {E : Type*} [NormedAddCommGroup E]
+    (Rg Ry : ℕ → E) (Cg Cy : ℝ)
+    (hRg : ∀ n, ‖Rg n‖ ≤ Cg * wardDecay n)
+    (hRy : ∀ n, ‖Ry n‖ ≤ Cy * wardDecay n) :
+    Summable (fun n => ‖Rg n + Ry n‖ ^ 2) ∧
+      ∑' n, ‖Rg n + Ry n‖ ^ 2 ≤ (Cg + Cy) ^ 2 * ∑' n, wardDecay n ^ 2 := by
+  exact combined_ward_tail Rg Ry Cg Cy hRg hRy 2 (by omega)
+
+/-- Combined Ward remainder: L³ bound (r = 3). -/
+theorem combined_ward_tail_L3
+    {E : Type*} [NormedAddCommGroup E]
+    (Rg Ry : ℕ → E) (Cg Cy : ℝ)
+    (hRg : ∀ n, ‖Rg n‖ ≤ Cg * wardDecay n)
+    (hRy : ∀ n, ‖Ry n‖ ≤ Cy * wardDecay n) :
+    Summable (fun n => ‖Rg n + Ry n‖ ^ 3) ∧
+      ∑' n, ‖Rg n + Ry n‖ ^ 3 ≤ (Cg + Cy) ^ 3 * ∑' n, wardDecay n ^ 3 := by
+  exact combined_ward_tail Rg Ry Cg Cy hRg hRy 3 (by omega)
+
+/-- The combined bound implies a uniform tail: for any ε > 0, there
+exists N such that the tail beyond N is less than ε. -/
+theorem combined_ward_vanishing_tail
+    {E : Type*} [NormedAddCommGroup E]
+    (Rg Ry : ℕ → E) (Cg Cy : ℝ)
+    (hRg : ∀ n, ‖Rg n‖ ≤ Cg * wardDecay n)
+    (hRy : ∀ n, ‖Ry n‖ ≤ Cy * wardDecay n) :
+    Filter.Tendsto (fun N => ∑' n, ‖Rg (n + N) + Ry (n + N)‖) Filter.atTop
+      (nhds 0) := by
+  have hsum := (combined_ward_tail_L1 Rg Ry Cg Cy hRg hRy).1
+  exact tendsto_sum_nat_add (fun n => ‖Rg n + Ry n‖)
+
 end TorusModel

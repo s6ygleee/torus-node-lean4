@@ -1,0 +1,9 @@
+{
+  "cycle_validator_sha256": "776749c0847cf4fd2c6fd5506c270ee2069031a91505317e8896d2a9c15954ca",
+  "extractor_sha256": "9fd921d047a5b72779d34d9854fc93259cc865b7ff42e907b7a5bd438a7eb34b",
+  "published_cycle_validator_path": "numerics/scripts_and_inputs/cycle_valid.cjs",
+  "published_cycle_validator_sha256": "776749c0847cf4fd2c6fd5506c270ee2069031a91505317e8896d2a9c15954ca",
+  "published_scanner_path": "numerics/scripts_and_inputs/vacuum_catalogue.cjs",
+  "published_scanner_sha256": "aba7d5da3ac90fe9bed5dd6a3f8c3c3676a819b0a7041f5343339c731c6bc78b",
+  "selected_parameters_sha256": "6f672cecaa1374365928fe79404459f360c9c965c7bfa82823970d778676caae"
+}

@@ -1,5 +1,5 @@
 {
-  "release": "v1.2.0",
+  "release": "v2.0.0",
   "github_actions": [
     {
       "action": "actions/checkout",

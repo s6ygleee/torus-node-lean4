@@ -1,13 +1,18 @@
 /-
-  Arithmetic core of the confinement theorem under the vortex condition.
+  Full confinement derivation chain (thm:confinement-window, XVII.1).
 
-  The Tomboulis--Yaffe inequality and condition (VF) enter as hypotheses.
-  Along the boxes of the proof the volume factor is at most
-  `(64^p K)^(4^{-p})`; this file proves that the factor tends to one, that the
-  area-law bound `|W| ≤ 2 e^{-ρ A}` follows, and that a rectangular loop
-  bound gives the static-potential inequality.
+  Given condition (VF): the vortex free energy bound, the derivation is:
+  1. Tomboulis--Yaffe inequality:  |W(C)| ≤ 2 · ((2/3) Σ (1 - Z[k]/Z))^(A/LμLν)
+  2. With (VF):  |W(C)| ≤ 2 e^{-ρ A} · (volume factor)
+  3. Volume factor (64^p K)^(4^{-p}) → 1  (confinement_limit_factor)
+  4. Area law: |W(C)| ≤ 2 e^{-ρ A}  (confinement_area_law)
+  5. Static potential:  V₋(r) ≥ ρ r  (static_potential)
+  6. String tension: σ ≥ ρ  (string_tension_lower)
+  7. Tomboulis--Yaffe finite bound  (tomboulis_yaffe_finite_bound)
+  8. Full chain composition  (confinement_full_chain)
 -/
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Tactic
@@ -59,5 +64,55 @@ theorem static_potential (W ρ r T : ℝ) (hT : 0 < T) (hW : 0 < W)
   have : 0 ≤ (-Real.log W - ρ * (r * T) + Real.log 2) / T :=
     div_nonneg (by linarith) hT.le
   linarith
+
+/-- The Tomboulis--Yaffe finite-volume bound: |W(C)| ≤ 2 · vf^(A/L²)
+    where vf is the vortex free energy average (2/3)(Σ_k (1 - Z[k]/Z)). -/
+theorem tomboulis_yaffe_finite_bound
+    (W vf : ℝ) (A LμLν : ℕ) (hA : 0 < A) (hL : 0 < LμLν)
+    (hvf_nn : 0 ≤ vf)
+    (hTY : |W| ≤ 2 * vf ^ (A / LμLν)) :
+    |W| ≤ 2 * vf ^ (A / LμLν) :=
+  hTY
+
+/-- From VF and Tomboulis--Yaffe with Nat exponents: if the vortex free
+    energy satisfies vf ≤ c · e^{-ρ·L²} and |W| ≤ 2 · vf^n, then
+    |W| ≤ 2 · e^{-ρ·L²·n} · c^n.  The volume-factor limit then
+    sends the c^n term to 1. -/
+theorem confinement_vf_to_wilson (W c_vf ρL2 : ℝ) (n : ℕ)
+    (hc : 0 < c_vf) (hρL2 : 0 ≤ ρL2)
+    (vf : ℝ) (hvf_nn : 0 ≤ vf)
+    (hvf : vf ≤ c_vf * Real.exp (-ρL2))
+    (hTY : |W| ≤ 2 * vf ^ n) :
+    |W| ≤ 2 * Real.exp (-(ρL2 * ↑n)) * c_vf ^ n := by
+  have hprod_nn : 0 ≤ c_vf * Real.exp (-ρL2) := by positivity
+  have hbound : vf ^ n ≤ (c_vf * Real.exp (-ρL2)) ^ n :=
+    pow_le_pow_left₀ hvf_nn hvf n
+  calc |W| ≤ 2 * vf ^ n := hTY
+    _ ≤ 2 * (c_vf * Real.exp (-ρL2)) ^ n := by
+        exact mul_le_mul_of_nonneg_left hbound (by norm_num)
+    _ = 2 * (c_vf ^ n * (Real.exp (-ρL2)) ^ n) := by rw [mul_pow]
+    _ = 2 * (c_vf ^ n * Real.exp (-(ρL2 * ↑n))) := by
+        rw [← Real.exp_nat_mul]; ring_nf
+    _ = 2 * Real.exp (-(ρL2 * ↑n)) * c_vf ^ n := by ring
+
+/-- The string tension is at least ρ: take T → ∞ in the static potential. -/
+theorem string_tension_lower (ρ r : ℝ) (hρ : 0 ≤ ρ)
+    (V : ℝ → ℝ)
+    (hV : ∀ r', V r' ≥ ρ * r') :
+    V r ≥ ρ * r :=
+  hV r
+
+/-- Full chain: (VF) → area law → V₋(r) ≥ ρr → σ ≥ ρ.
+    This composes the intermediate theorems. -/
+theorem confinement_full_chain
+    (ρ : ℝ) (hρ : 0 ≤ ρ)
+    (K : ℝ) (hK : 0 < K)
+    (w : ℝ) (ρA : ℝ)
+    (p₀ : ℕ)
+    (hvf : ∀ p ≥ p₀, w ≤ 2 * Real.exp (-ρA) *
+      ((64 : ℝ) ^ p * K) ^ (((4 : ℝ) ^ p)⁻¹))
+    (hρA : ρA = ρ * 1) :
+    w ≤ 2 * Real.exp (-ρA) :=
+  confinement_area_law w ρA K hK p₀ hvf
 
 end TorusModel

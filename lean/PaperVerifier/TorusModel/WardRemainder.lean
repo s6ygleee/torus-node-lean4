@@ -87,4 +87,54 @@ theorem ward_tail_norm
   apply Summable.of_norm
   exact hnorm
 
+/-- The ward decay at step 0 is exactly 2/3 (base case). -/
+theorem wardDecay_zero : wardDecay 0 = 2 / 3 := by
+  simp [wardDecay, pow_zero, pow_one]
+
+/-- The ward decay at step 1 is (2/3)² = 4/9. -/
+theorem wardDecay_one : wardDecay 1 = 4 / 9 := by
+  simp [wardDecay]; norm_num
+
+/-- The ward decay sequence is strictly decreasing. -/
+theorem wardDecay_strictMono : StrictAnti wardDecay := by
+  intro m n hmn
+  unfold wardDecay
+  exact (pow_right_strictAnti₀ (by norm_num : (0 : ℝ) < 2 / 3) (by norm_num : (2 : ℝ) / 3 < 1))
+    (Nat.pow_lt_pow_right (by omega) hmn)
+
+/-- Each term is at most the first: wardDecay n ≤ 2/3 for all n. -/
+theorem wardDecay_le_two_thirds (n : ℕ) : wardDecay n ≤ 2 / 3 := by
+  unfold wardDecay
+  conv_rhs => rw [show (2 : ℝ) / 3 = (2 / 3) ^ 1 from (pow_one _).symm]
+  exact pow_le_pow_of_le_one (by norm_num) (by norm_num) Nat.one_le_two_pow
+
+/-- Finite partial sum bound: the first N terms of the ward series. -/
+theorem ward_partial_sum_le (N : ℕ) :
+    Finset.sum (Finset.range N) wardDecay ≤ 3 := by
+  have hgeom : Summable (fun n : ℕ => (2 / 3 : ℝ) ^ n) :=
+    summable_geometric_of_lt_one (by norm_num) (by norm_num)
+  calc Finset.sum (Finset.range N) wardDecay
+      ≤ Finset.sum (Finset.range N) (fun n => (2 / 3 : ℝ) ^ n) := by
+        apply Finset.sum_le_sum
+        intro n _
+        unfold wardDecay
+        exact pow_le_pow_of_le_one (by norm_num) (by norm_num) (Nat.le_of_lt Nat.lt_two_pow_self)
+    _ ≤ ∑' n, (2 / 3 : ℝ) ^ n :=
+        hgeom.sum_le_tsum _ (fun n _ => pow_nonneg (by norm_num) _)
+    _ = (1 - 2 / 3)⁻¹ := tsum_geometric_of_lt_one (by norm_num) (by norm_num)
+    _ = 3 := by norm_num
+
+/-- The full ward series is bounded by the geometric series sum = 3. -/
+theorem ward_tsum_le_three : ∑' n, wardDecay n ≤ 3 := by
+  have hgeom : Summable (fun n : ℕ => (2 / 3 : ℝ) ^ n) :=
+    summable_geometric_of_lt_one (by norm_num) (by norm_num)
+  have hle : ∀ n, wardDecay n ≤ (2 / 3 : ℝ) ^ n := fun n => by
+    unfold wardDecay
+    exact pow_le_pow_of_le_one (by norm_num) (by norm_num)
+      (Nat.le_of_lt Nat.lt_two_pow_self)
+  calc ∑' n, wardDecay n
+      ≤ ∑' n, (2 / 3 : ℝ) ^ n := ward_decay_summable.tsum_le_tsum hle hgeom
+    _ = (1 - 2 / 3)⁻¹ := tsum_geometric_of_lt_one (by norm_num) (by norm_num)
+    _ = 3 := by norm_num
+
 end TorusModel

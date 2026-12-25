@@ -1,21 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this formalisation or data, please cite the archived release."
+message: "If you use this formalisation or data, please cite the version used and its associated archive."
 title: "A Torus-Node Model for Emergent Spacetime, Gravity, and Gauge Structure: D4 Moves, Level-3 Commensurability, the S4 Ordered-History Algebra, and a Poisson-Source Interface"
 type: software
 authors:
   - family-names: "Lee"
     given-names: "Youngik (Tom)"
-version: "1.2.0"
+version: "2.0.0"
 license: MIT
 repository-code: "https://github.com/s6ygleee/torus-node-lean4"
 url: "https://github.com/s6ygleee/torus-node-lean4"
 abstract: >-
-  Lean 4 formalisation, verification tables, retained calculation scripts,
-  fixed outputs, and interval fixtures for the torus-node model. The
-  continuum interfaces remain conditional on the premises stated in the
-  paper.
-  This metadata describes the v1.2.0 development tree; its release DOI and
-  release date are added only after the strict verification record is sealed.
+  Lean 4 formalisation, statement-to-proof mapping, calculation scripts,
+  input data, fixed outputs, and interval certificates for the torus-node
+  model. Statements about continuum physics remain conditional on the
+  premises stated in the accompanying manuscript.
 keywords:
   - Lean 4
   - formal verification

@@ -2,8 +2,10 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-OUT="$ROOT/verification-output/v1.2.0"
+OUT="$ROOT/verification-output/v2.0.0"
 mkdir -p "$OUT"
+# A failed rerun must not leave a stale success marker from an earlier run.
+rm -f "$OUT/COMPLETE" "$OUT/verification.tsv"
 : > "$OUT/verification.tsv"
 
 record() { printf '%s\t%s\n' "$1" "$2" | tee -a "$OUT/verification.tsv"; }
@@ -34,9 +36,17 @@ python3 scripts/check_public_tree.py > "$OUT/public-tree-hygiene.log" ||
   die "Public-tree hygiene"
 record PASS "Public-tree hygiene"
 
+python3 scripts/check_release_scope.py > "$OUT/release-scope.log" ||
+  die "Declared release-file scope"
+record PASS "Declared release-file scope"
+
 if [ -e .lake ]; then
   die "Strict verification requires a clean checkout without a pre-existing .lake directory"
 fi
+
+python3 scripts/check_module_coverage.py > "$OUT/project-module-inventory.json" ||
+  die "Default-target module coverage"
+record PASS "All local Lean modules are default-target roots"
 
 python3 scripts/sync_paper_lean_map.py --check || die "PRD v2 paper-Lean snapshot is stale"
 python3 scripts/sync_paper_lean_map.py > "$OUT/mapping-generation.log"
@@ -62,6 +72,14 @@ record PASS "Comparator statement equality and all independent kernels"
 lake build -K jobs=1 > "$OUT/lake-build.log" 2>&1 || die "Full Lake build"
 record PASS "Full Lake build"
 
+lake check --paranoid --json \
+  > "$OUT/full-project-check.json" 2> "$OUT/full-project-check.stderr.log" ||
+  die "Full-project independent-kernel replay"
+python3 scripts/check_project_report.py "$OUT/full-project-check.json" \
+  > "$OUT/full-project-check-summary.log" ||
+  die "Required full-project kernel coverage"
+record PASS "Full-project default-target replay by all independent kernels"
+
 bash scripts/check_placeholders.sh > "$OUT/placeholders.log" 2>&1 || die "Placeholder policy"
 record PASS "Placeholder policy"
 
@@ -79,5 +97,5 @@ python3 scripts/make_release_manifest.py --check > "$OUT/release-manifest.log" 2
   die "Release SHA-256 manifest"
 record PASS "Release SHA-256 manifest"
 
-printf 'v1.2.0 strict verification completed successfully\n' > "$OUT/COMPLETE"
-record PASS "v1.2.0 strict verification"
+printf 'v2.0.0 strict verification completed successfully\n' > "$OUT/COMPLETE"
+record PASS "v2.0.0 strict verification"

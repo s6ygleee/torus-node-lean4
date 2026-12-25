@@ -1,0 +1,31 @@
+{
+  "examples": [
+    {
+      "a": 2,
+      "b": 1,
+      "c": 1,
+      "k": 3,
+      "u": 0,
+      "v": 1,
+      "before": "1",
+      "after": "2",
+      "response": "-1",
+      "weight": "1"
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "c": 1,
+      "k": 2,
+      "u": 1,
+      "v": 1,
+      "before": "1",
+      "after": "1",
+      "response": "0",
+      "weight": "1"
+    }
+  ],
+  "positive_definite_cases": 937,
+  "preserved_cases": 203,
+  "changed_cases": 734
+}

@@ -1,0 +1,10 @@
+roots=24, positive_directions=12, local_triangle_templates=32
+ordered_pairs: inner=-1:192, inner=+1:192, inner=0:144
+every adjacent pair has both oriented local triangles
+every orthogonal pair has a two-root decomposition with a common neighbor
+Laurent identity d1(k)d0(k)=0 verified for all 32 local triangles
+root-trivial A^2=12A, trace(A)=96, spectrum: 0 (4), 12 (8)
+analytic proof: |C_adjacent|<=2D, |C_orthogonal|<=8D
+analytic proof: ||f||^2<=768 D^2/G^2 on the coexact sector
+all L>=2: lambda_min_coexact(L)>=sin^2(pi/L)/192
+all L>=2: L^2 lambda_min_coexact(L)>=1/48

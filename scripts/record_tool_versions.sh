@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-OUT="${1:-$ROOT/verification-output/v1.2.0/tool-versions.txt}"
+OUT="${1:-$ROOT/verification-output/v2.0.0/tool-versions.txt}"
 mkdir -p "$(dirname "$OUT")"
 SYSROOT="$(lean --print-prefix)"
 

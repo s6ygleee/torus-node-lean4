@@ -35,7 +35,7 @@ theorem sourceValuation_neg_card :
     ext r
     exact hiff r
   let e : {r : D4Root | sourceValuation r = -1} ≃
-      {r : D4Root | sourceWeight r = 2} := Equiv.setCongr hset
+      {r : D4Root | sourceWeight r = 2} := Equiv.cast (congrArg (fun s : Set D4Root => (s : Type)) hset)
   calc
     Fintype.card {r : D4Root // sourceValuation r = -1} =
         Fintype.card {r : D4Root // sourceWeight r = 2} := Fintype.card_congr e
@@ -57,7 +57,7 @@ theorem sourceValuation_zero_card :
     ext r
     exact hiff r
   let e : {r : D4Root | sourceValuation r = 0} ≃
-      {r : D4Root | sourceWeight r = 1} := Equiv.setCongr hset
+      {r : D4Root | sourceWeight r = 1} := Equiv.cast (congrArg (fun s : Set D4Root => (s : Type)) hset)
   calc
     Fintype.card {r : D4Root // sourceValuation r = 0} =
         Fintype.card {r : D4Root // sourceWeight r = 1} := Fintype.card_congr e
@@ -79,7 +79,7 @@ theorem sourceValuation_pos_card :
     ext r
     exact hiff r
   let e : {r : D4Root | sourceValuation r = 1} ≃
-      {r : D4Root | sourceWeight r = 1 / 2} := Equiv.setCongr hset
+      {r : D4Root | sourceWeight r = 1 / 2} := Equiv.cast (congrArg (fun s : Set D4Root => (s : Type)) hset)
   calc
     Fintype.card {r : D4Root // sourceValuation r = 1} =
         Fintype.card {r : D4Root // sourceWeight r = 1 / 2} := Fintype.card_congr e

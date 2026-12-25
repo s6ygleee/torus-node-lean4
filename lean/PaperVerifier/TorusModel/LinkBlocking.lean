@@ -43,4 +43,97 @@ theorem linkBlock_law {Ω L B : Type*} [MeasurableSpace Ω] [MeasurableSpace L]
       MeasureTheory.Measure.map (block ∘ linkMap) μ :=
   MeasureTheory.Measure.map_map hblock hlink
 
+/-- Insert a central twist into one factor of an ordered finite link path.
+The product changes by the same central element, independently of the
+position of the crossed link. This is the finite algebraic step in moving a
+central twist stack through a block; it says nothing by itself about Haar
+integrals or partition functions. -/
+def twistOne {G : Type*} [Monoid G] (z : G) : Nat → List G → List G
+  | _, [] => []
+  | 0, x :: xs => (z * x) :: xs
+  | n + 1, x :: xs => x :: twistOne z n xs
+
+/-- A central factor inserted once in an ordered path product factors out. -/
+theorem twistOne_prod {G : Type*} [Group G] (z : G)
+    (hz : ∀ x : G, x * z = z * x) (xs : List G) :
+    ∀ i, i < xs.length → (twistOne z i xs).prod = z * xs.prod := by
+  induction xs with
+  | nil =>
+      intro i hi
+      simp at hi
+  | cons x xs ih =>
+      intro i hi
+      cases i with
+      | zero =>
+          simp only [twistOne, List.prod_cons]
+          exact mul_assoc z x xs.prod
+      | succ i =>
+          have hi' : i < xs.length := Nat.lt_of_succ_lt_succ hi
+          simp only [twistOne, List.prod_cons]
+          rw [ih i hi']
+          calc
+            x * (z * xs.prod) = (x * z) * xs.prod := by rw [← mul_assoc]
+            _ = (z * x) * xs.prod := by rw [hz x]
+            _ = z * (x * xs.prod) := by rw [mul_assoc]
+
+/-- Repeating the insertion at one path position multiplies the ordered
+product by the corresponding power of the central element. -/
+def twistN {G : Type*} [Monoid G] (z : G) : Nat → Nat → List G → List G
+  | 0, _, xs => xs
+  | k + 1, i, xs => twistOne z i (twistN z k i xs)
+
+theorem twistOne_length {G : Type*} [Monoid G] (z : G) (xs : List G) :
+    ∀ i, (twistOne z i xs).length = xs.length := by
+  induction xs with
+  | nil =>
+      intro i
+      cases i <;> rfl
+  | cons x xs ih =>
+      intro i
+      cases i with
+      | zero => rfl
+      | succ i =>
+          simp only [twistOne, List.length_cons]
+          rw [ih i]
+
+theorem twistN_length {G : Type*} [Monoid G] (z : G) (k i : Nat) (xs : List G) :
+    (twistN z k i xs).length = xs.length := by
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+      change (twistOne z i (twistN z k i xs)).length = xs.length
+      rw [twistOne_length, ih]
+
+theorem twistN_prod {G : Type*} [Group G] (z : G)
+    (hz : ∀ x : G, x * z = z * x) (k i : Nat) (xs : List G)
+    (hi : i < xs.length) :
+    (twistN z k i xs).prod = z ^ k * xs.prod := by
+  induction k with
+  | zero =>
+      simp [twistN]
+  | succ k ih =>
+      change (twistOne z i (twistN z k i xs)).prod = z ^ (k + 1) * xs.prod
+      have hi' : i < (twistN z k i xs).length := by
+        rw [twistN_length]
+        exact hi
+      rw [twistOne_prod z hz (twistN z k i xs) i hi', ih]
+      calc
+        z * (z ^ k * xs.prod) = (z * z ^ k) * xs.prod := by rw [mul_assoc]
+        _ = z ^ (k + 1) * xs.prod := by rw [← pow_succ']
+
+end TorusModel
+namespace TorusModel
+
+/-- A measurable event for blocked links has the probability of its source
+    preimage. This push-forward identity does not assert twist invariance. -/
+theorem linkBlock_event_probability {Ω L B : Type*}
+    [MeasurableSpace Ω] [MeasurableSpace L] [MeasurableSpace B]
+    (μ : MeasureTheory.Measure Ω) (linkMap : Ω → L) (block : L → B)
+    (hlink : Measurable linkMap) (hblock : Measurable block)
+    (s : Set B) (hs : MeasurableSet s) :
+    (MeasureTheory.Measure.map block (MeasureTheory.Measure.map linkMap μ)) s =
+      μ ((block ∘ linkMap) ⁻¹' s) := by
+  rw [linkBlock_law μ linkMap block hlink hblock]
+  exact MeasureTheory.Measure.map_apply (hblock.comp hlink) hs
+
 end TorusModel

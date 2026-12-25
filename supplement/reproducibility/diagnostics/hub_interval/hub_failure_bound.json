@@ -1,0 +1,20 @@
+{
+  "environment": {
+    "arb_bits": 192,
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.10",
+    "python_flint": "0.9.0"
+  },
+  "grid": {
+    "angle": 90,
+    "radial": 60,
+    "slices": 240
+  },
+  "interpretation": "Actual expected bad unordered hub pairs lies in [0, upper_binary64].",
+  "kept_cells": 12461,
+  "positive_slice_cells": 12461,
+  "quadrature_ball": "[0.0184310042768527931434922629609446647982106420267895547 +/- 5.83e-56]",
+  "script_sha256": "90b3481cdf1c30fb4bea6882e1017df2171dc7e3bff8189e03abaa63ee58e73f",
+  "upper_binary64": "0.018431004276852795"
+}

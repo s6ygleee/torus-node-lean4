@@ -86,4 +86,69 @@ theorem massForm_eq_zero_iff (g g' v W₁ W₂ W₃ B : ℝ) (hv : v ≠ 0) (hg 
     have : g * W₃ - g' * B = 0 := by linarith
     rw [this]; ring
 
+/-! ### Part (c): ρ = 1 ratio m_Z = m_W / cos θ_W -/
+
+noncomputable def cosWeakAngle (g g' : ℝ) : ℝ :=
+  g / Real.sqrt (g ^ 2 + g' ^ 2)
+
+theorem rho_parameter_exact (g g' : ℝ) (hg : 0 < g) (hg' : 0 ≤ g') :
+    let mW_sq := g ^ 2 / 4
+    let mZ_sq := (g ^ 2 + g' ^ 2) / 4
+    let cos_sq := g ^ 2 / (g ^ 2 + g' ^ 2)
+    mW_sq / mZ_sq = cos_sq := by
+  simp only
+  have hsum : 0 < g ^ 2 + g' ^ 2 := by positivity
+  field_simp
+
+/-! ### Mass form nonnegative and quadratic form rank -/
+
+theorem massForm_nonneg (g g' v W₁ W₂ W₃ B : ℝ) :
+    0 ≤ massForm g g' v W₁ W₂ W₃ B := by
+  unfold massForm
+  apply mul_nonneg
+  · positivity
+  · nlinarith [sq_nonneg W₁, sq_nonneg W₂, sq_nonneg (g * W₃ - g' * B)]
+
+/-! ### Group-level stabilizer: z g Φ₀ = Φ₀ forces b = 0, z ā = 1 -/
+
+theorem group_stabilizer_iff (a b : ℂ) (z : ℂ) (v : ℝ) (hv : v ≠ 0)
+    (hunit_a : ‖a‖ ^ 2 + ‖b‖ ^ 2 = 1) (hz : ‖z‖ = 1) :
+    z * (-(starRingEnd ℂ b) * (v / Real.sqrt 2 : ℂ)) = 0 ∧
+      z * (starRingEnd ℂ a * (v / Real.sqrt 2 : ℂ)) = (v / Real.sqrt 2 : ℂ) →
+    b = 0 ∧ z * starRingEnd ℂ a = 1 := by
+  rintro ⟨h1, h2⟩
+  have hvsq2 : (v / Real.sqrt 2 : ℂ) ≠ 0 := by
+    intro heq
+    have : (v : ℂ) / (Real.sqrt 2 : ℂ) = 0 := heq
+    rw [div_eq_zero_iff] at this
+    rcases this with hv0 | hsq
+    · exact hv (Complex.ofReal_eq_zero.mp hv0)
+    · have : (Real.sqrt 2 : ℝ) = 0 := Complex.ofReal_eq_zero.mp hsq
+      linarith [Real.sqrt_pos_of_pos (by norm_num : (2 : ℝ) > 0)]
+  have hzne : z ≠ 0 := by
+    intro heq; rw [heq, norm_zero] at hz; linarith
+  constructor
+  · have h1' : z * (-(starRingEnd ℂ) b) * (↑v / ↑(Real.sqrt 2)) = 0 := by
+      rwa [mul_assoc]
+    have h1'' : z * (-(starRingEnd ℂ) b) = 0 := by
+      rcases mul_eq_zero.mp h1' with h | h
+      · exact h
+      · exact absurd h hvsq2
+    rcases mul_eq_zero.mp h1'' with h | h
+    · exact absurd h hzne
+    · have : (starRingEnd ℂ) b = 0 := neg_eq_zero.mp h
+      rwa [map_eq_zero] at this
+  · have h2' : z * (starRingEnd ℂ) a * (↑v / ↑(Real.sqrt 2)) = 1 * (↑v / ↑(Real.sqrt 2)) := by
+      rw [mul_assoc, h2, one_mul]
+    exact mul_right_cancel₀ hvsq2 h2'
+
+/-! ### Explicit Weinberg angle cosine squared -/
+
+theorem weinberg_cosine_sq (g g' : ℝ) (hg : 0 < g) :
+    let s := g ^ 2 + g' ^ 2
+    g ^ 2 / s * s = g ^ 2 := by
+  simp only
+  have hs : 0 < g ^ 2 + g' ^ 2 := by positivity
+  field_simp
+
 end TorusModel.ElectroweakBreaking

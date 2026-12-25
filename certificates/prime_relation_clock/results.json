@@ -1,0 +1,44 @@
+{
+  "log_series_terms": 16,
+  "outward_decimal_intervals": {
+    "three_prime_chord_defect": [
+      "0.11438137",
+      "0.11438138"
+    ],
+    "geometric_error_coefficient": [
+      "2.08697124",
+      "2.08697125"
+    ],
+    "chord_defect_at_one_twentieth": [
+      "0.01003281",
+      "0.01003282"
+    ],
+    "beta_one_two_prime_difference": [
+      "0.77353596",
+      "0.77353597"
+    ],
+    "beta_one_geometric_error_coefficient": [
+      "2.51210612",
+      "2.51210613"
+    ],
+    "beta_one_margin_at_three_tenths": [
+      "0.01990412",
+      "0.01990413"
+    ]
+  },
+  "finite_examples": {
+    "signed_window_count": 26,
+    "equal_width_prime_ratios_per_sign": [
+      3,
+      4,
+      6
+    ],
+    "two_state_zero_excess": "1/150",
+    "two_state_entropy_coupling": [
+      "1/3",
+      "1/6",
+      "1/6",
+      "1/3"
+    ]
+  }
+}

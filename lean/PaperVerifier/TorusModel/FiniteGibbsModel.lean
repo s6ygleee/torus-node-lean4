@@ -72,7 +72,8 @@ theorem blockMeasure_isProbability [Fintype X] [Nonempty X]
     (S : X → ℝ) (b : X → Y) (hb : Measurable b) :
     IsProbabilityMeasure (blockMeasure S b) := by
   letI : IsProbabilityMeasure (measure S) := measure_isProbability S
-  exact Measure.isProbabilityMeasure_map hb.aemeasurable
+  change IsProbabilityMeasure (Measure.map b (measure S))
+  infer_instance
 
 /-- Successive finite blockings form an exact push-forward semigroup. -/
 theorem blockMeasure_comp [Fintype X] [Nonempty X]

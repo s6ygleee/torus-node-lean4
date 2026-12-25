@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Fail when the public release tree contains private development traces.
 
-The check covers tracked paths, raw file bytes, common raster metadata chunks,
-and Git commit metadata. It deliberately does not rewrite files.
+The check covers every file admitted by the release manifest, including
+nonignored untracked files, plus Git commit metadata. It deliberately does not
+rewrite files.
 """
 
 from __future__ import annotations
@@ -11,9 +12,13 @@ import struct
 import subprocess
 from pathlib import Path
 
+from release_scope_policy import allowed
+
 
 ROOT = Path(__file__).resolve().parents[1]
-SKIP_PARTS = {".git", ".lake", "verification-output", "__pycache__"}
+SKIP_PARTS = {".git", ".lake", "verification-output", "__pycache__", "reproduced"}
+SKIP_FILES = {"SHA256SUMS.txt"}
+SKIP_SUFFIXES = {".olean", ".ilean", ".pyc"}
 
 # Split tokens keep the scanner from matching its own source bytes.
 FORBIDDEN = [
@@ -36,19 +41,29 @@ PNG_STANDARD_CHUNKS = {
 }
 
 
-def tracked_files() -> list[Path]:
+def public_candidate_files() -> list[Path]:
+    def included(path: Path) -> bool:
+        relative = path.relative_to(ROOT)
+        return (
+            path.is_file()
+            and not SKIP_PARTS.intersection(relative.parts)
+            and path.name not in SKIP_FILES
+            and path.suffix not in SKIP_SUFFIXES
+            and allowed(relative)
+        )
+
     try:
         output = subprocess.check_output(
-            ["git", "-C", str(ROOT), "ls-files", "-z"], stderr=subprocess.DEVNULL
+            [
+                "git", "-C", str(ROOT), "ls-files", "--cached", "--others",
+                "--exclude-standard", "-z",
+            ],
+            stderr=subprocess.DEVNULL,
         )
         names = [name for name in output.decode("utf-8").split(chr(0)) if name]
-        return [ROOT / name for name in names if not SKIP_PARTS.intersection(Path(name).parts)]
+        return [path for name in names if included(path := ROOT / name)]
     except (OSError, subprocess.CalledProcessError, UnicodeDecodeError):
-        return [
-            path
-            for path in ROOT.rglob("*")
-            if path.is_file() and not SKIP_PARTS.intersection(path.relative_to(ROOT).parts)
-        ]
+        return [path for path in ROOT.rglob("*") if included(path)]
 
 
 def png_chunks(data: bytes) -> list[bytes]:
@@ -83,7 +98,7 @@ def scan_history() -> list[str]:
 def main() -> int:
     problems: list[str] = []
     lower_tokens = [(token, token.encode("ascii")) for token in FORBIDDEN]
-    files = tracked_files()
+    files = public_candidate_files()
     for path in files:
         relative = path.relative_to(ROOT).as_posix()
         lower_path = relative.lower()
@@ -120,7 +135,7 @@ def main() -> int:
         for problem in sorted(set(problems)):
             print(f"- {problem}")
         return 1
-    print(f"public tree hygiene passed for {len(files)} tracked files")
+    print(f"public tree hygiene passed for {len(files)} manifest candidates")
     return 0
 
 

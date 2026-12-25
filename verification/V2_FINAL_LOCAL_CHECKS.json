@@ -1,0 +1,32 @@
+{
+  "schema": "torus-node-v2-final-local-checks-v1",
+  "basis": "PRD v2 manuscript interface after the four narrow-module lookup updates",
+  "interface": {
+    "status": "frozen-interface-consistent",
+    "theorem_surface_sha256": "0ed3fe94fb5e9543f3e11887656624f8a57214e387d12bb9f9d2de4312fe6b62",
+    "statement_count": 187,
+    "mapped_statement_count": 116,
+    "lean_declaration_count": 221,
+    "checked_winding_rows": 76,
+    "located_paper_proofs": 154,
+    "axioms_and_remarks": 18,
+    "source_file_count": 50
+  },
+  "local_checks": {
+    "framework_consistency": "PASS",
+    "module_coverage": "PASS (129 modules)",
+    "public_tree_hygiene": "PASS (564 manifest candidates)",
+    "aggregate_claim_map": "PASS (73 claims; 42 Lean-fragment keys)",
+    "lake_build": "PASS (7,951 jobs; Lean 4.36.0)",
+    "placeholder_scan": "PASS",
+    "permitted_axiom_audit": "PASS (propext, Classical.choice, Quot.sound only)"
+  },
+  "not_yet_executed": [
+    "clean Linux clone strict verification",
+    "full-project nanoda replay",
+    "Comparator and Challenge.lean comparison",
+    "con-leche, con-ron, and lean4lean cross-checks",
+    "final manuscript freeze and release-scope acceptance"
+  ],
+  "interpretation": "This record documents local consistency and compilation only. It does not certify the conditional source-to-continuum claims or constitute an independent-kernel release verification."
+}

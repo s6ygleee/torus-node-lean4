@@ -14,7 +14,7 @@ open MeasureTheory
 namespace TorusModel.Poisson
 
 /-- A finite point configuration, retaining possible multiplicities. -/
-def FiniteConfiguration (M : Type*) := Multiset M
+abbrev FiniteConfiguration (M : Type*) := Multiset M
 
 namespace FiniteConfiguration
 
@@ -37,16 +37,16 @@ def map (f : M → M') (ξ : FiniteConfiguration M) : FiniteConfiguration M' :=
 
 @[simp] theorem count_empty (ξ : FiniteConfiguration M) : count ξ ∅ = 0 := by
   classical
-  simp [count]
+  simp [count, FiniteConfiguration]
 
 @[simp] theorem count_univ (ξ : FiniteConfiguration M) : count ξ Set.univ = ξ.card := by
   classical
-  simp [count]
+  simp [count, FiniteConfiguration]
 
 @[simp] theorem count_restrict (ξ : FiniteConfiguration M) (A B : Set M) :
     count (restrict ξ A) B = count ξ (A ∩ B) := by
   classical
-  simp [count, restrict, Set.mem_inter_iff, and_comm]
+  simp [count, restrict, FiniteConfiguration, Multiset.filter_filter, Set.mem_inter_iff, and_comm]
 
 /-- Counting commutes exactly with pointwise image and preimage of regions. -/
 @[simp] theorem count_map_preimage (f : M → M')

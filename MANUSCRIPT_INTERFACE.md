@@ -1,7 +1,7 @@
 # Manuscript interface
 
 This verification archive is prepared for the Physical Review D manuscript,
-but it does not contain the manuscript source or PDF. The v1.2.0 archive is
+but it does not contain the manuscript source or PDF. The v2.0.0 archive is
 being aligned with PRD v2. Its final hashes are inserted only after the source
 freeze:
 

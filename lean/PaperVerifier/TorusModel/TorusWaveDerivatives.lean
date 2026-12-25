@@ -2,6 +2,8 @@ import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import Mathlib.Analysis.Complex.Norm
 import PaperVerifier.TorusModel.TorusWaveLaw
 
+set_option maxHeartbeats 2000000
+
 namespace TorusModel
 
 open scoped BigOperators

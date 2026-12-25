@@ -1,6 +1,6 @@
 # Torus-node Lean 4 verification and reproducibility archive
 
-> **v1.2.0 development branch.** This tree is being prepared against the PRD
+> **v2.0.0 development branch.** This tree is being prepared against the PRD
 > v2 statement map on Lean 4.36.0. The framework is present, but the clean
 > build, Comparator run and independent-kernel records are intentionally
 > deferred until the manuscript is frozen. The latest completed public
@@ -42,7 +42,7 @@ records; a later release does not overwrite an earlier one.
 
 ## Reproduction
 
-The v1.2.0 development framework targets Lean `v4.36.0` and Mathlib tag
+The v2.0.0 development framework targets Lean `v4.36.0` and Mathlib tag
 `v4.36.0` (commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`). The
 `lake-manifest.json` file must be regenerated with
 `scripts/prepare_v120_freeze.sh` after the PRD v2 source freeze; until then it
@@ -75,13 +75,14 @@ run separately using the commands in that file.
 Each directory in `certificates/` states its reproduction command in its
 `README.md`; the programs run with Python and python-flint or with Node.js.
 
-For v1.2.0, `verify_all.sh` invokes fail-closed strict verification. It checks
-the complete PRD v2 declaration map, runs the axiom policy, compares the
-Mathlib-only `Challenge.lean` statements with `Solution.lean`, and requires
-Lean paranoid, nanoda, con-leche, con-ron and lean4lean to accept the exported
-solution. Missing checkers are failures rather than skips. The completed
-v1.1.0 records remain in `verification-records/v1.1.0/`; they are not evidence
-that the v1.2.0 migration has passed.
+For v2.0.0, `verify_all.sh` invokes fail-closed strict verification. It checks
+the complete PRD v2 declaration map, runs the axiom policy, compares the seven
+Mathlib-only `Challenge.lean` statements with `Solution.lean`, and uses
+`lake check --paranoid` to replay every default-target module with Lean paranoid,
+nanoda, con-leche, con-ron and lean4lean. The module inventory records each
+source path and SHA-256. Missing checkers or modules are failures.
+The completed v1.1.0 records are available from its tagged release, but
+they do not establish the v2.0.0 migration.
 
 ## Evidence scope
 
@@ -113,12 +114,11 @@ mixed-carrier representation boundary are recorded in
 
 ## v1.1.0 visual index
 
-The preserved v1.1.0 statement crosswalk and Lean import structure are
-available as a derived visual index in `visualization/v1.1.0/`.  The compact
-SVG is suitable for static documentation, while `index.html` provides a
-searchable statement-to-declaration view.  A 2320 by 1080 PNG rendering is
-included for presentations and ordinary image viewers.  These files describe the release;
-they do not replace kernel verification or broaden a conditional physical
+The v1.1.0 tagged release includes a visual index of its statement crosswalk
+and Lean import structure, with an SVG, a searchable HTML view, and a PNG
+rendering. These files describe that release and are not part of the
+v2.0.0 verification payload.
+They do not replace kernel verification or broaden a conditional physical
 claim.
 
 ## Citation

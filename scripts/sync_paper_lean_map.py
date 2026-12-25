@@ -21,26 +21,43 @@ GENERATED = ROOT / "verification" / "generated"
 
 def parse_table(path: Path) -> list[dict[str, object]]:
     records: list[dict[str, object]] = []
+    columns: dict[str, int] | None = None
     for line_number, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         line = raw.strip()
         if not line.startswith("|") or line.startswith("|---"):
             continue
         cells = [cell.strip() for cell in line.strip("|").split("|")]
-        if len(cells) < 6 or cells[0] == "No.":
+        if cells and cells[0] == "No.":
+            columns = {name: index for index, name in enumerate(cells)}
+            required = {
+                "No.", "LaTeX label", "Kind", "Title", "Lean declaration",
+                "Formalisation", "Page",
+            }
+            missing = sorted(required - set(columns))
+            if missing:
+                raise SystemExit(f"statement table is missing columns: {missing}")
             continue
+        if columns is None:
+            continue
+        if len(cells) != len(columns):
+            raise SystemExit(f"malformed statement row at {path}:{line_number}")
         declarations = [
             name.strip()
-            for name in re.findall(r"`([^`]+)`", cells[3])
+            for name in re.findall(r"`([^`]+)`", cells[columns["Lean declaration"]])
             if name.strip() and name.strip() != "??"
         ]
         records.append(
             {
-                "paper_id": cells[0],
-                "kind": cells[1],
-                "title": cells[2],
+                "paper_id": cells[columns["No."]],
+                "paper_label": cells[columns["LaTeX label"]],
+                "kind": cells[columns["Kind"]],
+                "title": cells[columns["Title"]],
                 "declarations": declarations,
-                "formalisation": cells[4],
-                "page": cells[5],
+                "formalisation": cells[columns["Formalisation"]],
+                "page": cells[columns["Page"]],
+                "paper_source": cells[columns["TeX source"]] if "TeX source" in columns else "",
+                "proof_lines": cells[columns["Proof lines"]].replace("—", "") if "Proof lines" in columns else "",
+                "named_prerequisites": [name for name in (cells[columns["Named inputs"]].split(", ") if "Named inputs" in columns else []) if name and name != "—"],
                 "source_line": line_number,
             }
         )
@@ -55,17 +72,22 @@ def serialise_tsv(records: list[dict[str, object]]) -> str:
     out = StringIO()
     writer = csv.writer(out, delimiter="\t", lineterminator="\n")
     writer.writerow(
-        ["paper_id", "kind", "title", "formalisation", "page", "declarations"]
+        [
+            "paper_label", "paper_id", "kind", "title", "formalisation",
+            "declarations", "page", "paper_source", "proof_lines", "named_prerequisites",
+        ]
     )
     for row in records:
         writer.writerow(
             [
+                row["paper_label"],
                 row["paper_id"],
                 row["kind"],
                 row["title"],
                 row["formalisation"],
-                row["page"],
                 ";".join(row["declarations"]),
+                row["page"],
+                row["paper_source"], row["proof_lines"], ";".join(row["named_prerequisites"]),
             ]
         )
     return out.getvalue()
@@ -74,10 +96,12 @@ def serialise_tsv(records: list[dict[str, object]]) -> str:
 def serialise_json(records: list[dict[str, object]], source: Path) -> str:
     source_bytes = source.read_bytes()
     payload = {
-        "schema": "torus-node-paper-lean-map-v1",
-        "release": "v1.2.0",
+        "schema": "torus-node-paper-lean-map-v2",
+        "release": "v2.0.0",
         "paper_basis": "PRD v2",
         "source": source.name,
+        "proof_and_reference_index": "prd-v2-interface.json#/statement_evidence",
+        "lean_declaration_source_index": "prd-v2-interface.json#/lean_declaration_sources",
         "source_sha256": hashlib.sha256(source_bytes).hexdigest(),
         "statement_count": len(records),
         "mapped_statement_count": sum(bool(row["declarations"]) for row in records),
@@ -127,6 +151,8 @@ def check_snapshot(records: list[dict[str, object]], source: Path) -> int:
     expected = {
         SNAPSHOT_TSV: serialise_tsv(records),
         SNAPSHOT_JSON: serialise_json(records, source),
+        GENERATED / "PaperLeanCrosswalk.lean": generated_lean(records, "#check"),
+        GENERATED / "AxiomAudit.lean": generated_lean(records, "#print axioms"),
     }
     stale = []
     for path, text in expected.items():

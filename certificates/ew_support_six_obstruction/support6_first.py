@@ -10,7 +10,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE / "support5_streaming.py"
-# Reuse only definitions; do not execute an earlier calculation's enumeration.
+# Reuse definitions without running the support-five enumeration.
 prefix = BASE.read_text(encoding="utf-8").split("\ntested = 0\n", 1)[0]
 ns = {"__file__": str(BASE)}
 exec(compile(prefix, str(BASE), "exec"), ns)

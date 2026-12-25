@@ -1,0 +1,31 @@
+{
+  "roots": 24,
+  "output_marks": 49,
+  "target_fibre_dimension": 10,
+  "target_fibre_vertices": 36,
+  "ranks_marks_second_first_and_two_cubics": [
+    14,
+    19,
+    22,
+    23,
+    24
+  ],
+  "centred_isotropic_fibre_vertices": 6,
+  "rank_with_coordinate_three_cycle_in_place_of_cubics": 24,
+  "directed_tv_after_clock_at_q0_one_quarter": "23/144",
+  "inverse_even_tv_after_clock": "1/6",
+  "source_mean_mixed_second_mixed_third": {
+    "directed": [
+      "-1/6",
+      "1/54",
+      "-1/18"
+    ],
+    "inverse_even": [
+      "0",
+      "-1/18",
+      "0"
+    ]
+  },
+  "minimum_root_tv_to_target_directed": "7/36",
+  "minimum_root_tv_to_target_inverse_even": "1/6"
+}

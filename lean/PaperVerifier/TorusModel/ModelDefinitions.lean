@@ -10,6 +10,8 @@ import PaperVerifier.TorusModel.SourceReflections
 
 namespace TorusModel
 
+set_option maxHeartbeats 2000000
+
 universe u
 
 /-- The paper's Higgs-stability predicate on a scale interval. -/

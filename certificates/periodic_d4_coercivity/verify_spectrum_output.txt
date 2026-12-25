@@ -1,4 +1,4 @@
-L  lambda_min(coexact)  L^2*lambda_min
+L  lambda_min(cubic_comparison)  L^2*lambda_min
  2 4.000000000000 16.000000000000
  3 3.000000000000 27.000000000000
  4 2.000000000000 32.000000000000

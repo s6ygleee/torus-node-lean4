@@ -9,7 +9,7 @@
     "EW_projected_activity": {
       "q_total": 0.9825487365041257,
       "contraction_margin": 0.0174512634958743,
-      "strict_sufficient_condition": "sum(source transfer errors) <= 0.0174512634958743"
+      "strict_sufficient_condition": "sum(source transfer errors) < 0.0174512634958743"
     },
     "gravity_effective_metric": {
       "hessian_floor": 0.442906574394463,

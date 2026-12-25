@@ -103,7 +103,7 @@ kirr_upper = max_offdiag_inf_upper * offdiag_l1_upper
 kirr_pointwise_upper = pointwise_max * offdiag_l1_upper
 
 # Worst-step invariant rectangle.  The pure Wilson dimension-eight fixed
-# contribution is the exact an earlier calculation value.
+# contribution uses the fixed eighth-order input below.
 B_uniform = 8.464
 g2 = 0.4194
 F2_upper = 0.468750000001

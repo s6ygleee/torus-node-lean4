@@ -2,24 +2,31 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-if [ -n "${NANODA_TOOLS_DIR:-}" ]; then
-  SHARED_TOOLS="$NANODA_TOOLS_DIR"
-elif [ -x "$ROOT/tools/_lean4export/.lake/build/bin/lean4export.exe" ] && [ -x "$ROOT/tools/nanoda_bin.exe" ]; then
-  SHARED_TOOLS="$ROOT/tools"
+SHARED_TOOLS="${NANODA_TOOLS_DIR:-$ROOT/tools}"
+if [ -n "${NANODA_EXPORTER:-}" ]; then
+  EXPORTER="$NANODA_EXPORTER"
+elif [ -x "$ROOT/tools/_lean4export-v436/.lake/build/bin/lean4export.exe" ]; then
+  EXPORTER="$ROOT/tools/_lean4export-v436/.lake/build/bin/lean4export.exe"
 else
-  echo "nanoda tools are not configured; set NANODA_TOOLS_DIR or use the project-local tools directory" >&2
+  EXPORTER="$SHARED_TOOLS/_lean4export/.lake/build/bin/lean4export.exe"
+fi
+if [ -n "${NANODA_BINARY:-}" ]; then
+  NANODA="$NANODA_BINARY"
+elif [ -x "$SHARED_TOOLS/nanoda_bin.exe" ]; then
+  NANODA="$SHARED_TOOLS/nanoda_bin.exe"
+elif [ -x "$SHARED_TOOLS/_nanoda/target/release/nanoda_bin.exe" ]; then
+  NANODA="$SHARED_TOOLS/_nanoda/target/release/nanoda_bin.exe"
+else
+  echo "nanoda binary is not configured; set NANODA_BINARY or NANODA_TOOLS_DIR" >&2
   exit 2
 fi
-EXPORTER="$SHARED_TOOLS/_lean4export/.lake/build/bin/lean4export.exe"
-NANODA="$SHARED_TOOLS/nanoda_bin.exe"
 if [ -n "${NANODA_MODULES:-}" ]; then
   MODULES="$NANODA_MODULES"
 else
-  # The section aggregators import the complete project.  Exporting one of
-  # those aggregators forms a multi-gigabyte dependency union on Windows.  Export the
-  # directly imported project modules one at a time instead; nanoda still
-  # checks each module and all of its transitive dependencies.
-  MODULES="$(sed -n 's/^import //p' "$ROOT"/lean/PaperVerifier/Sections/*.lean | sort -u)"
+  # The top-level project module is the authoritative inventory. Export its
+  # directly imported modules in bounded batches; nanoda checks each module
+  # together with every transitive dependency while avoiding one huge union.
+  MODULES="$(sed -n 's/^import //p' "$ROOT"/lean/PaperVerifier.lean | sort -u)"
 fi
 TMP_ROOT="$(mktemp -d)"
 trap 'rm -rf "$TMP_ROOT"' EXIT
@@ -27,7 +34,7 @@ BATCH_SIZE="${NANODA_BATCH_SIZE:-4}"
 
 [ -f "$EXPORTER" ] || { echo "lean4export binary is missing" >&2; exit 2; }
 [ -f "$NANODA" ] || { echo "nanoda binary is missing" >&2; exit 2; }
-EXPECTED_EXPORTER_SHA="df3244daf441ea35384bc5e571b7f0898fd30fe5f09649046baeb61033779f84"
+EXPECTED_EXPORTER_SHA="${NANODA_EXPORTER_SHA:-33d3aeb3e6eeed222d6c44c4a22c2d63f3f38c199b37b81051513d2ed07b094e}"
 EXPECTED_NANODA_SHA="ccafeaf5f200223b66024438dbaba5bc0cc3b98f33f25a62b4b435e82d231a1a"
 ACTUAL_EXPORTER_SHA="$(sha256sum "$EXPORTER" | awk '{print $1}')"
 ACTUAL_NANODA_SHA="$(sha256sum "$NANODA" | awk '{print $1}')"
@@ -41,14 +48,19 @@ echo "lean4export_binary_sha256=$ACTUAL_EXPORTER_SHA"
 echo "nanoda_binary_sha256=$ACTUAL_NANODA_SHA"
 
 cd "$ROOT"
-lake build -K jobs=1
+if [ "${NANODA_SKIP_BUILD:-0}" != "1" ]; then
+  lake build -K jobs=1
+fi
 
 # Export and check bounded batches.  A combined audit-root export was
 # previously large enough to exhaust memory on the Windows host even though
 # the Lean build itself succeeded.  Four direct modules keep the dependency
 # union below the observed Windows memory threshold while still amortizing
 # the Mathlib export.
-mapfile -t MODULE_ARRAY < <(printf '%s\n' $MODULES)
+MODULE_ARRAY=()
+while IFS= read -r module; do
+  [ -n "$module" ] && MODULE_ARRAY+=("$module")
+done < <(printf '%s\n' $MODULES)
 for ((start = 0, batch_no = 1; start < ${#MODULE_ARRAY[@]}; start += BATCH_SIZE, batch_no += 1)); do
   batch=("${MODULE_ARRAY[@]:start:BATCH_SIZE}")
   label="$(printf 'batch_%03d' "$batch_no")"

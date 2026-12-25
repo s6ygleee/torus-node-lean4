@@ -7,6 +7,8 @@ import argparse
 from pathlib import Path
 import subprocess
 
+from release_scope_policy import issues
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "SHA256SUMS.txt"
@@ -59,6 +61,11 @@ def rendered_manifest() -> str:
         (path for path in candidate_paths() if included(path)),
         key=lambda path: path.relative_to(ROOT).as_posix(),
     )
+    problems = issues(ROOT, paths)
+    if problems:
+        raise SystemExit(
+            "release scope failure:\n" + "\n".join(f"- {item}" for item in problems)
+        )
     lines = [
         f"{digest(path)}  {path.relative_to(ROOT).as_posix()}" for path in paths
     ]

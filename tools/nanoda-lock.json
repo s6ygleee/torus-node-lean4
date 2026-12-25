@@ -1,16 +1,45 @@
 {
-  "schema_version": 2,
-  "release": "v1.2.0",
-  "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "mode": "lake comparator --paranoid",
-  "required_checkers": [
-    "Lean default",
-    "Lean paranoid",
-    "nanoda",
-    "con-leche",
-    "con-ron",
-    "lean4lean"
-  ],
-  "runtime_record": "verification-output/v1.2.0/tool-versions.txt",
-  "status": "checker paths, versions and SHA-256 values are recorded at the post-freeze strict run"
+    "schema_version":  2,
+    "release":  "v2.0.0",
+    "lean_toolchain":  "leanprover/lean4:v4.36.0",
+    "mode":  "lake comparator --paranoid; lake check --paranoid",
+    "required_checkers":  [
+                              "Lean default",
+                              "Lean paranoid",
+                              "nanoda",
+                              "con-leche",
+                              "con-ron",
+                              "lean4lean"
+                          ],
+    "runtime_record":  "verification-output/v2.0.0/tool-versions.txt",
+    "status":  "two module pilots passed; full-project independent-kernel replay remains required after manuscript freeze",
+    "pilots":  [
+                   {
+                       "status":  "PASS",
+                       "module":  "PaperVerifier.TorusModel.CellFormula",
+                       "checked_declarations":  223538,
+                       "typechecker_errors":  0,
+                       "pretty_printer_diagnostics":  [
+                                                          "Unable to print axioms"
+                                                      ],
+                       "exporter_sha256":  "33d3aeb3e6eeed222d6c44c4a22c2d63f3f38c199b37b81051513d2ed07b094e",
+                       "nanoda_sha256":  "ccafeaf5f200223b66024438dbaba5bc0cc3b98f33f25a62b4b435e82d231a1a",
+                       "log":  "verification-output/v2.0.0/nanoda-cellformula.log",
+                       "scope":  "pilot only; not a full-project independent-kernel pass"
+                   },
+                   {
+                       "status":  "PASS",
+                       "module":  "PaperVerifier.TorusModel.StrongSector",
+                       "checked_declarations":  314797,
+                       "typechecker_errors":  0,
+                       "pretty_printer_diagnostics":  [
+                                                          "Unable to print axioms"
+                                                      ],
+                       "export_sha256":  "fdab78ca88c40f0cb8a5f248cbdfe87cc792ca06e857c2ff7adc3c47a130ac1e",
+                       "exporter_sha256":  "33d3aeb3e6eeed222d6c44c4a22c2d63f3f38c199b37b81051513d2ed07b094e",
+                       "nanoda_sha256":  "ccafeaf5f200223b66024438dbaba5bc0cc3b98f33f25a62b4b435e82d231a1a",
+                       "log":  "verification-output/v2.0.0/nanoda-strong-sector.log",
+                       "scope":  "module pilot only; not a full-project independent-kernel pass"
+                   }
+               ]
 }

@@ -18,8 +18,9 @@ paper and is not part of this repository. Only the files listed in `SHA256SUMS.t
 are release inputs.
 
 The matched Villain cross-check is retained only as a numerical diagnostic.
-No executable certificate or standalone log for that diagnostic is claimed in
-this payload.
+A transcribed standalone output is distributed, but the original executable
+and its original run log are unavailable. The values cannot be independently
+rerun from this release and are not an integer-Wilson certificate.
 
 The finite source-retention directory contains deterministic checks for the
 manuscript's selected finite source-compatible model. These checks do

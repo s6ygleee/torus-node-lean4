@@ -1,0 +1,4551 @@
+{
+  "axioms_and_remarks": [
+    {
+      "kind": "Axiom I",
+      "title": "Identification",
+      "label": "ax:I",
+      "number": "I",
+      "page": "23",
+      "source": "en/02_axioms.tex",
+      "first_line": 47,
+      "last_line": 56,
+      "sha256": "8f47c5f1dcf3f74408988ddc089ee05f1bed47da82e8f28179efdce51c8b8db0",
+      "cited_paper_labels": [],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [
+        "axiom_identification"
+      ],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Axiom D",
+      "title": "Fermionic node state",
+      "label": "ax:D",
+      "number": "D",
+      "page": "23",
+      "source": "en/02_axioms.tex",
+      "first_line": 58,
+      "last_line": 84,
+      "sha256": "027c9f39bfdf41958a55511969193e32ee65f1f1f3d67153d270e27c387202cc",
+      "cited_paper_labels": [],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [
+        "axiom_fermion_state"
+      ],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Axiom M",
+      "title": "Dynamical metric",
+      "label": "ax:M",
+      "number": "M",
+      "page": "24",
+      "source": "en/02_axioms.tex",
+      "first_line": 88,
+      "last_line": 111,
+      "sha256": "d113902febb2af3ab9f251f18f87f681a92c6db7a421baee68b5c4ea30631167",
+      "cited_paper_labels": [],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [
+        "axiom_metric"
+      ],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "On the value $\\beta=1$",
+      "label": "rem:finite-move-weight-exponent",
+      "number": "III.8",
+      "page": "34",
+      "source": "en/03_source.tex",
+      "first_line": 253,
+      "last_line": 256,
+      "sha256": "230a7a015c5288d71f82f04530da0c5757cd476a7bcf18b10f291b0df84a546e",
+      "cited_paper_labels": [
+        "app:boundaries",
+        "ax:M"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Which data direction is time",
+      "label": "rem:timeframe",
+      "number": "III.11",
+      "page": "37",
+      "source": "en/03_source.tex",
+      "first_line": 299,
+      "last_line": 307,
+      "sha256": "712bf25dd8eda567eb0f73561edeb5d18d030be356c76bcf141eefb4cc3403fb",
+      "cited_paper_labels": [
+        "lem:D4quartic",
+        "thm:RP"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Fermions",
+      "label": "rem:spacetime-fermions",
+      "number": "IV.6",
+      "page": "64",
+      "source": "en/04_spacetime.tex",
+      "first_line": 193,
+      "last_line": 196,
+      "sha256": "c5bad830cbb480c0781f7e8d17569b9175af9a4d9203d56814ca62a667b2ac55",
+      "cited_paper_labels": [
+        "thm:RP",
+        "prop:overlap-locality",
+        "hyp:RP"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Why the physical theory is the averaged one",
+      "label": "rem:LIV",
+      "number": "IV.12",
+      "page": "71",
+      "source": "en/04_spacetime.tex",
+      "first_line": 362,
+      "last_line": 368,
+      "sha256": "f988b010c6cfd40945d62427bed39af3fce2b73b2e889325aa498a23a4838248",
+      "cited_paper_labels": [
+        "ax:I",
+        "thm:poissonLorentz",
+        "hyp:RP"
+      ],
+      "cited_literature": [
+        "BHS2009"
+      ],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Untitled remark",
+      "label": "rem:planck-input-cutoff-ratio",
+      "number": "V.9",
+      "page": "77",
+      "source": "en/05_gravity.tex",
+      "first_line": 231,
+      "last_line": 233,
+      "sha256": "9b5a85e937a1dbbd5d9f168633770eaf5bd02a6133ed8b736c30cd60f5a48b3a",
+      "cited_paper_labels": [],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "What gravity tests",
+      "label": "rem:gravity-tests",
+      "number": "V.12",
+      "page": "78",
+      "source": "en/05_gravity.tex",
+      "first_line": 276,
+      "last_line": 278,
+      "sha256": "dc35439581b3113ea23ef29dc34f51bdb6af70420f731beb07d2b8862ed34671",
+      "cited_paper_labels": [],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Right-equivariance is forced",
+      "label": "rem:right-equivariance",
+      "number": "VI.3",
+      "page": "90",
+      "source": "en/06_gauge.tex",
+      "first_line": 66,
+      "last_line": 68,
+      "sha256": "23caa9ce0fed674b67dabe9eb5fa571825107f26154678ee1fa0bc04218799c1",
+      "cited_paper_labels": [
+        "prop:Pspec"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Rank, level and the empty block",
+      "label": "rem:rank-level-empty-block",
+      "number": "VI.5",
+      "page": "92",
+      "source": "en/06_gauge.tex",
+      "first_line": 103,
+      "last_line": 120,
+      "sha256": "ac7e96d54f0cccd26c9047a5bcad5de56b40eda158929e1450b6966c9633dd89",
+      "cited_paper_labels": [
+        "sec:spacetime",
+        "prop:bridge",
+        "prop:noExtraU1"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Which representation carries which force",
+      "label": "rem:force-representations",
+      "number": "VI.6",
+      "page": "93",
+      "source": "en/06_gauge.tex",
+      "first_line": 127,
+      "last_line": 129,
+      "sha256": "5fc4d456e447042fff9488807706679516cfcb9095caec7d9db51da18a5c84a6",
+      "cited_paper_labels": [],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "The number three",
+      "label": "rem:three",
+      "number": "VI.21",
+      "page": "109",
+      "source": "en/06_gauge.tex",
+      "first_line": 705,
+      "last_line": 715,
+      "sha256": "7df9e5d63f6f6e83977ece247d5ac800aae9ecd76e0b2978e917c4fb85b66832",
+      "cited_paper_labels": [
+        "thm:generations",
+        "con:vacuum",
+        "ax:I",
+        "ax:D",
+        "sec:new"
+      ],
+      "cited_literature": [
+        "IMR2001"
+      ],
+      "direct_lean_keys": [],
+      "aggregate_groups": [
+        "conditional_three_generations"
+      ],
+      "aggregate_fragment_keys": [
+        "TorusModel.WrappedStackCharge.five_family_charge",
+        "TorusModel.WrappedStackCharge.horizontal_stack_charge",
+        "TorusModel.WrappedStackCharge.vanishing_iff_generation_equals_colour",
+        "TorusModel.WrappedStackCharge.visible_charge_formula",
+        "TorusModel.anomaly_traces_three_generations"
+      ]
+    },
+    {
+      "kind": "Remark",
+      "title": "Poisson model and the common light cone",
+      "label": "rem:poisson-light-cone",
+      "number": "VIII.2",
+      "page": "132",
+      "source": "en/08_em.tex",
+      "first_line": 83,
+      "last_line": 85,
+      "sha256": "ca7bd8889af69d80f5a05b036e6953ae3c68a72c4587097d1765c94dfdded694",
+      "cited_paper_labels": [
+        "thm:poissonLorentz"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Untitled remark",
+      "label": "rem:projector-bond-deletion",
+      "number": "VIII.10",
+      "page": "140",
+      "source": "en/08_em.tex",
+      "first_line": 426,
+      "last_line": 441,
+      "sha256": "9d09500363a1e8fa75cc5e84fca8b9e2ebaadb9feb5450c527079b94736b742d",
+      "cited_paper_labels": [
+        "lem:GL"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "What kind of problem this is",
+      "label": "rem:electroweak-gap-scope",
+      "number": "IX.18",
+      "page": "178",
+      "source": "en/09_weak.tex",
+      "first_line": 725,
+      "last_line": 727,
+      "sha256": "6288a4e892b9291501fa0f433f3f2990144793585d447d4c0916c09815ba1aff",
+      "cited_paper_labels": [
+        "hyp:WP",
+        "hyp:YM",
+        "sec:ym-dependency",
+        "hyp:EW"
+      ],
+      "cited_literature": [],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Strong CP",
+      "label": "rem:strong-cp",
+      "number": "X.4",
+      "page": "190",
+      "source": "en/10_strong.tex",
+      "first_line": 115,
+      "last_line": 118,
+      "sha256": "d3d40b01dde6d314cd2f41c3d94f9bb2ce7b00468397df53572b278e2d5e702b",
+      "cited_paper_labels": [
+        "sec:new",
+        "sec:inversevalues"
+      ],
+      "cited_literature": [
+        "PecceiQuinn1977"
+      ],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    },
+    {
+      "kind": "Remark",
+      "title": "Relational form of the comparison",
+      "label": "rem:KLRP-relational",
+      "number": "",
+      "page": "",
+      "source": "en/11_unitarity.tex",
+      "first_line": 117,
+      "last_line": 130,
+      "sha256": "08e3abf916139e2e4480374f4c9a45e061aa9511c8deac30c3c965017e637a1c",
+      "cited_paper_labels": [
+        "thm:KLRP",
+        "ax:M"
+      ],
+      "cited_literature": [
+        "BCR1984"
+      ],
+      "direct_lean_keys": [],
+      "aggregate_groups": [],
+      "aggregate_fragment_keys": []
+    }
+  ],
+  "additional_proofs": [
+    {
+      "source": "en/A2_continuum_proofs.tex",
+      "first_line": 153,
+      "last_line": 176,
+      "sha256": "ecdda0e0f2f62864b3631c50b835cd1e251009230b86635cb58bfc4b4b88251d",
+      "paper_labels": [
+        "thm:vector-residue"
+      ],
+      "cited_paper_labels": [
+        "lem:schur",
+        "eq:vector-residue-variational",
+        "lem:weyl"
+      ]
+    }
+  ],
+  "lean_declaration_sources": {
+    "TorusModel.BufferedConnectivity.connected_along_overlapping_index_path": {
+      "path": "lean/PaperVerifier/TorusModel/BufferedConnectivity.lean",
+      "line": 16,
+      "kind": "theorem"
+    },
+    "TorusModel.CatalogueCharge.catalogue_charge_partition": {
+      "path": "lean/PaperVerifier/TorusModel/CatalogueCharge.lean",
+      "line": 120,
+      "kind": "theorem"
+    },
+    "TorusModel.CatalogueCharge.horizontal_completion_iff": {
+      "path": "lean/PaperVerifier/TorusModel/CatalogueCharge.lean",
+      "line": 26,
+      "kind": "theorem"
+    },
+    "TorusModel.ChiralModePairing.positive_nonzero_card_eq_negative_nonzero_card": {
+      "path": "lean/PaperVerifier/TorusModel/HexagonalModePairing.lean",
+      "line": 43,
+      "kind": "theorem"
+    },
+    "TorusModel.ConditionalContinuumCore.rp_subsequence_and_summable_ward_remainder": {
+      "path": "lean/PaperVerifier/TorusModel/ConditionalContinuumCore.lean",
+      "line": 24,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.a3WeylEquivS4": {
+      "path": "lean/PaperVerifier/TorusModel/SourceReflections.lean",
+      "line": 79,
+      "kind": "def"
+    },
+    "TorusModel.D4.d4_chart_compatibility_full": {
+      "path": "lean/PaperVerifier/TorusModel/D4ChartAreaUpdate.lean",
+      "line": 26,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.d4_cosine_quartic_term_exact": {
+      "path": "lean/PaperVerifier/TorusModel/D4DispersionTaylor.lean",
+      "line": 32,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.d4_cosine_taylor_quartic_link": {
+      "path": "lean/PaperVerifier/TorusModel/D4DispersionTaylor.lean",
+      "line": 19,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.diagonalQuadratic4_perm_isotropic_explicit": {
+      "path": "lean/PaperVerifier/TorusModel/D4MaxwellForm.lean",
+      "line": 67,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.difference_root_reflection_eq_swap": {
+      "path": "lean/PaperVerifier/TorusModel/SourceReflections.lean",
+      "line": 33,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.pair_has_two_oriented_difference_roots": {
+      "path": "lean/PaperVerifier/TorusModel/SourceReflections.lean",
+      "line": 45,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.quartic_formula": {
+      "path": "lean/PaperVerifier/TorusModel/D4.lean",
+      "line": 21,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.sector_split_algebraic_exact": {
+      "path": "lean/PaperVerifier/TorusModel/SourceAxis.lean",
+      "line": 106,
+      "kind": "theorem"
+    },
+    "TorusModel.D4.source_weight_definition_exact": {
+      "path": "lean/PaperVerifier/TorusModel/SourceWeight.lean",
+      "line": 105,
+      "kind": "theorem"
+    },
+    "TorusModel.D4CoexactAxis.lower_eigenvalue_lt_cubic": {
+      "path": "lean/PaperVerifier/TorusModel/D4CoexactAxis.lean",
+      "line": 13,
+      "kind": "theorem"
+    },
+    "TorusModel.D4CoexactAxis.volume_three_specialization": {
+      "path": "lean/PaperVerifier/TorusModel/D4CoexactAxis.lean",
+      "line": 28,
+      "kind": "theorem"
+    },
+    "TorusModel.D4_layers_exact": {
+      "path": "lean/PaperVerifier/TorusModel/D4SourceStatements.lean",
+      "line": 118,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakBreaking.W_mass": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakBreaking.lean",
+      "line": 54,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakBreaking.Z_mass": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakBreaking.lean",
+      "line": 60,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakBreaking.massForm_eq_zero_iff": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakBreaking.lean",
+      "line": 66,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakBreaking.photon_massless": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakBreaking.lean",
+      "line": 50,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakBreaking.stabilizer_iff": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakBreaking.lean",
+      "line": 25,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_summable": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 372,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_tsum_bound": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 381,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_summable": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 334,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_tsum_bound": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 345,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.FieldPerturbationBound.lower": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 315,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_nonneg": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 113,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_pos": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 126,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.covariantLaplacianEnergy_nonneg": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 294,
+      "kind": "theorem"
+    },
+    "TorusModel.ElectroweakCovariance.wilson_moments_expanded": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean",
+      "line": 429,
+      "kind": "theorem"
+    },
+    "TorusModel.FiniteCompletion.bath_memory_eq_gram": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteCompletion.lean",
+      "line": 201,
+      "kind": "theorem"
+    },
+    "TorusModel.FiniteCompletion.gram_quadratic_nonneg": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteCompletion.lean",
+      "line": 175,
+      "kind": "theorem"
+    },
+    "TorusModel.FiniteCompletion.invariant_function_constant": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteCompletion.lean",
+      "line": 124,
+      "kind": "theorem"
+    },
+    "TorusModel.FiniteCompletion.pushforward_comp": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteCompletion.lean",
+      "line": 30,
+      "kind": "theorem"
+    },
+    "TorusModel.FiniteCompletion.remainder_summable": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteCompletion.lean",
+      "line": 45,
+      "kind": "theorem"
+    },
+    "TorusModel.FiniteMomentNonidentifiability.second_moment_not_function_of_first": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteMomentNonidentifiability.lean",
+      "line": 22,
+      "kind": "theorem"
+    },
+    "TorusModel.GaussLaw.continuous_fourier": {
+      "path": "lean/PaperVerifier/TorusModel/GaussLawFourier.lean",
+      "line": 37,
+      "kind": "theorem"
+    },
+    "TorusModel.GaussLaw.massless_of_lower_bound": {
+      "path": "lean/PaperVerifier/TorusModel/GaussLaw.lean",
+      "line": 33,
+      "kind": "theorem"
+    },
+    "TorusModel.GaussLaw.range_inclusion_contradiction": {
+      "path": "lean/PaperVerifier/TorusModel/GaussLaw.lean",
+      "line": 25,
+      "kind": "theorem"
+    },
+    "TorusModel.GaussLaw.summable_fourierTerm": {
+      "path": "lean/PaperVerifier/TorusModel/GaussLawFourier.lean",
+      "line": 50,
+      "kind": "theorem"
+    },
+    "TorusModel.GaussLaw.villain_massless": {
+      "path": "lean/PaperVerifier/TorusModel/GaussLaw.lean",
+      "line": 45,
+      "kind": "theorem"
+    },
+    "TorusModel.Gibbs.block_comp": {
+      "path": "lean/PaperVerifier/TorusModel/GeneralGibbsMeasure.lean",
+      "line": 76,
+      "kind": "theorem"
+    },
+    "TorusModel.Gibbs.block_isProbability": {
+      "path": "lean/PaperVerifier/TorusModel/GeneralGibbsMeasure.lean",
+      "line": 66,
+      "kind": "theorem"
+    },
+    "TorusModel.Gibbs.measure_isProbability": {
+      "path": "lean/PaperVerifier/TorusModel/GeneralGibbsMeasure.lean",
+      "line": 54,
+      "kind": "theorem"
+    },
+    "TorusModel.GravityTracefreeEinstein.effective_coupling_positive": {
+      "path": "lean/PaperVerifier/TorusModel/GravityTracefreeEinstein.lean",
+      "line": 41,
+      "kind": "theorem"
+    },
+    "TorusModel.GravityTracefreeEinstein.einstein_component_of_tracefree": {
+      "path": "lean/PaperVerifier/TorusModel/GravityTracefreeEinstein.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.GravityTracefreeEinstein.einstein_component_unit_metric": {
+      "path": "lean/PaperVerifier/TorusModel/GravityTracefreeEinstein.lean",
+      "line": 28,
+      "kind": "theorem"
+    },
+    "TorusModel.HoleHolonomy.curvature_observable_indep": {
+      "path": "lean/PaperVerifier/TorusModel/HoleHolonomy.lean",
+      "line": 22,
+      "kind": "theorem"
+    },
+    "TorusModel.HoleHolonomy.product_measure_expectation_of_first": {
+      "path": "lean/PaperVerifier/TorusModel/HoleHolonomyDisintegration.lean",
+      "line": 26,
+      "kind": "theorem"
+    },
+    "TorusModel.HoleHolonomy.product_measure_expectation_of_second": {
+      "path": "lean/PaperVerifier/TorusModel/HoleHolonomyDisintegration.lean",
+      "line": 36,
+      "kind": "theorem"
+    },
+    "TorusModel.HoleHolonomy.rational_kernel_subtorus_closed": {
+      "path": "lean/PaperVerifier/TorusModel/HoleHolonomySubtorus.lean",
+      "line": 83,
+      "kind": "theorem"
+    },
+    "TorusModel.HoleHolonomy.weight_invariant": {
+      "path": "lean/PaperVerifier/TorusModel/HoleHolonomy.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.Isotropy.isotropic_positive_of_concrete_invariant": {
+      "path": "lean/PaperVerifier/TorusModel/IsotropyConcrete.lean",
+      "line": 107,
+      "kind": "theorem"
+    },
+    "TorusModel.Isotropy.isotropic_positive_of_poisson_symmetry": {
+      "path": "lean/PaperVerifier/TorusModel/IsotropyPoisson.lean",
+      "line": 117,
+      "kind": "theorem"
+    },
+    "TorusModel.Isotropy.scalar_of_invariant": {
+      "path": "lean/PaperVerifier/TorusModel/Isotropy.lean",
+      "line": 61,
+      "kind": "theorem"
+    },
+    "TorusModel.JointHistoryClock.block_append": {
+      "path": "lean/PaperVerifier/TorusModel/JointHistoryClockBlocking.lean",
+      "line": 39,
+      "kind": "theorem"
+    },
+    "TorusModel.JointHistoryClock.orderedProduct_assoc": {
+      "path": "lean/PaperVerifier/TorusModel/JointHistoryClockBlocking.lean",
+      "line": 20,
+      "kind": "theorem"
+    },
+    "TorusModel.Node": {
+      "path": "lean/PaperVerifier/TorusModel/Node.lean",
+      "line": 20,
+      "kind": "structure"
+    },
+    "TorusModel.Node.modularTransform_modulus_im_pos": {
+      "path": "lean/PaperVerifier/TorusModel/Node.lean",
+      "line": 48,
+      "kind": "theorem"
+    },
+    "TorusModel.Node.modularTransform_mul": {
+      "path": "lean/PaperVerifier/TorusModel/Node.lean",
+      "line": 42,
+      "kind": "theorem"
+    },
+    "TorusModel.Node.modularTransform_one": {
+      "path": "lean/PaperVerifier/TorusModel/Node.lean",
+      "line": 37,
+      "kind": "theorem"
+    },
+    "TorusModel.OS.compact_rp_sequence_has_rp_subsequence": {
+      "path": "lean/PaperVerifier/TorusModel/PolarLinkReflectionPositivity.lean",
+      "line": 46,
+      "kind": "theorem"
+    },
+    "TorusModel.OS.reflectionPositive_map": {
+      "path": "lean/PaperVerifier/TorusModel/PolarLinkReflectionPositivity.lean",
+      "line": 20,
+      "kind": "theorem"
+    },
+    "TorusModel.OS.reflectionPositive_of_tendsto": {
+      "path": "lean/PaperVerifier/TorusModel/ReflectionPositiveLimit.lean",
+      "line": 31,
+      "kind": "theorem"
+    },
+    "TorusModel.OS.tight_rp_sequence_has_rp_subsequence": {
+      "path": "lean/PaperVerifier/TorusModel/ProkhorovOSLimit.lean",
+      "line": 72,
+      "kind": "theorem"
+    },
+    "TorusModel.PeriodicTransverseRank.rank_and_kernel_from_blocks": {
+      "path": "lean/PaperVerifier/TorusModel/PeriodicTransverseRank.lean",
+      "line": 14,
+      "kind": "theorem"
+    },
+    "TorusModel.PeriodicTransverseRank.volume_two_kernel": {
+      "path": "lean/PaperVerifier/TorusModel/PeriodicTransverseRank.lean",
+      "line": 28,
+      "kind": "theorem"
+    },
+    "TorusModel.PeriodicTransverseRank.volume_two_rank": {
+      "path": "lean/PaperVerifier/TorusModel/PeriodicTransverseRank.lean",
+      "line": 24,
+      "kind": "theorem"
+    },
+    "TorusModel.Poisson.FiniteRenyi.eq_of_voidMass_eq": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteRenyi.lean",
+      "line": 61,
+      "kind": "theorem"
+    },
+    "TorusModel.Poisson.IsPoissonCountProcess.count_singleton_ae_eq_zero": {
+      "path": "lean/PaperVerifier/TorusModel/PoissonPointProcess.lean",
+      "line": 120,
+      "kind": "theorem"
+    },
+    "TorusModel.Poisson.IsPoissonCountProcess.indepFun_count_of_disjoint": {
+      "path": "lean/PaperVerifier/TorusModel/PoissonPointProcess.lean",
+      "line": 105,
+      "kind": "theorem"
+    },
+    "TorusModel.Poisson.IsPoissonCountProcess.map": {
+      "path": "lean/PaperVerifier/TorusModel/PoissonPointProcess.lean",
+      "line": 84,
+      "kind": "theorem"
+    },
+    "TorusModel.Poisson.finitePoissonMeasure": {
+      "path": "lean/PaperVerifier/TorusModel/FinitePoisson.lean",
+      "line": 20,
+      "kind": "def"
+    },
+    "TorusModel.Poisson.finitePoisson_coordinate_hasLaw": {
+      "path": "lean/PaperVerifier/TorusModel/FinitePoisson.lean",
+      "line": 33,
+      "kind": "theorem"
+    },
+    "TorusModel.Poisson.finitePoisson_coordinates_independent": {
+      "path": "lean/PaperVerifier/TorusModel/FinitePoisson.lean",
+      "line": 24,
+      "kind": "theorem"
+    },
+    "TorusModel.Poisson.finitePoisson_two_count_sum_hasLaw": {
+      "path": "lean/PaperVerifier/TorusModel/FinitePoisson.lean",
+      "line": 61,
+      "kind": "theorem"
+    },
+    "TorusModel.PrimeClock.beta_one_prime_odds_separated": {
+      "path": "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean",
+      "line": 90,
+      "kind": "theorem"
+    },
+    "TorusModel.PrimeClock.countable_relation_null": {
+      "path": "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean",
+      "line": 14,
+      "kind": "theorem"
+    },
+    "TorusModel.PrimeClock.first_window_probability": {
+      "path": "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean",
+      "line": 22,
+      "kind": "theorem"
+    },
+    "TorusModel.PrimeClock.repeated_zero_excess": {
+      "path": "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean",
+      "line": 41,
+      "kind": "theorem"
+    },
+    "TorusModel.PrimeClock.shell_minimum_iff": {
+      "path": "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean",
+      "line": 191,
+      "kind": "theorem"
+    },
+    "TorusModel.PrimeClock.shell_probability_sum": {
+      "path": "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean",
+      "line": 143,
+      "kind": "theorem"
+    },
+    "TorusModel.PrimeClock.three_prime_secant_obstruction": {
+      "path": "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean",
+      "line": 52,
+      "kind": "theorem"
+    },
+    "TorusModel.RankOneDefect.rank_one_energy_update": {
+      "path": "lean/PaperVerifier/TorusModel/RankOneDefect.lean",
+      "line": 22,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.centered_opposite_pairs": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 126,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.clock_row_variation": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 227,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.first_moment_by_pairs": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 163,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.joint_mass_by_orientation": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 46,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.pair_moment_formulas": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 151,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.product_iff_signed_masses": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 63,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.root_laws_for_target": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 87,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.seed_cardinality_bounds": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 107,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.uniform_iff_two_cubic_moments": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 177,
+      "kind": "theorem"
+    },
+    "TorusModel.SignedRootClock.uniform_root_product": {
+      "path": "lean/PaperVerifier/TorusModel/SignedRootClock.lean",
+      "line": 211,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceCompletion.constant_observation_pushforward_equal": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionNonIdentifiability.lean",
+      "line": 130,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceCompletion.no_state_rule_on_noninjective_fibre": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionNonIdentifiability.lean",
+      "line": 45,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceCompletion.pushWeight_identifiable_iff_observation_injective": {
+      "path": "lean/PaperVerifier/TorusModel/PushforwardFaithfulness.lean",
+      "line": 13,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceNoGo.distinct_dirac_state_measures": {
+      "path": "lean/PaperVerifier/TorusModel/SourceNoGo.lean",
+      "line": 50,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceNoGo.inverse_weight_ratio_two": {
+      "path": "lean/PaperVerifier/TorusModel/SourceNoGo.lean",
+      "line": 32,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceNoGo.not_summable_of_tendsto_one": {
+      "path": "lean/PaperVerifier/TorusModel/SourceNoGo.lean",
+      "line": 22,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceNoGo.scalar_transport_commutes": {
+      "path": "lean/PaperVerifier/TorusModel/SourceNoGo.lean",
+      "line": 42,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceNoGo.source_no_go": {
+      "path": "lean/PaperVerifier/TorusModel/SourceNoGo.lean",
+      "line": 60,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.coframe_mixed_difference": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 37,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.coframe_mixed_ranks": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 46,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.complex_line_and_matrix_block": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 56,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.equal_window_occupancy": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 71,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.hermite_reflection_signs": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 29,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.infinitely_many_empty_windows": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 83,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.inverse_coupling_changes_with_scale": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 66,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.no_recovery_on_fibre": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 13,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.reflected_covariances_positive": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 20,
+      "kind": "theorem"
+    },
+    "TorusModel.SourceWitness.window_occupancy_lower_bound": {
+      "path": "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean",
+      "line": 78,
+      "kind": "theorem"
+    },
+    "TorusModel.VariationalRayleighSqueeze.minimum_le_of_pointwise_energy_le": {
+      "path": "lean/PaperVerifier/TorusModel/VariationalRayleighSqueeze.lean",
+      "line": 8,
+      "kind": "theorem"
+    },
+    "TorusModel.WrappedStackCharge.five_family_charge": {
+      "path": "lean/PaperVerifier/TorusModel/WrappedStackCharge.lean",
+      "line": 52,
+      "kind": "theorem"
+    },
+    "TorusModel.WrappedStackCharge.horizontal_stack_charge": {
+      "path": "lean/PaperVerifier/TorusModel/WrappedStackCharge.lean",
+      "line": 46,
+      "kind": "theorem"
+    },
+    "TorusModel.WrappedStackCharge.vanishing_iff_generation_equals_colour": {
+      "path": "lean/PaperVerifier/TorusModel/WrappedStackCharge.lean",
+      "line": 32,
+      "kind": "theorem"
+    },
+    "TorusModel.WrappedStackCharge.visible_charge_formula": {
+      "path": "lean/PaperVerifier/TorusModel/WrappedStackCharge.lean",
+      "line": 26,
+      "kind": "theorem"
+    },
+    "TorusModel.allpair_history_marginal_scalar": {
+      "path": "lean/PaperVerifier/TorusModel/AllPairHistoryMarginal.lean",
+      "line": 81,
+      "kind": "theorem"
+    },
+    "TorusModel.allpair_prefix_energy_perm_invariant": {
+      "path": "lean/PaperVerifier/TorusModel/AllPairHistoryMarginal.lean",
+      "line": 55,
+      "kind": "theorem"
+    },
+    "TorusModel.annealed_RP": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveLaw.lean",
+      "line": 18,
+      "kind": "theorem"
+    },
+    "TorusModel.anomaly_traces_three_generations": {
+      "path": "lean/PaperVerifier/TorusModel/Matter.lean",
+      "line": 45,
+      "kind": "theorem"
+    },
+    "TorusModel.appendBlock_gram": {
+      "path": "lean/PaperVerifier/TorusModel/AppendWordLeakage.lean",
+      "line": 25,
+      "kind": "theorem"
+    },
+    "TorusModel.appendBlock_ne_zero": {
+      "path": "lean/PaperVerifier/TorusModel/AppendWordLeakage.lean",
+      "line": 49,
+      "kind": "theorem"
+    },
+    "TorusModel.beta_one_exact": {
+      "path": "lean/PaperVerifier/TorusModel/D4SourceStatements.lean",
+      "line": 62,
+      "kind": "theorem"
+    },
+    "TorusModel.canonicalOneStepSupport": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 102,
+      "kind": "abbrev"
+    },
+    "TorusModel.canonicalOneStepSupport_card": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 105,
+      "kind": "theorem"
+    },
+    "TorusModel.centre_charges_insufficient": {
+      "path": "lean/PaperVerifier/TorusModel/HyperchargeRay.lean",
+      "line": 56,
+      "kind": "theorem"
+    },
+    "TorusModel.charge_quantization": {
+      "path": "lean/PaperVerifier/TorusModel/Matter.lean",
+      "line": 21,
+      "kind": "theorem"
+    },
+    "TorusModel.chirality_involution_preserves_nonzero": {
+      "path": "lean/PaperVerifier/TorusModel/DiracChiralityPairing.lean",
+      "line": 25,
+      "kind": "theorem"
+    },
+    "TorusModel.clock_continuum_energy_nonuniform": {
+      "path": "lean/PaperVerifier/TorusModel/ClockRegularity.lean",
+      "line": 20,
+      "kind": "theorem"
+    },
+    "TorusModel.clock_increment_bound": {
+      "path": "lean/PaperVerifier/TorusModel/ClockIncrementBound.lean",
+      "line": 18,
+      "kind": "theorem"
+    },
+    "TorusModel.combined_ward_tail": {
+      "path": "lean/PaperVerifier/TorusModel/CombinedWardRemainder.lean",
+      "line": 28,
+      "kind": "theorem"
+    },
+    "TorusModel.common_ir_physical_block_diagonal": {
+      "path": "lean/PaperVerifier/TorusModel/CommonPhysicalBlock.lean",
+      "line": 27,
+      "kind": "theorem"
+    },
+    "TorusModel.common_lightcone": {
+      "path": "lean/PaperVerifier/TorusModel/D4SourceStatements.lean",
+      "line": 21,
+      "kind": "theorem"
+    },
+    "TorusModel.confinement_area_law": {
+      "path": "lean/PaperVerifier/TorusModel/ConfinementVortex.lean",
+      "line": 41,
+      "kind": "theorem"
+    },
+    "TorusModel.connected_local_support_unique": {
+      "path": "lean/PaperVerifier/TorusModel/AdjacentRightControls.lean",
+      "line": 31,
+      "kind": "theorem"
+    },
+    "TorusModel.constant_newton_log_sensitivity": {
+      "path": "lean/PaperVerifier/TorusModel/GravitationalNormalisation.lean",
+      "line": 30,
+      "kind": "theorem"
+    },
+    "TorusModel.cuspProjection_historyGenerator": {
+      "path": "lean/PaperVerifier/TorusModel/SimultaneousRetention.lean",
+      "line": 77,
+      "kind": "theorem"
+    },
+    "TorusModel.d4ChartCoordinates": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 126,
+      "kind": "def"
+    },
+    "TorusModel.dim_four": {
+      "path": "lean/PaperVerifier/TorusModel/D4SourceStatements.lean",
+      "line": 18,
+      "kind": "theorem"
+    },
+    "TorusModel.dirac_chirality_flips_eigenvalue": {
+      "path": "lean/PaperVerifier/TorusModel/DiracChiralityPairing.lean",
+      "line": 11,
+      "kind": "theorem"
+    },
+    "TorusModel.equivariant_map_from_trivial_representation_eq_zero": {
+      "path": "lean/PaperVerifier/TorusModel/ScalarTensorIntertwiner.lean",
+      "line": 12,
+      "kind": "theorem"
+    },
+    "TorusModel.ew_block_two_steps_eq": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakReduction.lean",
+      "line": 22,
+      "kind": "theorem"
+    },
+    "TorusModel.ew_scale_ratio_between": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakReduction.lean",
+      "line": 16,
+      "kind": "theorem"
+    },
+    "TorusModel.exponential_convolution_pointwise": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakPerturbativeKernel.lean",
+      "line": 10,
+      "kind": "theorem"
+    },
+    "TorusModel.finiteMassGapEnergy_lower": {
+      "path": "lean/PaperVerifier/TorusModel/IntegerVolumeLaplacian.lean",
+      "line": 26,
+      "kind": "theorem"
+    },
+    "TorusModel.finiteSecondDifferenceEnergy_nonneg": {
+      "path": "lean/PaperVerifier/TorusModel/IntegerVolumeLaplacian.lean",
+      "line": 20,
+      "kind": "theorem"
+    },
+    "TorusModel.finite_jet_no_uniform_bound": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakMassRatios.lean",
+      "line": 45,
+      "kind": "theorem"
+    },
+    "TorusModel.finite_kernel_convolution_list": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteConvolution.lean",
+      "line": 11,
+      "kind": "theorem"
+    },
+    "TorusModel.finite_mixture_swap": {
+      "path": "lean/PaperVerifier/TorusModel/HartmanWatsonMixture.lean",
+      "line": 18,
+      "kind": "theorem"
+    },
+    "TorusModel.finite_product_gaussian_integrable": {
+      "path": "lean/PaperVerifier/TorusModel/FiniteGaussianPartition.lean",
+      "line": 17,
+      "kind": "theorem"
+    },
+    "TorusModel.finite_schur_minimum": {
+      "path": "lean/PaperVerifier/TorusModel/SchurPhysicalCovariance.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.gaussian_gap_certificate": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveLaw.lean",
+      "line": 93,
+      "kind": "theorem"
+    },
+    "TorusModel.gaussian_quartic_moments": {
+      "path": "lean/PaperVerifier/TorusModel/ElectroweakMassRatios.lean",
+      "line": 87,
+      "kind": "theorem"
+    },
+    "TorusModel.geometric_walk_tail": {
+      "path": "lean/PaperVerifier/TorusModel/MatterPropagatorWalk.lean",
+      "line": 12,
+      "kind": "theorem"
+    },
+    "TorusModel.gravity_gauge_catalogue_cube": {
+      "path": "lean/PaperVerifier/TorusModel/GravityGaugeBridge.lean",
+      "line": 16,
+      "kind": "theorem"
+    },
+    "TorusModel.gravity_induced_scale_square": {
+      "path": "lean/PaperVerifier/TorusModel/GravityGaugeBridge.lean",
+      "line": 38,
+      "kind": "theorem"
+    },
+    "TorusModel.greenSchwarz_massless_iff": {
+      "path": "lean/PaperVerifier/TorusModel/HyperchargeRay.lean",
+      "line": 90,
+      "kind": "theorem"
+    },
+    "TorusModel.hadamard_gram_kernel_posSemidef": {
+      "path": "lean/PaperVerifier/TorusModel/GravityReflectionPositivity.lean",
+      "line": 72,
+      "kind": "theorem"
+    },
+    "TorusModel.hecke_projective_line_counts": {
+      "path": "lean/PaperVerifier/TorusModel/HeckeD4Comparison.lean",
+      "line": 12,
+      "kind": "theorem"
+    },
+    "TorusModel.helical_equal_frequency": {
+      "path": "lean/PaperVerifier/TorusModel/HelicalPair.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.helical_square_equilibrium": {
+      "path": "lean/PaperVerifier/TorusModel/HelicalPair.lean",
+      "line": 24,
+      "kind": "theorem"
+    },
+    "TorusModel.higgsStabilityCondition": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 18,
+      "kind": "def"
+    },
+    "TorusModel.historyGenerator_right_commutes": {
+      "path": "lean/PaperVerifier/TorusModel/SimultaneousRetention.lean",
+      "line": 21,
+      "kind": "theorem"
+    },
+    "TorusModel.history_RG_contraction": {
+      "path": "lean/PaperVerifier/TorusModel/HistoryRGContraction.lean",
+      "line": 54,
+      "kind": "theorem"
+    },
+    "TorusModel.history_ratio_nonamplification": {
+      "path": "lean/PaperVerifier/TorusModel/HistoryBlockingRatio.lean",
+      "line": 27,
+      "kind": "theorem"
+    },
+    "TorusModel.history_ratio_nonamplification_iterate": {
+      "path": "lean/PaperVerifier/TorusModel/HistoryBlockingRatio.lean",
+      "line": 51,
+      "kind": "theorem"
+    },
+    "TorusModel.horizon_cell_entropy_at_ratio": {
+      "path": "lean/PaperVerifier/TorusModel/GravityGaugeBridge.lean",
+      "line": 44,
+      "kind": "theorem"
+    },
+    "TorusModel.hyperchargeConditions_iff": {
+      "path": "lean/PaperVerifier/TorusModel/HyperchargeRay.lean",
+      "line": 30,
+      "kind": "theorem"
+    },
+    "TorusModel.hypercharge_cubic_anomaly": {
+      "path": "lean/PaperVerifier/TorusModel/HyperchargeRay.lean",
+      "line": 49,
+      "kind": "theorem"
+    },
+    "TorusModel.hypercharge_normalised": {
+      "path": "lean/PaperVerifier/TorusModel/HyperchargeRay.lean",
+      "line": 42,
+      "kind": "theorem"
+    },
+    "TorusModel.induced_newton_log_sensitivity": {
+      "path": "lean/PaperVerifier/TorusModel/GravitationalNormalisation.lean",
+      "line": 20,
+      "kind": "theorem"
+    },
+    "TorusModel.intertwiner_zero_of_opposite_fixed_actions": {
+      "path": "lean/PaperVerifier/TorusModel/TrialityIntertwiner.lean",
+      "line": 8,
+      "kind": "theorem"
+    },
+    "TorusModel.invariant_subset_eq_univ_of_transitive": {
+      "path": "lean/PaperVerifier/TorusModel/TransitiveModeSelection.lean",
+      "line": 8,
+      "kind": "theorem"
+    },
+    "TorusModel.inverse_difference_bound": {
+      "path": "lean/PaperVerifier/TorusModel/WardTransversePole.lean",
+      "line": 76,
+      "kind": "theorem"
+    },
+    "TorusModel.inverses_converge": {
+      "path": "lean/PaperVerifier/TorusModel/WardTransversePole.lean",
+      "line": 95,
+      "kind": "theorem"
+    },
+    "TorusModel.left_class_sum_right_commutes": {
+      "path": "lean/PaperVerifier/TorusModel/Resonance.lean",
+      "line": 22,
+      "kind": "theorem"
+    },
+    "TorusModel.linkBlock_assoc": {
+      "path": "lean/PaperVerifier/TorusModel/LinkBlocking.lean",
+      "line": 26,
+      "kind": "theorem"
+    },
+    "TorusModel.linkBlock_covariant": {
+      "path": "lean/PaperVerifier/TorusModel/LinkBlocking.lean",
+      "line": 21,
+      "kind": "theorem"
+    },
+    "TorusModel.linkBlock_law": {
+      "path": "lean/PaperVerifier/TorusModel/LinkBlocking.lean",
+      "line": 39,
+      "kind": "theorem"
+    },
+    "TorusModel.linkBlock_unitary": {
+      "path": "lean/PaperVerifier/TorusModel/LinkBlocking.lean",
+      "line": 31,
+      "kind": "theorem"
+    },
+    "TorusModel.lorentz_signature": {
+      "path": "lean/PaperVerifier/TorusModel/LorentzSignature.lean",
+      "line": 18,
+      "kind": "theorem"
+    },
+    "TorusModel.minimalCompletionWitness_separates": {
+      "path": "lean/PaperVerifier/TorusModel/MinimalCompletion.lean",
+      "line": 30,
+      "kind": "theorem"
+    },
+    "TorusModel.mixedAnomalyMap_ker": {
+      "path": "lean/PaperVerifier/TorusModel/HyperchargeRay.lean",
+      "line": 71,
+      "kind": "theorem"
+    },
+    "TorusModel.mixedCarrier_rank_le_one": {
+      "path": "lean/PaperVerifier/TorusModel/MixedCarrierRank.lean",
+      "line": 46,
+      "kind": "theorem"
+    },
+    "TorusModel.net_chiral_index_zero_of_zero_flux": {
+      "path": "lean/PaperVerifier/TorusModel/ZeroFluxIndex.lean",
+      "line": 6,
+      "kind": "theorem"
+    },
+    "TorusModel.no_extra_U1": {
+      "path": "lean/PaperVerifier/TorusModel/NoExtraU1.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.no_mass_from_shift_invariance": {
+      "path": "lean/PaperVerifier/TorusModel/NoGravitonMass.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.odd_weighted_moment_of_involution": {
+      "path": "lean/PaperVerifier/TorusModel/ChargeConjugationBlocking.lean",
+      "line": 18,
+      "kind": "theorem"
+    },
+    "TorusModel.per_sample_lower_bound": {
+      "path": "lean/PaperVerifier/TorusModel/PerSampleLowerBound.lean",
+      "line": 41,
+      "kind": "theorem"
+    },
+    "TorusModel.periodic_fourier_tail_bound": {
+      "path": "lean/PaperVerifier/TorusModel/PeriodicCoexactCompactness.lean",
+      "line": 21,
+      "kind": "theorem"
+    },
+    "TorusModel.physical_time_lift": {
+      "path": "lean/PaperVerifier/TorusModel/HistoryRGContraction.lean",
+      "line": 66,
+      "kind": "theorem"
+    },
+    "TorusModel.pinnedClockSpace": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 111,
+      "kind": "def"
+    },
+    "TorusModel.pinnedClockSpace_sum_zero": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 114,
+      "kind": "theorem"
+    },
+    "TorusModel.pointwiseFixer_eq_univ_of_trivial": {
+      "path": "lean/PaperVerifier/TorusModel/RepresentationStabilizer.lean",
+      "line": 10,
+      "kind": "theorem"
+    },
+    "TorusModel.pointwiseFixer_ne_univ_of_moved": {
+      "path": "lean/PaperVerifier/TorusModel/RepresentationStabilizer.lean",
+      "line": 18,
+      "kind": "theorem"
+    },
+    "TorusModel.poisson_lorentz": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveLaw.lean",
+      "line": 25,
+      "kind": "theorem"
+    },
+    "TorusModel.rank_le_one_of_first_col_zero": {
+      "path": "lean/PaperVerifier/TorusModel/MixedCarrierRank.lean",
+      "line": 24,
+      "kind": "theorem"
+    },
+    "TorusModel.reflection_gram_kernel_posSemidef": {
+      "path": "lean/PaperVerifier/TorusModel/GravityReflectionPositivity.lean",
+      "line": 20,
+      "kind": "theorem"
+    },
+    "TorusModel.relational_diff_actions": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveLaw.lean",
+      "line": 60,
+      "kind": "theorem"
+    },
+    "TorusModel.resonance_blocking_defect_zero": {
+      "path": "lean/PaperVerifier/TorusModel/Resonance.lean",
+      "line": 36,
+      "kind": "theorem"
+    },
+    "TorusModel.rotor_gram_kernel_posSemidef": {
+      "path": "lean/PaperVerifier/TorusModel/GravityReflectionPositivity.lean",
+      "line": 45,
+      "kind": "theorem"
+    },
+    "TorusModel.rotor_pair_weight_pos": {
+      "path": "lean/PaperVerifier/TorusModel/WaveRotor.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.schur_common_physical_covariance": {
+      "path": "lean/PaperVerifier/TorusModel/SchurPhysicalCovariance.lean",
+      "line": 108,
+      "kind": "theorem"
+    },
+    "TorusModel.schur_compressed_inverse_difference": {
+      "path": "lean/PaperVerifier/TorusModel/SchurPhysicalCovariance.lean",
+      "line": 74,
+      "kind": "theorem"
+    },
+    "TorusModel.schur_covariance_preserved_iff": {
+      "path": "lean/PaperVerifier/TorusModel/SchurPhysicalCovariance.lean",
+      "line": 95,
+      "kind": "theorem"
+    },
+    "TorusModel.simultaneous_finite_retention": {
+      "path": "lean/PaperVerifier/TorusModel/SimultaneousRetention.lean",
+      "line": 87,
+      "kind": "theorem"
+    },
+    "TorusModel.sourceMoveOperator": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 34,
+      "kind": "def"
+    },
+    "TorusModel.sourceMoveOperator_right_commutes": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 46,
+      "kind": "theorem"
+    },
+    "TorusModel.sourceMoveOperator_smul": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 64,
+      "kind": "theorem"
+    },
+    "TorusModel.sourceMoveOperator_sum": {
+      "path": "lean/PaperVerifier/TorusModel/ModelDefinitions.lean",
+      "line": 75,
+      "kind": "theorem"
+    },
+    "TorusModel.source_wilson_coefficient_pos": {
+      "path": "lean/PaperVerifier/TorusModel/StrongSector.lean",
+      "line": 39,
+      "kind": "theorem"
+    },
+    "TorusModel.source_wilson_displayed_contributions_pos": {
+      "path": "lean/PaperVerifier/TorusModel/StrongSector.lean",
+      "line": 44,
+      "kind": "theorem"
+    },
+    "TorusModel.static_potential": {
+      "path": "lean/PaperVerifier/TorusModel/ConfinementVortex.lean",
+      "line": 50,
+      "kind": "theorem"
+    },
+    "TorusModel.su3_cutoff_wilson_beta_exact": {
+      "path": "lean/PaperVerifier/TorusModel/StrongSector.lean",
+      "line": 27,
+      "kind": "theorem"
+    },
+    "TorusModel.su3_one_loop_six_flavours": {
+      "path": "lean/PaperVerifier/TorusModel/StrongSector.lean",
+      "line": 17,
+      "kind": "theorem"
+    },
+    "TorusModel.tested_partition_candidate_tradeoff": {
+      "path": "lean/PaperVerifier/TorusModel/PartitionFunctionNoGo.lean",
+      "line": 25,
+      "kind": "theorem"
+    },
+    "TorusModel.transverseProjector_eq": {
+      "path": "lean/PaperVerifier/TorusModel/TransverseProjector.lean",
+      "line": 32,
+      "kind": "theorem"
+    },
+    "TorusModel.transverseProjector_isSymmetricProjection": {
+      "path": "lean/PaperVerifier/TorusModel/TransverseProjector.lean",
+      "line": 57,
+      "kind": "theorem"
+    },
+    "TorusModel.transverseProjector_of_symmetricProjection": {
+      "path": "lean/PaperVerifier/TorusModel/TransverseProjector.lean",
+      "line": 40,
+      "kind": "theorem"
+    },
+    "TorusModel.transverse_covariance_no_longitudinal": {
+      "path": "lean/PaperVerifier/TorusModel/TransverseProjector.lean",
+      "line": 69,
+      "kind": "theorem"
+    },
+    "TorusModel.vertex_addition": {
+      "path": "lean/PaperVerifier/TorusModel/VertexAdditionHomology.lean",
+      "line": 44,
+      "kind": "theorem"
+    },
+    "TorusModel.vortex_terminal_bound": {
+      "path": "lean/PaperVerifier/TorusModel/VortexTerminalBound.lean",
+      "line": 13,
+      "kind": "theorem"
+    },
+    "TorusModel.ward_tail_norm": {
+      "path": "lean/PaperVerifier/TorusModel/WardRemainder.lean",
+      "line": 35,
+      "kind": "theorem"
+    },
+    "TorusModel.ward_transverse_inverse": {
+      "path": "lean/PaperVerifier/TorusModel/WardTransversePole.lean",
+      "line": 37,
+      "kind": "theorem"
+    },
+    "TorusModel.waveLog_eq_log_wave_law": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveDerivatives.lean",
+      "line": 169,
+      "kind": "theorem"
+    },
+    "TorusModel.waveLog_log_area_deriv": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveDerivatives.lean",
+      "line": 153,
+      "kind": "theorem"
+    },
+    "TorusModel.waveLog_log_y_deriv": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveDerivatives.lean",
+      "line": 143,
+      "kind": "theorem"
+    },
+    "TorusModel.waveLog_x_deriv": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveDerivatives.lean",
+      "line": 15,
+      "kind": "theorem"
+    },
+    "TorusModel.waveLog_y_deriv": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveDerivatives.lean",
+      "line": 75,
+      "kind": "theorem"
+    },
+    "TorusModel.wave_law": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveLaw.lean",
+      "line": 118,
+      "kind": "def"
+    },
+    "TorusModel.wave_law_area_bath_coupling": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveDerivatives.lean",
+      "line": 198,
+      "kind": "theorem"
+    },
+    "TorusModel.wave_law_area_scaling": {
+      "path": "lean/PaperVerifier/TorusModel/TorusWaveLaw.lean",
+      "line": 121,
+      "kind": "theorem"
+    },
+    "TorusModel.wave_shape_eq_two_iff": {
+      "path": "lean/PaperVerifier/TorusModel/WaveGeometryStability.lean",
+      "line": 50,
+      "kind": "theorem"
+    },
+    "TorusModel.wave_shape_lower_bound": {
+      "path": "lean/PaperVerifier/TorusModel/WaveGeometryStability.lean",
+      "line": 17,
+      "kind": "theorem"
+    },
+    "TorusModel.zero_index_allows_paired_zero_modes": {
+      "path": "lean/PaperVerifier/TorusModel/ZeroFluxIndex.lean",
+      "line": 14,
+      "kind": "theorem"
+    }
+  },
+  "lean_source_lf_sha256": {
+    "lean/PaperVerifier/TorusModel/AdjacentRightControls.lean": "e8f445715e6d106dcc2c748edd45b749f9af0e6070934d0cd4f3acfdde98801d",
+    "lean/PaperVerifier/TorusModel/AllPairHistoryMarginal.lean": "4371a8798861123ed8ba8445ab778bbdf831a7b0481e4248bb844366eb08eb4d",
+    "lean/PaperVerifier/TorusModel/AppendWordLeakage.lean": "93ef3242bc59c286fa7bb41d5e435a27d81984d20d1662b9d28fa99f06691b35",
+    "lean/PaperVerifier/TorusModel/BufferedConnectivity.lean": "f68c87a69ec13506c6a53014457ff87802258d50a511f5e380eba44d9d1e580c",
+    "lean/PaperVerifier/TorusModel/CatalogueCharge.lean": "a38687f0d1fc4f6360ce94cb0d408a212bed642f9e6ccd5dcd30559cffdded12",
+    "lean/PaperVerifier/TorusModel/ChargeConjugationBlocking.lean": "3ee28f38bf76f80cdbec3410b1bdb26f469f302a64ce0eab4671d2780fcc525a",
+    "lean/PaperVerifier/TorusModel/ClockIncrementBound.lean": "a0de1a0a11f73c0cb0300debf2a31a3c7ab88904f005d30a36714daff6360e25",
+    "lean/PaperVerifier/TorusModel/ClockRegularity.lean": "a385f707da4dcdbfc7eb9f8651e020be4723b78ac76864de97127a1f4ff25710",
+    "lean/PaperVerifier/TorusModel/CombinedWardRemainder.lean": "802e41ddfa30a5c20fc7fb58e854a6e3d5b9c802b8d758d641ca7089f15c0af0",
+    "lean/PaperVerifier/TorusModel/CommonPhysicalBlock.lean": "ac9a94ae67ec9327a9d7bfaa396947bac6601ffaabc2f04f2a9784988e54ff96",
+    "lean/PaperVerifier/TorusModel/ConditionalContinuumCore.lean": "662eea59b9c95cd2288ae26e93d4ec355e53fcb6dc5d6f95b6c9dd5e04723bc2",
+    "lean/PaperVerifier/TorusModel/ConfinementVortex.lean": "0d340e08c35123ce96f6708bed022374351bae537f467e7628bc80196f2864fc",
+    "lean/PaperVerifier/TorusModel/D4.lean": "391780d642660bc3316d70dbd671f4f16c6c9f8d9007f2c59c377d97168745d7",
+    "lean/PaperVerifier/TorusModel/D4ChartAreaUpdate.lean": "3bb91ae417a5c98a77197ba30e7ddd432e5b4c451155ed88aa92f65deeacada8",
+    "lean/PaperVerifier/TorusModel/D4CoexactAxis.lean": "1c3c2e06e434251ee612ef9891f1f8e29c23d065eb878f112e906928ed029a5f",
+    "lean/PaperVerifier/TorusModel/D4DispersionTaylor.lean": "9399f3bc27356e590a073ec9910c7bf4e005e6d2eb1d7ff78af7b01157bab4e7",
+    "lean/PaperVerifier/TorusModel/D4MaxwellForm.lean": "e95fad250f0f9a69da4fa6e2425f99c9efee51d61bfc042f030cea8e14a8be11",
+    "lean/PaperVerifier/TorusModel/D4SourceStatements.lean": "d37befbc6716daa92512a80d66d9ee29aa2b017ac38f8c635142866d00e6f9db",
+    "lean/PaperVerifier/TorusModel/DiracChiralityPairing.lean": "7cdd3ec2fb848ffcd019b0fccee5aee4bdb804f3c484094be66041f1c00cfd5b",
+    "lean/PaperVerifier/TorusModel/ElectroweakBreaking.lean": "8410819939c0c8f0924e716f251880c28b86b2a2c3d265b9cae83cf69a9b4c62",
+    "lean/PaperVerifier/TorusModel/ElectroweakCovariance.lean": "642bc023811e476a6123c7421b459104831bb362e2587fcaed457d71a906d8e2",
+    "lean/PaperVerifier/TorusModel/ElectroweakMassRatios.lean": "49306798310843ff35651b22b8622043e605f4ff422397bbc4c4163a22d5dc0f",
+    "lean/PaperVerifier/TorusModel/ElectroweakPerturbativeKernel.lean": "15aa13da4a56eb53efa465517a9edb9503152aeadb7ae27ad554ef946a244d63",
+    "lean/PaperVerifier/TorusModel/ElectroweakReduction.lean": "3eb672472190188c1a783fe35b6c7043d4c176ec7746b5576fee9c31b7678246",
+    "lean/PaperVerifier/TorusModel/FiniteCompletion.lean": "5b01b815b2e28374b5bc84eef0fcc30671a2b317c19a486d28b772a56496f23a",
+    "lean/PaperVerifier/TorusModel/FiniteConvolution.lean": "f24685561a1728ae70aacf1efa667880b7f5888e9828f05142215b91e52d59c9",
+    "lean/PaperVerifier/TorusModel/FiniteGaussianPartition.lean": "85407a78ca17992b5637e606b3caabd20ed78ff20e4091b20abe5a3a04e92147",
+    "lean/PaperVerifier/TorusModel/FiniteMomentNonidentifiability.lean": "188c57deeb9b8a6b1175c9265538d39760b32d7afdab1a28f1c0e9f5af9adfd9",
+    "lean/PaperVerifier/TorusModel/FinitePoisson.lean": "c4583fd1af055ff6657a3c6731eb9dbd08c24c79863f5c64539668d4d7a78946",
+    "lean/PaperVerifier/TorusModel/FiniteRenyi.lean": "988498ce504798297873b27cbaa0ac67c2beb547013156955748f8bfda80553b",
+    "lean/PaperVerifier/TorusModel/GaussLaw.lean": "051a980ee5840bb46f482755afb7a6b07253b85f320319f4e72d622aae5f7e41",
+    "lean/PaperVerifier/TorusModel/GaussLawFourier.lean": "4cec0e427b1ec9b2b3e8d416fcc88dca21b71f9b15275ef6299138349e779425",
+    "lean/PaperVerifier/TorusModel/GeneralGibbsMeasure.lean": "a63f76fd111f326c873e6ea127fd6e7c04558329e9651252381d1e787f71d2d0",
+    "lean/PaperVerifier/TorusModel/GravitationalNormalisation.lean": "a65604e5c665d072d14d3f9a1e7deee1e6af8fc5a31b89209ab29cf2f5e9d68a",
+    "lean/PaperVerifier/TorusModel/GravityGaugeBridge.lean": "2a7803e1d589ba77499b64bcde7450212927b057c209480bccb2ff11f83d33aa",
+    "lean/PaperVerifier/TorusModel/GravityReflectionPositivity.lean": "25c84c9c7d05a4f0478db304937bd2c5eeece9cdd9e74507ca9a8e42d3c3fe45",
+    "lean/PaperVerifier/TorusModel/GravityTracefreeEinstein.lean": "ec3a17dd521ae04e4f3c0f5db5ada670c035de6067a5a8eee94522a810b0b21f",
+    "lean/PaperVerifier/TorusModel/HartmanWatsonMixture.lean": "97cceea683ddf0b39054b54083ff4e7b6ddc7f858aaa776f4bfc49cb99a2a730",
+    "lean/PaperVerifier/TorusModel/HeckeD4Comparison.lean": "19ad25c4396bc24bebc8b50b5b04eae8dfd0850e8c87049c974221d6ad1c70d6",
+    "lean/PaperVerifier/TorusModel/HelicalPair.lean": "870ac5c59d71574c0041b577ea636d73ef6bd4565f4de87f840641db2abb70a0",
+    "lean/PaperVerifier/TorusModel/HexagonalModePairing.lean": "e12cbc9e966269f3760c80b77976bb81f1b783f2ac0b516409b1ce2cd035bc68",
+    "lean/PaperVerifier/TorusModel/HistoryBlockingRatio.lean": "69da3bbc81904a6e33d166e59012ead855c0d858c2b748f87568705555e4546e",
+    "lean/PaperVerifier/TorusModel/HistoryRGContraction.lean": "18502f058c78878a064937764e34445ac187f9650ea5f21a74caed42d987c064",
+    "lean/PaperVerifier/TorusModel/HoleHolonomy.lean": "95b4d752c38484bb9a97915ebb973370cdc397bbac5dfc4a53d036f8ff75cc8f",
+    "lean/PaperVerifier/TorusModel/HoleHolonomyDisintegration.lean": "1906c8fb7d8514da23774c399f53c0fc2dc5b31c60b75b21245e339ee83ed90c",
+    "lean/PaperVerifier/TorusModel/HoleHolonomySubtorus.lean": "90e1dca84987b34935ba8c900177a745f3a54d770266fe4a3c984c112af0c984",
+    "lean/PaperVerifier/TorusModel/HyperchargeRay.lean": "97596e5e93d7b1a884f9c55cc25c92e450597cf616cdec1cdd3bf49936051283",
+    "lean/PaperVerifier/TorusModel/IntegerVolumeLaplacian.lean": "bcd14ff2d218a133374cfe04be262d7c36789fade2ca431c55e0e99bd00e5873",
+    "lean/PaperVerifier/TorusModel/Isotropy.lean": "0582d0b40258ba2e8e4c57430bd66af6f734403abe5a1ff69e3028c41dd2d27e",
+    "lean/PaperVerifier/TorusModel/IsotropyConcrete.lean": "bb19ce8077cf1f32431b8c4f7a7c38074a94827b1ae20ccd47e11a31983fd71c",
+    "lean/PaperVerifier/TorusModel/IsotropyPoisson.lean": "8d1cce6cbad187f5d49a1742e67d30fb7ec573c7cf4e477509be593f5b090ee5",
+    "lean/PaperVerifier/TorusModel/JointHistoryClockBlocking.lean": "b0312536575165f2b4d488942fe0c640fdb0192e30904bebef931a8e648a4cd1",
+    "lean/PaperVerifier/TorusModel/LinkBlocking.lean": "02cf97a69968d83fa0437b06e183b6349a04c173eb340712fe621ba4790b1874",
+    "lean/PaperVerifier/TorusModel/LorentzSignature.lean": "ec83d6bfe255d1f4982272f1ff3b3118dd5579dd0e570d626de50040935c72f7",
+    "lean/PaperVerifier/TorusModel/Matter.lean": "eb4b9bca3e43128ffb89ac30e6e64313a358bc02fdb27db9ce8bcc438d74dd6e",
+    "lean/PaperVerifier/TorusModel/MatterPropagatorWalk.lean": "7ca159c342af13def5681cd7205f426cacf8237db495061506667ee961bf4f4a",
+    "lean/PaperVerifier/TorusModel/MinimalCompletion.lean": "f59b72d5182f58667fa3303d5b6e0902b66e3b83fa32cac4c7ed0e144aca377a",
+    "lean/PaperVerifier/TorusModel/MixedCarrierRank.lean": "86c7257c8ac3fc8260e94b60bf019dd3e7bc0700e16f3935812e10e0ed8d4a1f",
+    "lean/PaperVerifier/TorusModel/ModelDefinitions.lean": "7d583c199614d345db5d068936c2b1a0843d080e0c61aa1d7bd5d00f0745c779",
+    "lean/PaperVerifier/TorusModel/NoExtraU1.lean": "e8d05f6359001580f02c55876930199a235a1b6424814c17ee40a496e33532a6",
+    "lean/PaperVerifier/TorusModel/NoGravitonMass.lean": "7fe3f53ef4c34f0ba16ecb0e264e7de7bd58fa58c6d29e3bc9026686ba5e708e",
+    "lean/PaperVerifier/TorusModel/Node.lean": "adee7c1e5862d60e24be3a99c3237eb2a20667a7471922fc5f86ad257e4036cf",
+    "lean/PaperVerifier/TorusModel/PartitionFunctionNoGo.lean": "22e9f8e1736002f6ee4448d9699ecc2e01ae79f490836f9cf67fcca4b713dbb1",
+    "lean/PaperVerifier/TorusModel/PerSampleLowerBound.lean": "c8441da9296d449c4989ee6b8103f250e2d2c636c13eb2aadc47c8b4c07f46dd",
+    "lean/PaperVerifier/TorusModel/PeriodicCoexactCompactness.lean": "cdb9a69d7a6bda4c420616b39ee910ba2154e7115e3e541d34bd4dd13d3dff4d",
+    "lean/PaperVerifier/TorusModel/PeriodicTransverseRank.lean": "416a5cb269ffcabaab6854aa0529b6958fe548d998052ad998146dc3f73a6c83",
+    "lean/PaperVerifier/TorusModel/PoissonPointProcess.lean": "871cf2ca4d1c3181cd7ed57af3ad9aa5ef3eaca86c7ac8a8afc9a308bc8c4fa2",
+    "lean/PaperVerifier/TorusModel/PolarLinkReflectionPositivity.lean": "bf2b0ba365a0a8aece74bdb5b65a8cde72ff21539e225ab537ea06786a2fa80b",
+    "lean/PaperVerifier/TorusModel/PrimeRelationClock.lean": "790eff8f0ec38343c72f4152020abc4ad50b467395a59c44e10ba1d6863c57e5",
+    "lean/PaperVerifier/TorusModel/ProkhorovOSLimit.lean": "f1852f4c113a680190fba974bb9d800ea7683a811ae67960976b7931db0992ea",
+    "lean/PaperVerifier/TorusModel/PushforwardFaithfulness.lean": "606c7380a8040da0582c0de51c6bb4bacdac3ccd6f53186cfdce00a7a1e0dac4",
+    "lean/PaperVerifier/TorusModel/RankOneDefect.lean": "8a53c34137c95610d203eaee145daebf2417c15a90d7c173e8ff328fc7e47f51",
+    "lean/PaperVerifier/TorusModel/ReflectionPositiveLimit.lean": "6a89ba629e49fe193b6b6e0ad9df17441d9a94b2438489405fc7bb64614cda14",
+    "lean/PaperVerifier/TorusModel/RepresentationStabilizer.lean": "97797c67c686a74ed8a0257a34c65e360b558135fc83d922d96447ece2d57ed4",
+    "lean/PaperVerifier/TorusModel/Resonance.lean": "226586e8f7e49adcae990c97c061a91197f9a4bd5dc381f46a21a99a7ddbd20b",
+    "lean/PaperVerifier/TorusModel/ScalarTensorIntertwiner.lean": "cad259e7b5e8bac60df7d4e8e825803c122a2a5112049cb9ba5e6c8e65ac4fe6",
+    "lean/PaperVerifier/TorusModel/SchurPhysicalCovariance.lean": "b0cede252c89dfa32f87ae99877fe35ebe13470f7644b8b4cd172ff24a8e18ab",
+    "lean/PaperVerifier/TorusModel/SignedRootClock.lean": "2a28292f57a1c384f39e44d8f3d28932a730b500bb141c9d7ddee18d72d03e85",
+    "lean/PaperVerifier/TorusModel/SimultaneousRetention.lean": "c1ec0121ba5a7f3da078bb73ce0efad63021e5baf470b9b93b586792213f0a87",
+    "lean/PaperVerifier/TorusModel/SourceAxis.lean": "054b64c102e1d93b5dde58d10907b364d26a72c44e528045a80e47bcbb324fd0",
+    "lean/PaperVerifier/TorusModel/SourceCompletionNonIdentifiability.lean": "62be223d113d0ccfd2b361d2ef52cb3304139e298059449615056983e38dd2d9",
+    "lean/PaperVerifier/TorusModel/SourceCompletionWitnesses.lean": "f0ec7df8d174d4b2b8ff886380e1f1b144c86f4b49ade6a8293b8dddd115c9aa",
+    "lean/PaperVerifier/TorusModel/SourceNoGo.lean": "de26c327c524661593462fe819758d252ed44f746a954d02c187918f89098df3",
+    "lean/PaperVerifier/TorusModel/SourceReflections.lean": "22e7eecab139931afcee6ef2d77e85668f0e29c2b922fdc38f27351c52a12407",
+    "lean/PaperVerifier/TorusModel/SourceWeight.lean": "8b301f6d7065837f39c694ecec6955b74fc4dc1e9e96dcebe0bf665ff85352dd",
+    "lean/PaperVerifier/TorusModel/StrongSector.lean": "55b7a95686f653cd807b14c019347c22f058e6aed0ff75bc9a98c80f5548c739",
+    "lean/PaperVerifier/TorusModel/TorusWaveDerivatives.lean": "aefbd5ecfdafaaed6fc15446a9f49d9d71393c5cb5536c82b19fbd07f02be37a",
+    "lean/PaperVerifier/TorusModel/TorusWaveLaw.lean": "9409f9b3e57a5238d796955e253ceabb08fefcc52c800008bc5660e66d0ecfea",
+    "lean/PaperVerifier/TorusModel/TransitiveModeSelection.lean": "2d9eebafeef60dab49cb7de5ede3d6beec8dd08672d2d85a95fdc1cc4b5f1161",
+    "lean/PaperVerifier/TorusModel/TransverseProjector.lean": "d7f5652b86d4e7df60917432b0cd0d4fe32488068a6b49f09745620610c07ab4",
+    "lean/PaperVerifier/TorusModel/TrialityIntertwiner.lean": "ce9ab6cb947643b0b7b7364a909b1fabfee317c572020a52dfae0a5015009488",
+    "lean/PaperVerifier/TorusModel/VariationalRayleighSqueeze.lean": "feddbb944a1e24eb4736080df3565f18df07eb5f5d237e5aa7e5530b5c01a3ed",
+    "lean/PaperVerifier/TorusModel/VertexAdditionHomology.lean": "169c4107b5d78c46c40b2d857e68440efce9bc61c7798cdca56212dd67237a48",
+    "lean/PaperVerifier/TorusModel/VortexTerminalBound.lean": "2e43566f5071c76fa3aafd9d75bda87a98b6689d37d6088f751a28fc7bc8bd5a",
+    "lean/PaperVerifier/TorusModel/WardRemainder.lean": "d4caf8edf92894b882ed8b78a290a370264da328e34fc9e9793984dc0bd16c77",
+    "lean/PaperVerifier/TorusModel/WardTransversePole.lean": "9f8b12144fd0f80f5d19749052fa37cb762ebdd9138b6869867a213cb5835bd5",
+    "lean/PaperVerifier/TorusModel/WaveGeometryStability.lean": "57a877253137217420076155f786925c75793d7dabc91a60c6be0a8022d2515d",
+    "lean/PaperVerifier/TorusModel/WaveRotor.lean": "1089552eb368b8fa7fcf697820fb650a2fd001964f3584943fa98be196534986",
+    "lean/PaperVerifier/TorusModel/WrappedStackCharge.lean": "2bd1fa2b06bd5885f916173f4586438d587d4805bfc262790cf408d3bab86f3f",
+    "lean/PaperVerifier/TorusModel/ZeroFluxIndex.lean": "5afdd05a0dc7beb15010d5bbce109083328017715cde2546b88974081dd59caa"
+  },
+  "schema": "torus-node-prd-v2-interface-v2",
+  "paper_basis": "PRD v2",
+  "main_entry": "en/main.tex",
+  "auxiliary_file": {
+    "path": "en/main.aux",
+    "sha256": "63035ce22948b01f13fac8a280e642e46d0eb24addcfd2c7cc1960be80be82c8"
+  },
+  "theorem_surface_sha256": "0ed3fe94fb5e9543f3e11887656624f8a57214e387d12bb9f9d2de4312fe6b62",
+  "statement_evidence": {
+    "def:node": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "hyp:WP": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:wilsonphoton"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "hyp:EW": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:ewgap"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "hyp:YM": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:YM"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "hyp:RP": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:unitarity"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:poisson": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:renyi": {
+      "adjacent_proof": {
+        "first_line": 120,
+        "last_line": 122,
+        "sha256": "f5be3ae372679490caea9107f98b8d6ae5c2101c635009ed2e3d4f426a5ea392"
+      },
+      "named_prerequisites": [
+        "def:poisson"
+      ],
+      "cross_references": [
+        "def:poisson",
+        "appD:poisson-characterisation"
+      ],
+      "cited_literature": [
+        "Renyi1967"
+      ],
+      "additional_proofs": []
+    },
+    "lem:mapping": {
+      "adjacent_proof": {
+        "first_line": 132,
+        "last_line": 185,
+        "sha256": "770635f14674a9cc712e48dc052dba58c8fe2931d2ebf737c89570d044f67a5f"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [
+        "Kingman1993"
+      ],
+      "additional_proofs": []
+    },
+    "lem:indep": {
+      "adjacent_proof": {
+        "first_line": 192,
+        "last_line": 194,
+        "sha256": "0aef6d6dd75093f74aeb9c035a34b8880fc5b4003de3ec37340e1c897ca67729"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:d4chart": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:d4chart": {
+      "adjacent_proof": {
+        "first_line": 236,
+        "last_line": 241,
+        "sha256": "2277dd421085f4926507cb8097432aec13378deba5ee92a28de11ea71e30a22d"
+      },
+      "named_prerequisites": [
+        "def:d4chart"
+      ],
+      "cross_references": [
+        "def:d4chart"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:weight": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:sectors": {
+      "adjacent_proof": {
+        "first_line": 273,
+        "last_line": 279,
+        "sha256": "cf493fe17747b74890689783d45166861be03d22cf1e549841be91f6423972f6"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "cor:axis": {
+      "adjacent_proof": {
+        "first_line": 286,
+        "last_line": 297,
+        "sha256": "7d6ddfa837fa661162b2b31611cc5b9ccd17cca1c96b22cce89f693f6725aa1c"
+      },
+      "named_prerequisites": [
+        "prop:sectors"
+      ],
+      "cross_references": [
+        "prop:sectors"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:literal": {
+      "adjacent_proof": {
+        "first_line": 331,
+        "last_line": 347,
+        "sha256": "30475ec85b59ed3efa48717c9a50665f5e9a73728a390ab56eefc6e0a6261137"
+      },
+      "named_prerequisites": [
+        "prop:heckeD4"
+      ],
+      "cross_references": [
+        "prop:heckeD4",
+        "sec:source-continuum"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:simultaneous-history-coframe": {
+      "adjacent_proof": {
+        "first_line": 370,
+        "last_line": 379,
+        "sha256": "5f2114b4616016448fc9647a3db7c2311adc60a5b9c20c7f7f2f92d7ca55a4c7"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:canonical-source": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:canonical-fields": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "tab:vacua"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:canonical-action": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "def:canonical-fields",
+        "sec:weak",
+        "prop:minimal-completion-data",
+        "sec:unitarity"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:joint-history-clock-blocking": {
+      "adjacent_proof": {
+        "first_line": 385,
+        "last_line": 415,
+        "sha256": "3d26a7bea0062a8f282c88bbc47996ed6b1ccf46322e7e02fe26527486c24759"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:canonical-finite": {
+      "adjacent_proof": {
+        "first_line": 693,
+        "last_line": 709,
+        "sha256": "c213a0f9f319e8efaeb6a1f6ea2e2df0f03659ae6185e6556385c51579ab8e92"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:history-fibre"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:history-ratio-nonamplification": {
+      "adjacent_proof": {
+        "first_line": 728,
+        "last_line": 740,
+        "sha256": "244a0f29dab50603aedc3436f4a832b62d5715cea4e7dcdb001870298a590d57"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:history-markov-semigroup"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:canonical-clock-increment": {
+      "adjacent_proof": {
+        "first_line": 761,
+        "last_line": 779,
+        "sha256": "85ea59187525e577ec9059cc86365d033a40d6ac8db81a035545238097c930e7"
+      },
+      "named_prerequisites": [
+        "def:canonical-action"
+      ],
+      "cross_references": [
+        "def:canonical-action"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:canonical-clock-tightness": {
+      "adjacent_proof": {
+        "first_line": 804,
+        "last_line": 857,
+        "sha256": "190b515826ec8f2615b41534ec95054c689a31a0c86702e40a644b5b8dc0d6ca"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:dim4": {
+      "adjacent_proof": {
+        "first_line": 45,
+        "last_line": 51,
+        "sha256": "51083b516175eadb9292a2b029b668ffff2aa0d85cdb1ac6b23503c7a1c10f9e"
+      },
+      "named_prerequisites": [
+        "def:node",
+        "ax:I"
+      ],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "cor:modular-orbifold": {
+      "adjacent_proof": {
+        "first_line": 62,
+        "last_line": 74,
+        "sha256": "19a3d30ad415e0084366729b9ea916f63c1c76aa42036d412d7fb050483933ee"
+      },
+      "named_prerequisites": [
+        "thm:dim4",
+        "ax:I"
+      ],
+      "cross_references": [
+        "ax:I"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:beta1": {
+      "adjacent_proof": {
+        "first_line": 97,
+        "last_line": 99,
+        "sha256": "084f8860875c31286b20720b82a2fab8e9b337e171dc85b61588fb4d81fe1ab7"
+      },
+      "named_prerequisites": [
+        "def:weight"
+      ],
+      "cross_references": [
+        "def:weight",
+        "cor:axis"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:layers": {
+      "adjacent_proof": {
+        "first_line": 126,
+        "last_line": 140,
+        "sha256": "a75e1366074166873d71e441356e177803f9cee3fe06810654b7fb082707c2e7"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "rem:timeframe"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:RP": {
+      "adjacent_proof": {
+        "first_line": 165,
+        "last_line": 180,
+        "sha256": "62bdcbef85829795eeaa5e049280b88fc49b75b05804afbff14ed6d24f3df16b"
+      },
+      "named_prerequisites": [
+        "lem:layers"
+      ],
+      "cross_references": [
+        "def:canonical-action",
+        "lem:layers"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:signature": {
+      "adjacent_proof": {
+        "first_line": 211,
+        "last_line": 222,
+        "sha256": "711907f74e545f640cac84a71abcdf40260e5572f9d8689adc60321dd8a81e84"
+      },
+      "named_prerequisites": [
+        "thm:RP",
+        "thm:beta1"
+      ],
+      "cross_references": [
+        "thm:RP",
+        "appD:osterwalder-schrader",
+        "thm:beta1"
+      ],
+      "cited_literature": [
+        "OS1973",
+        "OS1975"
+      ],
+      "additional_proofs": []
+    },
+    "thm:annealedRP": {
+      "adjacent_proof": {
+        "first_line": 249,
+        "last_line": 268,
+        "sha256": "c0f89e7c93bd57cdd71e146150af77e32bdc8aeff75243d6ae656ad6e4da2a8f"
+      },
+      "named_prerequisites": [
+        "thm:RP"
+      ],
+      "cross_references": [
+        "lem:layers",
+        "thm:RP"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:lightcone": {
+      "adjacent_proof": {
+        "first_line": 297,
+        "last_line": 316,
+        "sha256": "e91c29d9eda92d0b4714391e4944b9439a49b26f9672d6c3d64e177e655aaad7"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:D4quartic": {
+      "adjacent_proof": {
+        "first_line": 344,
+        "last_line": 350,
+        "sha256": "541c8741b34c6f2a37155a3664e6e8738c283484f660c1b9259c98132f60ed88"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "rem:timeframe"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:poissonLorentz": {
+      "adjacent_proof": {
+        "first_line": 358,
+        "last_line": 360,
+        "sha256": "b41354176df54bbf55a8f9350fff473f1adbb38d70e178a18f7a3a7ec7fc54ce"
+      },
+      "named_prerequisites": [
+        "def:poisson",
+        "thm:beta1"
+      ],
+      "cross_references": [
+        "hyp:RP",
+        "thm:beta1",
+        "lem:mapping"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:relDiff": {
+      "adjacent_proof": {
+        "first_line": 52,
+        "last_line": 54,
+        "sha256": "72aac46abfd784b29b7d85db0a00f4315c1b5a6f1d2b46ec6648f10376196ad3"
+      },
+      "named_prerequisites": [
+        "def:poisson",
+        "lem:mapping"
+      ],
+      "cross_references": [
+        "lem:mapping"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "cor:nomass": {
+      "adjacent_proof": {
+        "first_line": 65,
+        "last_line": 67,
+        "sha256": "1f79bb2cda566aa80e2205667a7d8a0e9891cdc3048e1ee87b0889281ffdc4f0"
+      },
+      "named_prerequisites": [
+        "ax:M",
+        "thm:relDiff"
+      ],
+      "cross_references": [
+        "ax:M",
+        "thm:relDiff"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "cor:artifact": {
+      "adjacent_proof": {
+        "first_line": 75,
+        "last_line": 77,
+        "sha256": "8537c8dc9abe21a002867279f49511f0b493d7444ee9a04082a49bb881eb2b2b"
+      },
+      "named_prerequisites": [
+        "ax:M",
+        "thm:relDiff",
+        "cor:nomass"
+      ],
+      "cross_references": [
+        "cor:nomass"
+      ],
+      "cited_literature": [
+        "ABGV2006"
+      ],
+      "additional_proofs": []
+    },
+    "num:fixed-crystal-comparison": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "app:codes",
+        "cor:artifact"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:gravity": {
+      "adjacent_proof": {
+        "first_line": 108,
+        "last_line": 138,
+        "sha256": "666e57793a67e1158acde6c2f2c659cd8095165da7783ddf0032614f9cb77bf4"
+      },
+      "named_prerequisites": [
+        "ax:M",
+        "thm:dim4",
+        "thm:relDiff",
+        "cor:nomass"
+      ],
+      "cross_references": [
+        "ax:M",
+        "lem:walk",
+        "appD:lovelock",
+        "cor:nomass"
+      ],
+      "cited_literature": [
+        "Lovelock1971",
+        "Weinberg1972"
+      ],
+      "additional_proofs": []
+    },
+    "num:d4-regulator-sign-tensor": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:noWW": {
+      "adjacent_proof": {
+        "first_line": 154,
+        "last_line": 158,
+        "sha256": "62fe9ef55bb57e5b1e715ccca8998d00060c754b43df6dc883046a1ffb4f2a44"
+      },
+      "named_prerequisites": [
+        "thm:relDiff",
+        "thm:poissonLorentz"
+      ],
+      "cross_references": [
+        "lem:mapping",
+        "thm:poissonLorentz",
+        "appD:weinberg-witten"
+      ],
+      "cited_literature": [
+        "WW1980"
+      ],
+      "additional_proofs": []
+    },
+    "prop:bridge": {
+      "adjacent_proof": {
+        "first_line": 193,
+        "last_line": 230,
+        "sha256": "b4b319d3a056d5f59f83e0c78ed22cd4bb37f9e920730d670c7429579697bb5a"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "tab:vacua"
+      ],
+      "cited_literature": [
+        "Sakharov1967"
+      ],
+      "additional_proofs": []
+    },
+    "prop:BH": {
+      "adjacent_proof": {
+        "first_line": 241,
+        "last_line": 266,
+        "sha256": "694142c2292083890a1902893b3a6995c128e0c150e2191457a413eae1ccb4b6"
+      },
+      "named_prerequisites": [
+        "prop:bridge"
+      ],
+      "cross_references": [
+        "prop:bridge",
+        "app:codes"
+      ],
+      "cited_literature": [
+        "Jacobson1994",
+        "SU1994"
+      ],
+      "additional_proofs": []
+    },
+    "num:regularised-entropy": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:dynGR": {
+      "adjacent_proof": {
+        "first_line": 301,
+        "last_line": 326,
+        "sha256": "9d8ad8c4c55eddeb0a23a81fc32e4cd8879f4edb854b54cef2df0d25f7d9646a"
+      },
+      "named_prerequisites": [
+        "ax:M",
+        "thm:relDiff",
+        "thm:gravity",
+        "prop:lightcone"
+      ],
+      "cross_references": [
+        "ax:M",
+        "thm:gravity",
+        "prop:lightcone",
+        "eq:gravity-tracefree",
+        "eq:einstein-field-equation",
+        "thm:source-continuum"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:vector-residue": {
+      "adjacent_proof": {
+        "first_line": 464,
+        "last_line": 492,
+        "sha256": "0e7ff9a846dd3eb3d6e1e67559825e9cd8b3d864a2d60bed125cb357ca9cb208"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "lem:weyl",
+        "lem:fibring",
+        "lem:schur",
+        "app:fibred-hs"
+      ],
+      "cited_literature": [],
+      "additional_proofs": [
+        {
+          "source": "en/A2_continuum_proofs.tex",
+          "first_line": 153,
+          "last_line": 176,
+          "sha256": "ecdda0e0f2f62864b3631c50b835cd1e251009230b86635cb58bfc4b4b88251d",
+          "paper_labels": [
+            "thm:vector-residue"
+          ],
+          "cited_paper_labels": [
+            "lem:schur",
+            "eq:vector-residue-variational",
+            "lem:weyl"
+          ]
+        }
+      ]
+    },
+    "prop:GRP": {
+      "adjacent_proof": {
+        "first_line": 540,
+        "last_line": 542,
+        "sha256": "eec0cc945e18890070ce40d75cce329baa13ce4ea3ad5ddaa774fba96e277637"
+      },
+      "named_prerequisites": [
+        "ax:M"
+      ],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:intvol": {
+      "adjacent_proof": {
+        "first_line": 557,
+        "last_line": 559,
+        "sha256": "d21f2fc265d5b2a3858e3b533ea2531c81146fab62b9cf5dfde340dde66d14fa"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:bounce-recombination": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:moveop": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "prop:sectors"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:Pspec": {
+      "adjacent_proof": {
+        "first_line": 58,
+        "last_line": 64,
+        "sha256": "2015fa74a5e2046ab5bb83923bf59b009df63e73c5bf9edda4dcd0a899879531"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:gauge": {
+      "adjacent_proof": {
+        "first_line": 97,
+        "last_line": 101,
+        "sha256": "9b179310c8957b997ac69e28e4a53d2232782a64fb998b2773ed669925d6238c"
+      },
+      "named_prerequisites": [
+        "prop:Pspec",
+        "con:vacuum"
+      ],
+      "cross_references": [
+        "con:vacuum",
+        "prop:Pspec",
+        "thm:induced",
+        "sec:matter"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:adjacent-right-controls": {
+      "adjacent_proof": {
+        "first_line": 194,
+        "last_line": 206,
+        "sha256": "d5453daf3135eaedd3e2dad0852cc1834f1fd1b3f575e2fd62674b319c5932b3"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:left-marked-history-hamiltonian",
+        "app:codes"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:source-polar-links": {
+      "adjacent_proof": {
+        "first_line": 240,
+        "last_line": 250,
+        "sha256": "98b84a49a4728067a14f1ecc50b535386752cd8859049bc2b11fca208bf63538"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:source-polar-link",
+        "eq:polar-link-source-matrix",
+        "app:codes"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:haar-blocking-limit": {
+      "adjacent_proof": {
+        "first_line": 287,
+        "last_line": 309,
+        "sha256": "1fd72979404b1fec297db7fd034173b3033b56721c71f9e6ca729076c6a9cc2c"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [
+        "Hall2015",
+        "KawadaIto1940"
+      ],
+      "additional_proofs": []
+    },
+    "prop:polar-link-classical-scaling": {
+      "adjacent_proof": {
+        "first_line": 367,
+        "last_line": 378,
+        "sha256": "08f71c28585cd6773c0d77f0b7a4ca67c1c2883cab8360a5b5d1e7cdc357f750"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:polar-link-source-matrix"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:wave": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:waveuse": {
+      "adjacent_proof": {
+        "first_line": 412,
+        "last_line": 421,
+        "sha256": "b9ecdd21a01380aec66494d1257b6d485322de0425bf50d9260fe11161bd8924"
+      },
+      "named_prerequisites": [
+        "def:wave"
+      ],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:historyRG": {
+      "adjacent_proof": {
+        "first_line": 430,
+        "last_line": 446,
+        "sha256": "ee7a06a5fa476ec7f689f9882aa83d2e681cb59987af8a9aa0bd034d5551c175"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-historyRG"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:append-word-leakage": {
+      "adjacent_proof": {
+        "first_line": 469,
+        "last_line": 477,
+        "sha256": "bf2615e691dcfea1d88d4abea1bffc7b8c1a80247f34698ffb1e82c200a5257d"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:all-pair-history-marginal": {
+      "adjacent_proof": {
+        "first_line": 506,
+        "last_line": 529,
+        "sha256": "794bceeadf1a267a3e9bb28026a9e7471cb966fe88c16f1e1c4a8c3463e9cf13"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:S2lift": {
+      "adjacent_proof": {
+        "first_line": 560,
+        "last_line": 578,
+        "sha256": "43338fc24577839b8af1bd45a58625f6d2ba74a72ae1081fae268081e0c5c07a"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-S2lift"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:induced": {
+      "adjacent_proof": {
+        "first_line": 598,
+        "last_line": 608,
+        "sha256": "d2f08f01a07621cbfe43da29a9593cc3ffdc2af053fd01aeb046034d66c808ee"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:walk": {
+      "adjacent_proof": {
+        "first_line": 615,
+        "last_line": 617,
+        "sha256": "c5753083be352535da43d2f10f695b6bb00187fcacbb5008e7aea46487e4177b"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "con:vacuum": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "rem:three"
+      ],
+      "cited_literature": [
+        "IMR2001"
+      ],
+      "additional_proofs": []
+    },
+    "thm:generations": {
+      "adjacent_proof": {
+        "first_line": 650,
+        "last_line": 656,
+        "sha256": "dcf0b1d5d2987fc49c9c09625b69b74129b9dc96a508447ec03e49c897b43570"
+      },
+      "named_prerequisites": [
+        "ax:D",
+        "thm:gauge",
+        "con:vacuum"
+      ],
+      "cross_references": [
+        "con:vacuum"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:vacua": {
+      "adjacent_proof": {
+        "first_line": 752,
+        "last_line": 782,
+        "sha256": "57aaf886684b67a904073d88a12d1f9b5100a20ca64ccec6d041ad126af1386c"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "con:vacuum",
+        "appD:der-vacua"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:history-hypercharge": {
+      "adjacent_proof": {
+        "first_line": 811,
+        "last_line": 825,
+        "sha256": "69dc61d8b8f84a86c4546e111332e59bf1172a76a16ec2ec41614f05895de7ff"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:noExtraU1": {
+      "adjacent_proof": {
+        "first_line": 913,
+        "last_line": 943,
+        "sha256": "44fa8f54bf68c4692ebd283d0096cb765260b65fa54ea6d8feac4024d7a91824"
+      },
+      "named_prerequisites": [
+        "prop:vacua"
+      ],
+      "cross_references": [
+        "appD:der-vacua",
+        "con:vacuum",
+        "tab:calculation-index"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:boundary": {
+      "adjacent_proof": {
+        "first_line": 953,
+        "last_line": 955,
+        "sha256": "1129aadb6c57d18eb129b0a21b5a8605ac6fec4243bd3f97bb88c8fa217f7c7b"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-boundary"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:reverse": {
+      "adjacent_proof": {
+        "first_line": 965,
+        "last_line": 974,
+        "sha256": "9847e067e69d2be9d20130d58a61614a968b0179f1ee28caae692235a59cc2fb"
+      },
+      "named_prerequisites": [
+        "thm:boundary"
+      ],
+      "cross_references": [
+        "appD:der-boundary"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:helical": {
+      "adjacent_proof": {
+        "first_line": 26,
+        "last_line": 28,
+        "sha256": "96b3421bf672ae16f8d266e8ac2c6c06fc43bdba8c3267e868ba4b17224b901f"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:resonance": {
+      "adjacent_proof": {
+        "first_line": 38,
+        "last_line": 40,
+        "sha256": "394708d530aac8d443a54f4783996dd12a1dd2a183e297ef0f662b52322a95eb"
+      },
+      "named_prerequisites": [
+        "prop:Pspec",
+        "prop:waveuse"
+      ],
+      "cross_references": [
+        "prop:waveuse",
+        "prop:Pspec"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "con:wave": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:wavestab": {
+      "adjacent_proof": {
+        "first_line": 68,
+        "last_line": 78,
+        "sha256": "ed5acc9f957d7bf8accd43ba4f11969873a53909321f438b2c49d505e07f2f91"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "con:wave",
+        "appD:dobrushin-jentzsch"
+      ],
+      "cited_literature": [
+        "Jentzsch1912"
+      ],
+      "additional_proofs": []
+    },
+    "con:rotor": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "con:wave"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:rotor": {
+      "adjacent_proof": {
+        "first_line": 136,
+        "last_line": 144,
+        "sha256": "efdf29df43ce554abf7bf7e09e53aae76214c0f016284c25a420b5796f8b4e29"
+      },
+      "named_prerequisites": [
+        "prop:wavestab"
+      ],
+      "cross_references": [
+        "con:rotor",
+        "prop:wavestab"
+      ],
+      "cited_literature": [
+        "Kato1995"
+      ],
+      "additional_proofs": []
+    },
+    "nogo:chiral": {
+      "adjacent_proof": {
+        "first_line": 165,
+        "last_line": 167,
+        "sha256": "ed73c7d358ee834d0f54b2b8392b6bbc20623e217fed6f94602b5ec57800b790"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:weinberg-witten",
+        "appD:cauchy-crofton"
+      ],
+      "cited_literature": [
+        "AtiyahSinger1968",
+        "Lee2012",
+        "Lee2018"
+      ],
+      "additional_proofs": []
+    },
+    "nogo:spin2": {
+      "adjacent_proof": {
+        "first_line": 172,
+        "last_line": 174,
+        "sha256": "410258c0dab94a8bdca603fa5772baa2ce87b0222b931cb7bce0a7369abae438"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "nogo:hexagonal-generations": {
+      "adjacent_proof": {
+        "first_line": 180,
+        "last_line": 191,
+        "sha256": "dd0915456509ebcd96356759a2a04d5f51693d6f78ef14360835cf6bf662e7bf"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "nogo:breathing-higgs": {
+      "adjacent_proof": {
+        "first_line": 196,
+        "last_line": 205,
+        "sha256": "c4d0d1dc1c6dc7ff3fd80c78bd0253b3ca2128f7304c9f3ba3c6bc4dda7f5bec"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "nogo:triality": {
+      "adjacent_proof": {
+        "first_line": 212,
+        "last_line": 227,
+        "sha256": "5c1ada55775c8aac62e90222c9952a35947ff52e3e44a4a023e33d88c7f99693"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "ax:D"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "nogo:partition-function-combinations": {
+      "adjacent_proof": {
+        "first_line": 235,
+        "last_line": 252,
+        "sha256": "cc3716472ec94866d46064a4a19003cf79b7c3f763a6e17c1783b6489583611b"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "thm:relDiff"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:maxwell": {
+      "adjacent_proof": {
+        "first_line": 38,
+        "last_line": 81,
+        "sha256": "c34725f961ecd1fe57917e18f37a9b03bf1302de7b71d9dc9c1a24dc03f79820"
+      },
+      "named_prerequisites": [
+        "thm:induced"
+      ],
+      "cross_references": [
+        "thm:induced"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:nonconf": {
+      "adjacent_proof": {
+        "first_line": 97,
+        "last_line": 143,
+        "sha256": "acf637e3bb4eb8c64f24bb6de3d719dea4933dc9243ba9ce3209dba08b8af099"
+      },
+      "named_prerequisites": [
+        "thm:villain"
+      ],
+      "cross_references": [
+        "thm:villain",
+        "appD:der-nonconf",
+        "appD:frohlich-spencer",
+        "lem:HW",
+        "hyp:WP"
+      ],
+      "cited_literature": [
+        "FS1982"
+      ],
+      "additional_proofs": []
+    },
+    "lem:GL": {
+      "adjacent_proof": {
+        "first_line": 153,
+        "last_line": 154,
+        "sha256": "1b0aa6a50f23fd7afe2b6d6126de4f06f523653c37cbc14a4627bf79bfcdd8f8"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:d4-coexact-symbol-counterexample": {
+      "adjacent_proof": {
+        "first_line": 205,
+        "last_line": 246,
+        "sha256": "405e40f6be31efea05ef92e25c7392264380db2bb2d6d88514dc471084242156"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "thm:periodic-rellich",
+        "app:codes"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:d4-coexact-uniform": {
+      "adjacent_proof": {
+        "first_line": 262,
+        "last_line": 313,
+        "sha256": "1d11b86d3fede0b046d63517dc00b0fd79584775157a71acd0ff6baf813fd4ad"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "app:codes"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:villain": {
+      "adjacent_proof": {
+        "first_line": 333,
+        "last_line": 339,
+        "sha256": "d592c1392d68c7f04b061c7d76fa95d2f07252244f969af37d6ddfa3c266a179"
+      },
+      "named_prerequisites": [
+        "thm:maxwell",
+        "lem:GL"
+      ],
+      "cross_references": [
+        "appD:frohlich-spencer",
+        "lem:GL"
+      ],
+      "cited_literature": [
+        "Villain1975",
+        "FS1982",
+        "Arb",
+        "Coxeter1973"
+      ],
+      "additional_proofs": []
+    },
+    "lem:HW": {
+      "adjacent_proof": {
+        "first_line": 351,
+        "last_line": 370,
+        "sha256": "7b278ffa06c79cfb148c90cf14c5a464761c9aed11adaa53c788135879c02baf"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-HW"
+      ],
+      "cited_literature": [
+        "HartmanWatson1974"
+      ],
+      "additional_proofs": []
+    },
+    "thm:C1": {
+      "adjacent_proof": {
+        "first_line": 396,
+        "last_line": 425,
+        "sha256": "8cad18103c16742be08c8b3e0f7109cbc6ad7aa79213adea7479e20d46ea97b7"
+      },
+      "named_prerequisites": [
+        "lem:HW"
+      ],
+      "cross_references": [
+        "lem:HW"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:HWD": {
+      "adjacent_proof": {
+        "first_line": 453,
+        "last_line": 456,
+        "sha256": "3f2bc23da789061445b8e56f007f9d6cad3a6be0e28ebd8aa15b34b8e5c4ea7e"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-HWD"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:TBM": {
+      "adjacent_proof": {
+        "first_line": 491,
+        "last_line": 504,
+        "sha256": "ba9ce597df7f0bcbebabb5efe55e43fbfb09e1955536bbf61682032317795f27"
+      },
+      "named_prerequisites": [
+        "lem:GL"
+      ],
+      "cross_references": [
+        "appD:der-TBM",
+        "lem:GL"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:defect-constructions": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "lem:HWD",
+        "thm:fs-d4",
+        "thm:villain",
+        "hyp:WP"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:HC": {
+      "adjacent_proof": {
+        "first_line": 554,
+        "last_line": 556,
+        "sha256": "ca575da195818287c141654f28a4cdd38eae4d663ddf595439aab6281116d551"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:Q1": {
+      "adjacent_proof": {
+        "first_line": 575,
+        "last_line": 588,
+        "sha256": "3e26bc1fb2c951456fbecd9a8bfb634bbec6f2c0f23c6f3c87bd3c2098b0930f"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-TBM"
+      ],
+      "cited_literature": [
+        "AK1981"
+      ],
+      "additional_proofs": []
+    },
+    "thm:Q2": {
+      "adjacent_proof": {
+        "first_line": 596,
+        "last_line": 598,
+        "sha256": "1d41eb61d4f142075a1300162a7a3f8af728b8f518fd30f68060714b2cf5b238"
+      },
+      "named_prerequisites": [
+        "thm:Q1"
+      ],
+      "cross_references": [
+        "thm:TBM"
+      ],
+      "cited_literature": [
+        "AV2023"
+      ],
+      "additional_proofs": []
+    },
+    "thm:Q3minus": {
+      "adjacent_proof": {
+        "first_line": 613,
+        "last_line": 650,
+        "sha256": "cb8d8adff94925e4566dc8e188e5365e28427ffc93d546d07c2a6e952c5a1a19"
+      },
+      "named_prerequisites": [
+        "thm:Q1",
+        "thm:Q2"
+      ],
+      "cross_references": [
+        "thm:Q1",
+        "thm:Q2",
+        "appD:der-TBM",
+        "app:per-sample-homogenisation"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:character-flux-comparison": {
+      "adjacent_proof": {
+        "first_line": 731,
+        "last_line": 745,
+        "sha256": "2af16cbfa079402b3a4f0078b04b23602906a3497f6e9d6f35c19e19756e36be"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:first-character-matched-villain",
+        "app:codes"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:periodic-transverse-projector": {
+      "adjacent_proof": {
+        "first_line": 771,
+        "last_line": 778,
+        "sha256": "914eb53b35a3ca53d26936bc29b5a44bd6213949da1b86e762885b08a2c82c4b"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:periodic-transverse-projector"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:periodic-transverse-rank": {
+      "adjacent_proof": {
+        "first_line": 794,
+        "last_line": 808,
+        "sha256": "84e0867a810d353f5b01b8f91f406d863da49fb1e34df0a84bff03b65b564d5a"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:transverse-flux": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:d4-driver": {
+      "adjacent_proof": {
+        "first_line": 868,
+        "last_line": 887,
+        "sha256": "3a6fc23861909e282ef9596fdee57b7deaec57c100107d16a438e87ec28892e9"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:d4-driver-induced": {
+      "adjacent_proof": {
+        "first_line": 913,
+        "last_line": 929,
+        "sha256": "83f5c411a47dfe20abc23c05a729bcbf2f64d2ce54bdfa913fe50e049b1123ed"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "thm:induced",
+        "eq:d4-current-criterion",
+        "eq:d4-driver-limit",
+        "thm:d4-driver"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:poisson-driver": {
+      "adjacent_proof": {
+        "first_line": 966,
+        "last_line": 981,
+        "sha256": "cad9df2474c9e0a954664f35920e2c0ee28348d4940c16aa6047341fabf2dada"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:phase-criterion": {
+      "adjacent_proof": {
+        "first_line": 1018,
+        "last_line": 1026,
+        "sha256": "ff11c4494f3be6ee88c70aeb3c7a76e68771ed2b5cf5888e76b646b4e9bdc9e4"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:source-mixed-rank": {
+      "adjacent_proof": {
+        "first_line": 53,
+        "last_line": 67,
+        "sha256": "009a2a66de4580e20d8841acbd164ec449b263b6195471559df557c4f6bd179a"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:source-mixed-carrier"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:EW1": {
+      "adjacent_proof": {
+        "first_line": 159,
+        "last_line": 169,
+        "sha256": "b2abcd71c0c73eb614fa9b9d0bfa9bd1f3dd0623a573a3854509bc696e811ad8"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:EWRP": {
+      "adjacent_proof": {
+        "first_line": 196,
+        "last_line": 219,
+        "sha256": "e9502dfa98cbd427342ea89c60f164320b599f2afb14c12d33fe558634d65f56"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [
+        "Hall2015"
+      ],
+      "additional_proofs": []
+    },
+    "thm:EWCgauss": {
+      "adjacent_proof": {
+        "first_line": 256,
+        "last_line": 271,
+        "sha256": "2c4781e93e82910a68af820999991a7b81d5f76597486141ca2084568010146c"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:EWCpert": {
+      "adjacent_proof": {
+        "first_line": 282,
+        "last_line": 299,
+        "sha256": "ac45f13dd441caa98ac62c27b2989e744bbd5dd7f150d7952694f64a6cdd9c25"
+      },
+      "named_prerequisites": [
+        "thm:EWCgauss"
+      ],
+      "cross_references": [
+        "thm:EWCgauss",
+        "appD:der-EWCpert"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:G1EW": {
+      "adjacent_proof": {
+        "first_line": 319,
+        "last_line": 336,
+        "sha256": "1cf412c93c9e31c0b9e61ec81fc6dac1ed19403587d489e039ab48392467e7d2"
+      },
+      "named_prerequisites": [
+        "thm:EW1",
+        "thm:villain"
+      ],
+      "cross_references": [
+        "hyp:EW",
+        "thm:villain",
+        "hyp:WP",
+        "appD:der-G1EW",
+        "tab:calculation-index"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:EWCred": {
+      "adjacent_proof": {
+        "first_line": 352,
+        "last_line": 368,
+        "sha256": "88eb54336a0916f4aac2501e28f23f95b13239bb10f88f84f93e40681ed4ca89"
+      },
+      "named_prerequisites": [
+        "hyp:EW"
+      ],
+      "cross_references": [
+        "hyp:EW",
+        "appD:der-G1EW",
+        "thm:ew-fixed-cutoff-gap"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:infrared-convergence": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:EWRGret": {
+      "adjacent_proof": {
+        "first_line": 396,
+        "last_line": 405,
+        "sha256": "e325ec121c463ef76a87fc112265f8d97a274924a98d22dcad5d5c50034edc3c"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:ew-step-constants": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "tab:vacua",
+        "hyp:EW"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:activity-estimate-refinements": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:ewtensor",
+        "app:codes"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:EWfinitejet": {
+      "adjacent_proof": {
+        "first_line": 488,
+        "last_line": 497,
+        "sha256": "8b95370e8436b0969afe7f70e8cf7d5c76da6b6c5304928af74466aecaf08b36"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:EWgauss4": {
+      "adjacent_proof": {
+        "first_line": 509,
+        "last_line": 513,
+        "sha256": "c78802afcaeb36b119bad68a2e0e12da15b4bb294e06bdd705a4b315c1d61533"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:EWwilsonexact": {
+      "adjacent_proof": {
+        "first_line": 530,
+        "last_line": 535,
+        "sha256": "27ab067d2f36a48b2488e8fd314bb77ed94a26772657f433fa435df73545efab"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:EWnonid": {
+      "adjacent_proof": {
+        "first_line": 599,
+        "last_line": 626,
+        "sha256": "fc0350fdae47482a98ffea788a89bd34d1dea41e45b14ab70d45e76dfe4d337f"
+      },
+      "named_prerequisites": [
+        "hyp:EW"
+      ],
+      "cross_references": [
+        "hyp:EW"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:interval-covariance-input": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:ew-projected-bounds": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "thm:EWRPinf",
+        "hyp:EW"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "def:hstab": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:hstab": {
+      "adjacent_proof": {
+        "first_line": 758,
+        "last_line": 781,
+        "sha256": "65ac57644a89052818d93eb408c3835ce2ede8de7427dca8f7156130dea3df32"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:gauge",
+        "def:hstab",
+        "appD:der-hstab"
+      ],
+      "cited_literature": [
+        "Buttazzo2013"
+      ],
+      "additional_proofs": []
+    },
+    "thm:ew-fixed-cutoff-gap": {
+      "adjacent_proof": {
+        "first_line": 865,
+        "last_line": 887,
+        "sha256": "355c07ebac8d17a6f3ddbb9bff44be30f1f056f3eeb11a916df626513e57b399"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:ew-projected-recurrence-endpoint"
+      ],
+      "cited_literature": [
+        "KP1986"
+      ],
+      "additional_proofs": []
+    },
+    "lem:chargeblock": {
+      "adjacent_proof": {
+        "first_line": 59,
+        "last_line": 69,
+        "sha256": "40ab82c2277f2bbfa8468e8f2218d55b7ec4b2f73ee27c6ed83b7e52dc3e331e"
+      },
+      "named_prerequisites": [
+        "prop:EWRGret"
+      ],
+      "cross_references": [
+        "prop:EWRGret"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:strong": {
+      "adjacent_proof": {
+        "first_line": 39,
+        "last_line": 41,
+        "sha256": "4253ad1bd18eb482e41878e8e55cac7cd2407254201690091378d8a35a77b860"
+      },
+      "named_prerequisites": [
+        "hyp:RP",
+        "thm:RP",
+        "thm:gauge",
+        "thm:generations",
+        "thm:induced"
+      ],
+      "cross_references": [
+        "thm:gauge",
+        "thm:generations",
+        "appD:reisz",
+        "thm:induced",
+        "thm:RP",
+        "hyp:RP"
+      ],
+      "cited_literature": [
+        "Reisz1988"
+      ],
+      "additional_proofs": []
+    },
+    "prop:YMwindow": {
+      "adjacent_proof": {
+        "first_line": 50,
+        "last_line": 65,
+        "sha256": "3b64a316d15d75621666947ee2026a9ab1662b607da5320bec44339c67f9a7ce"
+      },
+      "named_prerequisites": [
+        "hyp:YM"
+      ],
+      "cross_references": [
+        "hyp:YM",
+        "appD:der-hstab"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:source-positive-wilson": {
+      "adjacent_proof": {
+        "first_line": 89,
+        "last_line": 97,
+        "sha256": "ba08ffe94046e5fad2aebb6056d1e3235c203fdfed19135f6968724fbded22a5"
+      },
+      "named_prerequisites": [
+        "prop:source-polar-links",
+        "thm:induced"
+      ],
+      "cross_references": [
+        "prop:source-polar-links",
+        "thm:induced"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:averaged-rp-tests": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "ax:M"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:RPSconditional": {
+      "adjacent_proof": {
+        "first_line": 45,
+        "last_line": 47,
+        "sha256": "2de04e068372730af1745a947f1653955e5010d38aa5f7aa24562f83312a03a0"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:KLRP": {
+      "adjacent_proof": {
+        "first_line": 82,
+        "last_line": 115,
+        "sha256": "dbca165fa2809b418adeeeb0c9e4f5cff746ac2442990cef25d94666a2575edc"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "cor:KLRPbath": {
+      "adjacent_proof": {
+        "first_line": 170,
+        "last_line": 190,
+        "sha256": "e2d7f19ed21f99c1131d66a9019f393abac04724b271056c5583cf1ced01f3de"
+      },
+      "named_prerequisites": [
+        "thm:KLRP"
+      ],
+      "cross_references": [
+        "thm:KLRP",
+        "eq:positive-spectral-kernel"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:EWRPinf": {
+      "adjacent_proof": {
+        "first_line": 205,
+        "last_line": 220,
+        "sha256": "1a181837ced8d78656a58f646fa1b14c63e1c5267a60fcfacae57c7968963877"
+      },
+      "named_prerequisites": [
+        "thm:EWRP"
+      ],
+      "cross_references": [
+        "thm:EWRP"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:polar-link-rp": {
+      "adjacent_proof": {
+        "first_line": 236,
+        "last_line": 252,
+        "sha256": "3c395fdfa0274d44138dcbea5ec5e2df7d85ef7801d6f5c28f2b50bdaf31fa4c"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:gaussianRPcontinuum": {
+      "adjacent_proof": {
+        "first_line": 347,
+        "last_line": 417,
+        "sha256": "cd1c967f0f2c21f5eca0b20732ba4328af120e9e5d5da26dcdc943487766096f"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [
+        "Faggionato2023"
+      ],
+      "additional_proofs": []
+    },
+    "thm:source-continuum": {
+      "adjacent_proof": {
+        "first_line": 478,
+        "last_line": 546,
+        "sha256": "4391fe9c7543d07043696e70bb452a2be13ed0942e4e96e2fef7946f19b6f4d4"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:prokhorov-kolmogorov",
+        "appD:osterwalder-schrader"
+      ],
+      "cited_literature": [
+        "Kallenberg2002",
+        "OS1973",
+        "OS1975"
+      ],
+      "additional_proofs": []
+    },
+    "prop:root-clock-seed": {
+      "adjacent_proof": {
+        "first_line": 759,
+        "last_line": 769,
+        "sha256": "87e2423c72b08e1d14a6fdebc1cfe9f24182243688a6df7cd801cde48455416b"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:uniform-root-clock-seed"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:root-clock-laws": {
+      "adjacent_proof": {
+        "first_line": 791,
+        "last_line": 801,
+        "sha256": "c5c2ee6d6c5d0248885abc94cc92348c96528a07bf1f8bc59e102ed666f279fb"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:root-clock-moments": {
+      "adjacent_proof": {
+        "first_line": 832,
+        "last_line": 855,
+        "sha256": "407413356f349946f1e28a0152458d40a4857ac7410aa146a5f9ca5879725b34"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "prop:root-clock-laws"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:semigroup-selector": {
+      "adjacent_proof": {
+        "first_line": 1008,
+        "last_line": 1016,
+        "sha256": "dd997ff5e62a235d53e10015b7a2be9a1703329b490b44be3297964024224657"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:same-source-link-blocking": {
+      "adjacent_proof": {
+        "first_line": 1237,
+        "last_line": 1246,
+        "sha256": "bd3bc8f0069da5b059d10eb01940972f554ad8dee37aba0935cb11274fe5ebed"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:wilson-all-volume-state": {
+      "adjacent_proof": {
+        "first_line": 1315,
+        "last_line": 1346,
+        "sha256": "365b9fba6bb1b7264803864b14c49ce472957126d9728d4e93bf9bf0f3f81497"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "thm:EWRP"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:wilson-conditional-pole": {
+      "adjacent_proof": {
+        "first_line": 1416,
+        "last_line": 1448,
+        "sha256": "b60b1f6819d2d249bc74e01339cb9041586fd2fbab7fbe787aee932f1767738f"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:composite-nonidentifiability": {
+      "adjacent_proof": {
+        "first_line": 1608,
+        "last_line": 1665,
+        "sha256": "e8e114f539c158cc89009fb6875bcc97e64592621c39343c3ec51bf3b468ba7f"
+      },
+      "named_prerequisites": [
+        "def:canonical-source"
+      ],
+      "cross_references": [
+        "def:canonical-source",
+        "tab:calculation-index"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:commonIR": {
+      "adjacent_proof": {
+        "first_line": 214,
+        "last_line": 248,
+        "sha256": "437d8d088de2061cbfa76f505f6be8f4accab1fdd9965852ceabf4bc3f725f70"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:heckeD4": {
+      "adjacent_proof": {
+        "first_line": 269,
+        "last_line": 271,
+        "sha256": "ce55e1dcea67e3428c2a9b4a73a59cef5df3b2516a9ec2f39575b5b6fc452740"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:kappa": {
+      "adjacent_proof": {
+        "first_line": 282,
+        "last_line": 284,
+        "sha256": "c6467f440e7968f786d01cfab111a8614a5d0065f7312950589cfecafd05c0e3"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:kV1": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "rem:three"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:confinement-window": {
+      "adjacent_proof": {
+        "first_line": 319,
+        "last_line": 343,
+        "sha256": "b915c5085d6ce825718af11fb4216e7642af103ed4809b04af539e60b5348814"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-confinement"
+      ],
+      "cited_literature": [
+        "TomboulisYaffe1985",
+        "Kanazawa2009"
+      ],
+      "additional_proofs": []
+    },
+    "lem:twist-flow": {
+      "adjacent_proof": {
+        "first_line": 393,
+        "last_line": 407,
+        "sha256": "79efcfa61dd1eecb51504bed0f60a8072e56164d312e18c5a5b826a2bfd067d4"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:twist-uniform": {
+      "adjacent_proof": {
+        "first_line": 415,
+        "last_line": 428,
+        "sha256": "e5d0727903fed599e0ce9a29cc46177de90f78d3c17bfed96b2fd28d20fe3257"
+      },
+      "named_prerequisites": [
+        "lem:twist-flow"
+      ],
+      "cross_references": [
+        "lem:twist-flow"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:vortex-terminal": {
+      "adjacent_proof": {
+        "first_line": 442,
+        "last_line": 463,
+        "sha256": "42fbbc4f6a564d855244fc62bf5ab9cd825b4175566cb90386eab0cf273d5cd0"
+      },
+      "named_prerequisites": [
+        "lem:twist-flow",
+        "lem:twist-uniform"
+      ],
+      "cross_references": [
+        "lem:twist-uniform",
+        "lem:twist-flow"
+      ],
+      "cited_literature": [
+        "Kanazawa2009",
+        "KP1986",
+        "Munster1981"
+      ],
+      "additional_proofs": []
+    },
+    "lem:vertexAdd": {
+      "adjacent_proof": {
+        "first_line": 32,
+        "last_line": 34,
+        "sha256": "a58aa83067c8c1e8181ed55459bfbd438ae2042c5bf074d999c52678a854d7ba"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:birth": {
+      "adjacent_proof": {
+        "first_line": 44,
+        "last_line": 64,
+        "sha256": "425f94b580bc41c1cc9693af7215699a7ecb84a8e5643423a37184403a37e423"
+      },
+      "named_prerequisites": [
+        "lem:vertexAdd"
+      ],
+      "cross_references": [
+        "appD:penrose-pisztora",
+        "appD:der-hom-locality",
+        "lem:vertexAdd"
+      ],
+      "cited_literature": [
+        "PP1996"
+      ],
+      "additional_proofs": []
+    },
+    "lem:anchored": {
+      "adjacent_proof": {
+        "first_line": 76,
+        "last_line": 87,
+        "sha256": "0f1d9e66588ad15d02700e74135cac7982476d8e252aee45c4e0c92af9e26509"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-hom-locality"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:W": {
+      "adjacent_proof": {
+        "first_line": 106,
+        "last_line": 142,
+        "sha256": "b18cffd9fa573ff6349fb549128a7121b83587ccaed494ed4f96dc958b27994d"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "appD:der-hom-locality"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:Q3plus": {
+      "adjacent_proof": {
+        "first_line": 165,
+        "last_line": 177,
+        "sha256": "d10c721b74c2463a7268e5b675036a103a45a941c648ac31575427ca76b4cc74"
+      },
+      "named_prerequisites": [
+        "thm:Q3minus"
+      ],
+      "cross_references": [
+        "thm:Q3minus",
+        "appD:der-hom-upper",
+        "lem:GL"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:HD": {
+      "adjacent_proof": {
+        "first_line": 208,
+        "last_line": 218,
+        "sha256": "62b53fc42922d9656947b14a0c6c425dbca21d960b6f64d22a482134817f3069"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "thm:Q3plus",
+        "appD:der-hom-upper"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "num:model-density": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [
+        "app:codes"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:fibring": {
+      "adjacent_proof": {
+        "first_line": 53,
+        "last_line": 66,
+        "sha256": "c4c194fef93bc8ff1a1a25033c35e9cad7994165b2b3ee354084fe2dea52bb08"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:schur": {
+      "adjacent_proof": {
+        "first_line": 80,
+        "last_line": 107,
+        "sha256": "a39718b362e68307deaa08b0b8219a27a472afe2298a9570e72db6d3c06675bf"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:coframe-acoustic-bound"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:no-invariant": {
+      "adjacent_proof": {
+        "first_line": 119,
+        "last_line": 122,
+        "sha256": "2437f8ecf1b46c1a028187d579ce84f15e239374bba13a4f73d088c23eb73f0d"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:weyl": {
+      "adjacent_proof": {
+        "first_line": 135,
+        "last_line": 151,
+        "sha256": "3ce8c6965241f39497f397b51787f78b6a367f1eae12a2de9b3322dc590c8b83"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "lem:no-invariant"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:rayleigh": {
+      "adjacent_proof": {
+        "first_line": 233,
+        "last_line": 240,
+        "sha256": "4122ceda2068bff39087b037d286b59e88e6b43684b46bd3f2b4af5ef48fd160"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:constant-mode-obstruction": {
+      "adjacent_proof": {
+        "first_line": 256,
+        "last_line": 269,
+        "sha256": "36d949f57508c4a543c5312b858bba1acf74bb2eab530bc66e84947370cae176"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "hyp:neutral-response": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "hyp:cell-poincare": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "hyp:local-attachment": {
+      "adjacent_proof": null,
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:annulus-poincare": {
+      "adjacent_proof": {
+        "first_line": 345,
+        "last_line": 404,
+        "sha256": "10244681fc687f943ceb3c9f0fbd406663e44cd865615d0c5dfe047592955690"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:unitarity",
+        "hyp:cell-poincare",
+        "hyp:local-attachment"
+      ],
+      "cited_literature": [
+        "PP1996",
+        "KMM2025"
+      ],
+      "additional_proofs": []
+    },
+    "prop:neutral-response-qualitative": {
+      "adjacent_proof": {
+        "first_line": 425,
+        "last_line": 485,
+        "sha256": "800fb730f233939a833eb358a37007ac9ab1069efda122b8d3381a00b8fbbde6"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "prop:annulus-poincare",
+        "hyp:neutral-response"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:buffered-components": {
+      "adjacent_proof": {
+        "first_line": 500,
+        "last_line": 506,
+        "sha256": "32ff582dc9684ec3d178a4d329b1c3d4c4849ae468c13cff9e7270aadc5bd3f6"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:zero-mode-factor": {
+      "adjacent_proof": {
+        "first_line": 524,
+        "last_line": 531,
+        "sha256": "eb27ae8a258e25819ea4f6a011a4aed1e58adf83034558e4182fe5c3622d96c6"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "lem:joint-shift": {
+      "adjacent_proof": {
+        "first_line": 668,
+        "last_line": 680,
+        "sha256": "e85fbbd9dbbff28827760e2575c13e58851472e1075ee2b5620e004e3412b03e"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:fs-d4": {
+      "adjacent_proof": {
+        "first_line": 761,
+        "last_line": 798,
+        "sha256": "f438c23ea23895cb5df414613583834b970661540f2e09a6a65523e3fc0974b4"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "lem:joint-shift"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:overlap-locality": {
+      "adjacent_proof": {
+        "first_line": 832,
+        "last_line": 849,
+        "sha256": "38b5e480bd1b8c13faec05001bf1874ce09d2f055a42fa309bce7d097c1aafa4"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:source-gram": {
+      "adjacent_proof": {
+        "first_line": 910,
+        "last_line": 925,
+        "sha256": "00008ce36e57c0c5f0d505d2f3e6b0ec19b4670dc315dc299d455f43e799dce5"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [
+        "Tropp2012"
+      ],
+      "additional_proofs": []
+    },
+    "prop:finite-poisson-ward-nonclosure": {
+      "adjacent_proof": {
+        "first_line": 986,
+        "last_line": 1065,
+        "sha256": "19c477357721c9d46188c025e9613e12060d6874ebf40121f00d6b96dc58afa7"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "cor:finite-projected-ward": {
+      "adjacent_proof": {
+        "first_line": 1087,
+        "last_line": 1103,
+        "sha256": "22b7aa3d50797b576861fe44a529473217abd611940eaa34429f400a71617963"
+      },
+      "named_prerequisites": [
+        "prop:finite-poisson-ward-nonclosure"
+      ],
+      "cross_references": [
+        "prop:finite-poisson-ward-nonclosure",
+        "eq:finite-poisson-ward"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:minimal-completion-data": {
+      "adjacent_proof": {
+        "first_line": 26,
+        "last_line": 45,
+        "sha256": "4c96eb31d41806371d25bbb259dd542a4cd588ecd28375638dd9958d86781153"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "sec:gauge"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:finite-ward-tail": {
+      "adjacent_proof": {
+        "first_line": 66,
+        "last_line": 72,
+        "sha256": "501a7df6f43cf55afdcac4d51be88e58d65e1dc61200f0fb0ffc1c0373957087"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "tab:calculation-index"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:combined-ward-tail": {
+      "adjacent_proof": {
+        "first_line": 96,
+        "last_line": 106,
+        "sha256": "f423bf1f2a4a07fa98eee7e3e18e53ca343bf26cc18d3c05a1a96e5aad1502d5"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:gravity-relative-hessian"
+      ],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "thm:periodic-rellich": {
+      "adjacent_proof": {
+        "first_line": 140,
+        "last_line": 155,
+        "sha256": "0686a68d56d034683d2b39c632e257e2d014290ce0186fd95a0c60aa23d55263"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [],
+      "additional_proofs": []
+    },
+    "prop:poisson-prime-windows": {
+      "adjacent_proof": {
+        "first_line": 224,
+        "last_line": 228,
+        "sha256": "a4d8591d993a94b91263db70059040b45677bcb49b8e6dabf2e67ba86c19a40e"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [
+        "Kingman1993"
+      ],
+      "additional_proofs": []
+    },
+    "prop:hecke-raw-clock": {
+      "adjacent_proof": {
+        "first_line": 236,
+        "last_line": 247,
+        "sha256": "320c588a0b117cf8b562db0d311c66c1f9e2b2d56b5148f03cb6a627017db543"
+      },
+      "named_prerequisites": [],
+      "cross_references": [],
+      "cited_literature": [
+        "DiamondShurman2005"
+      ],
+      "additional_proofs": []
+    },
+    "prop:hecke-entropy-clock": {
+      "adjacent_proof": {
+        "first_line": 263,
+        "last_line": 277,
+        "sha256": "7c22f97489bce46ffe2fccf27598bf6ff2ccbb7370af544d8d69c61b1107c9a2"
+      },
+      "named_prerequisites": [],
+      "cross_references": [
+        "eq:prime-shell-entropy",
+        "tab:calculation-index"
+      ],
+      "cited_literature": [
+        "Leonard2014"
+      ],
+      "additional_proofs": []
+    }
+  },
+  "statement_body_sha256": {
+    "def:node": "8c49c4a639987f6bdf3c46b25abebc4146aaa478a6b6297ad9e5bd12e895a165",
+    "hyp:WP": "54e7d18bf0b9cec06614e7ff41023bd426ca30ad4831ef505d26234ff1181090",
+    "hyp:EW": "8ca0f4ae56f3bf2f8b7fb36160cb1cab1d42dbf49d113d7dc5ab5a8ee2edafbf",
+    "hyp:YM": "cf873bbda0955a8ad17757bdadfd26b1687f9d81bed0deb1700183e26016d853",
+    "hyp:RP": "4754a401a7729e5a91561021646b9e46017a2795223a71688542a54dd8b75980",
+    "def:poisson": "586393553a5482ce0cddc31d7f77bb6b4a09402a29759c12c642164e537e77c7",
+    "prop:renyi": "62fe3ed5b71562c3558cd3ef811fdd74266453a12da83fc5b238edd678e6ba80",
+    "lem:mapping": "272e1a88e3078e080967c1c5b5910ce9091c6113a922cfd85302eed97b7d2459",
+    "lem:indep": "4802fc69e8d47d878cdc64a48364ce6e2ca52708d71f6982b5d1a4366a88532d",
+    "def:d4chart": "23652c977d1eb0982fa8c16a4acdf3ef64b12f76cbe82d3645c69ce972e28a1d",
+    "prop:d4chart": "2574813033c3e78c4d20336c33ea0a1cc647fe60969f89bfecc16d7bde69bb16",
+    "def:weight": "2200d9c250502127b5e30248a0a9351de87a9961b4bcfde63e91ccdc9a89058c",
+    "prop:sectors": "297cf2cc68019196246a52115bfdac7729dbb381bbdcd4c1bc427049d1ee4874",
+    "cor:axis": "59d4296493a8dce8c2db739090bc66c4d11e8c00e3e0f6cc4b73fab6737c9c34",
+    "thm:literal": "903067b5493122f577d0720282c28a83eee7b9c6fc2a767daec7ae0882540687",
+    "prop:simultaneous-history-coframe": "7d04a436e48575c26f90589f88a404b9db90ccc590261507c46758983ce6406d",
+    "def:canonical-source": "fcd4218e11f2d5b721666e7ccad134546c28aeb9d160dfa1cfda45b89f00a897",
+    "def:canonical-fields": "4c79e8544fb368bbac02a7d8c643a09572597b83e6322b1e8eb71d399cf24e2d",
+    "def:canonical-action": "d4c753866b75e597395ad4ed61022f33d71cc925e63fa2ef32abc81064ca350a",
+    "prop:joint-history-clock-blocking": "1ec9144f4942e585c417f8e1cc021ca708f6bec93e309c6b1dfbee937a12bbfb",
+    "prop:canonical-finite": "5bed6dc6047a56d9bad5f69a8334c4c286db2e8133241d7e60942c2e9580f82b",
+    "lem:history-ratio-nonamplification": "b33ea0dfd0d53ba62ca15091a29497306fe01c322f73ab90a4553699d8053a10",
+    "prop:canonical-clock-increment": "406c1167c674e6c5029dc3bf26417633a3a7d6e7aef167a4cfcf1f1feec1b25c",
+    "thm:canonical-clock-tightness": "6e5ae24cf8125deb1db5151cf88f8853e3d3456e4b7fc778cf80269a42a4c94d",
+    "thm:dim4": "2b73e263812ab1f5a675540ba8fd3883d2b5be84d42a1b69243a87b5f1c37ecb",
+    "cor:modular-orbifold": "0592e3b167507e7c48386bbbd6377b8d7b13250f01bf760a3ed46e5de8e2877a",
+    "thm:beta1": "6611e5750fae41f75950f328d7cc37b03ac27d38f54adfdbe9dbbc527db8daf1",
+    "lem:layers": "c0c99548eb6490f44b8ad7fc9848d10ba83a6295735e669d7166396a2da29ef4",
+    "thm:RP": "3d030bd58a078d0baf19af4368f514bf02cdd96f299f2c0cd8ede7a4341a0dc6",
+    "thm:signature": "9b3213f579d4694f59b072a0a1fba6cce389fc22c81347f7a8d54ad4df45d5b1",
+    "thm:annealedRP": "f5cdd657e98503392705ad67b70f0efdba45f323d7022df4532092c0af49fbd7",
+    "prop:lightcone": "2768ff241a13c5187e200e248740eb38be3f412100e9a2cd4d12e28b6b367b6f",
+    "lem:D4quartic": "c83be3a47e0bfee35b1445f43adb9a0358eb0ce1f569cb07f8db01a589fac330",
+    "thm:poissonLorentz": "8bbebfd0b06016389648efce031e2df8ec46873c9e29f3c431eddcadcf22a0d7",
+    "thm:relDiff": "3eafb00c92b3ca5ad92fb8be551d9656c38030a83a3df06b8e76454746c01504",
+    "cor:nomass": "8aceba55c0064a5d094c8a803de14b75a36a23b1f8f728cd95d12a1db12df634",
+    "cor:artifact": "4876f6f02fb56f97c977a99e51232ec55ebe20642bc00c45a5d505f4854cee8e",
+    "num:fixed-crystal-comparison": "2ac9210d90924af102d9b68b0946b7646e7a469970c38e4b89ea0257b913b6b7",
+    "thm:gravity": "4aa6bff6b1fbda57146d06a9daf75fe924d9736a861b37472016ae8c24b53cb3",
+    "num:d4-regulator-sign-tensor": "0311a62901d898fea604ed93f19ca4561bd9251c2f6a3fe7fc9490fa19ac6a6e",
+    "prop:noWW": "93448969c62c625586227c5d5394ee1a7e99fa8cd6df1a5ae0502aac79077646",
+    "prop:bridge": "dc7e4480e34f424cf5e2f764ec57efab861b8484ce39bff7ccd62514510f7cef",
+    "prop:BH": "366d25595f93c79e03ca5d0c2b7697b66a443379988a1d09b791ec1889e15495",
+    "num:regularised-entropy": "bdb23bbae724adf6218fa96fc7e5ce348d6a80fbcec08916bca4b78425d70ae1",
+    "thm:dynGR": "c08f194aee54fa2edf8c754ea02386df2eb1d007bb1511a2e7cf32355a84aa5d",
+    "thm:vector-residue": "94a7d7a46899ad5317b0cc6aab17a3b99a0b71c7d70cb76bafefddf30d77b876",
+    "prop:GRP": "334f90001b0e07b18d0d3b05590203602f95841c2de6f5cfc092735128ceb511",
+    "prop:intvol": "dc924b3670ee1ede56240724ee63f3ba06b43de40880ca02d2eaf73ee8f74065",
+    "num:bounce-recombination": "05c2c0ca62106e15aa548d297d400a4770ecce351d81588e091e97985bd648db",
+    "def:moveop": "5e8c1e6701acd638a3d8182b733cef8d6c1ffb6e634c61bbb6ebfba433812254",
+    "prop:Pspec": "6b2919dfeba8eef10ed6cf890cf01c39973efe1f383bd1d1189dc78375148e91",
+    "thm:gauge": "2a9afe1fe01471c171e3da2a672deaa63dd314aa8bf290788845847a03e1c622",
+    "prop:adjacent-right-controls": "ce849ed6732d702f6fd9dd16c95af4e65d668fa117ed8d5487c1592fddeec435",
+    "prop:source-polar-links": "9e1983dadea32ddc353548c1a7efa9c7f9a22974c45da53d51b336dc79bb0a74",
+    "prop:haar-blocking-limit": "dc2f632e0d2fd29211331c81c43d0fb970a867d147bd1090947979ac8643e55a",
+    "prop:polar-link-classical-scaling": "7cd4b9edee176f0ab41ed774fd5ff0fa542f2708767ab9d0299e39e62a160b9a",
+    "def:wave": "b13f46c62adca41e0d62100d94250d6977032f0fd402365c9a733815c8f54ea1",
+    "prop:waveuse": "c5ace24c65399278362b7a076b02696e1bead29738107ea5455727e03b39e2f8",
+    "thm:historyRG": "fad8420def89590d83cc2447cc2f96986eafd43842f14a420d648ae106ea206a",
+    "prop:append-word-leakage": "70ad20b370a4b46f1b9d32dbba3644dbb890e3e00a5b3151a55339e8fb08dce3",
+    "thm:all-pair-history-marginal": "2daf56acf1ff046d4b846d12f231ecdaca5b5334e1aa531099001eb771554b47",
+    "thm:S2lift": "c3374efcb872a11f2f50b03422bc932f138d45f9e3dda247f0ab05a3557a3803",
+    "thm:induced": "fb7287762419761fbdc1292fba6578aaa0ed9bb4fe9d1c7101ff5c5a2c35171f",
+    "lem:walk": "690f279bade913950b1cbb143beb17b8760b5116b4d29b576bb979c79a2932be",
+    "con:vacuum": "69d7bb7b08cfe41a5bcaf77fb87e54f7390f336d7dc8217aa513fd40a5b322dd",
+    "thm:generations": "2d67d5775f7e1a54813519bb6e66a667722256718375ebdbb3189facea1e86fc",
+    "prop:vacua": "ccfb797718ea13660bc31d891e396838f49b8beb95633e0fbd5c006ff25ed017",
+    "prop:history-hypercharge": "3681369c5f63dd544f2c120073cad82d6f7bdce84c79fe904ba51220621fdc59",
+    "prop:noExtraU1": "9bf6be0b92e919b407d5ee23ab13b77c0d32268f5b1f2a9cf79b524b1498bfdb",
+    "thm:boundary": "bb608ba3d369e72605fcc1b0e8afc9eb3aed398eec222a58bb4b15bd3fb7f0bd",
+    "prop:reverse": "ab0139bfc75de62ee4fd769f776a2d298c30e0fb15ef7bf9d2279f230b7f543a",
+    "prop:helical": "4a27a7f0d52bb2b3df4cc880ba2b254eccdb79d6bc43cf5a7f5b3119b2ef7913",
+    "prop:resonance": "3f7b1a345ca48104d7c138f38ccb9558aba2767d2f1d557dddc8793aa14c9e25",
+    "con:wave": "acd42cf9219b716c46e750a0d5e272aae18fe6182cf713d002f3a1fe56448c42",
+    "prop:wavestab": "28b9dc7ff3c2f86da96e9d1e52714e3da8ba683281bfa73444a4ed20e9e6423a",
+    "con:rotor": "cb7daf5bd9f2048eec56e67e5c31f14c0f5fa7337b7676d974a76f0ccbd5390c",
+    "prop:rotor": "039974b21cd2d5ece95971a6fb6e809689f2e6fc19504c50be344e52510150fe",
+    "nogo:chiral": "0a340cef4ea56132801289873bd6a4ec3f4c1e51b05a942aa355a8bd4f62b866",
+    "nogo:spin2": "20b45202fdc9f17eddc97ff14bb57aaeefbf460f6111d8d91d19222fd9030e04",
+    "nogo:hexagonal-generations": "4b8ba5962e86362d7bc70b58a5eb35d0c834aeea2c42be8a3bb45370ea492c3c",
+    "nogo:breathing-higgs": "5f2ff51366128dabadd0f583479da0b87f36639176551a80a625cb34f02aebe4",
+    "nogo:triality": "dcaeeee3ba7c6245a1ef1bf02bfbeedcd65fecb460ad3166f569e05025999687",
+    "nogo:partition-function-combinations": "88b879209d2ba1754ef1b995a3bf4373183864f1bc00745645666f8fbd0ef12f",
+    "thm:maxwell": "16cb73e4987ab66c2d24dd87dbe0527c97064601397cb85adf0d6c0f34bc9831",
+    "thm:nonconf": "463efd721778e78c135b1df373bf9ce6476a157da7942b51b284bfd38afc01e9",
+    "lem:GL": "e7ff915a9c14720e02450cb529ab6b2dfd5898554a008f128466f1ed4ac0440f",
+    "prop:d4-coexact-symbol-counterexample": "9c26ecdd9c88e0d656334f7a2c6162f1e3c4858e9fd07bec87fde9d09f96396f",
+    "thm:d4-coexact-uniform": "29296b27418c6e42e9a197f888f81b554be29b3ed71665e04dde54f8e6aad0f4",
+    "thm:villain": "d33f5d6731410664952962bc69c637cfdd5799db816669df1d9cfff6e3f1f2da",
+    "lem:HW": "00707633c655781d45a6207f1fb82cadf37a0ed3f3580751923d2cbf778ee2e4",
+    "thm:C1": "16148610368a54dc1f903bcafd5c1bf59a188f93dd96b131b847aff472cd776d",
+    "lem:HWD": "5d48bb001732e0cc5716b6696b59349e04f5cc263cfbc3ea0f6cc6a8c87a75b8",
+    "thm:TBM": "923fc4f7450c4b240ab0a017b135f6dbdfdfd0c7b1d9629efe8381144eb11ec4",
+    "num:defect-constructions": "56dd96e8d168d314162c1bfca92f5ade590ff0c69b833b684ff241e66cf94132",
+    "lem:HC": "d38d140364cf9783150964a0e80c9ceacbc64e51a09680b089996f3106fd6ee2",
+    "thm:Q1": "9986dfe15a12dc587bb54978e99dfcdb7a60e310eeaed42fcdf7b213f105ecc0",
+    "thm:Q2": "bbf5244c5e282ebad5be15203b115003a9d6a23a4da606b75ee8cb79aa7f517e",
+    "thm:Q3minus": "53733a16453e8cbfbc46a5d147c24273e94bf1fdf2f20bc5d7baf82cf2a14dc9",
+    "prop:character-flux-comparison": "27a02249e585346ff2d9d3c63eab2a6b38080ddac792dde2d93c09eb921ac685",
+    "prop:periodic-transverse-projector": "2e462adc00fc0a7bbc83fe18b2e0142970b4f14118dab0d06fc472420c56d4a5",
+    "lem:periodic-transverse-rank": "250e4fe2bb5e37a4c27d12fd8c8bcb23102daf74ee0f6a28dcdb1414573b3a0c",
+    "num:transverse-flux": "ddc154099ce8419bd4437b1d074c535d77dc59ca6f30a356d95775fc1d1b2929",
+    "thm:d4-driver": "ce3c51322f4451e06dafd4127c59ee8833f132cde31f21328c64b63242a2f2d4",
+    "thm:d4-driver-induced": "a8c9f5930eb10771a4ae56f0c7df79dba6340f20be8c477f7b711baf09ee4481",
+    "thm:poisson-driver": "ba0ba1a3c3c564f287d8978e2d19d335efbf95fb8a727e4924eb564321bdce56",
+    "prop:phase-criterion": "b10c459a274ac6b790a1a8f1f095dabdf42e7f00e42ee874d63291a4f0957345",
+    "prop:source-mixed-rank": "32553b3071a2616b189230c42f7fc89d984dbe5de40f9337fca19ee77af59398",
+    "thm:EW1": "8fac407788be6290a605e91f44d89839f943f5c4f52fb0657b47be9601d90f50",
+    "thm:EWRP": "755aa193218762ba056c8a047bf3dc0f44551a85be4e03148d9916dca4d355f4",
+    "thm:EWCgauss": "4f62beb6a59fbd6f1bf6dd4a8088edaf9860ca23d3c0b9ac4ba0149570ba33b0",
+    "thm:EWCpert": "43e4627c561450f4d1e6b91b5e2fbb3c45f532dd8e397bc0d77d66dc694ee5b5",
+    "thm:G1EW": "2ca66c6f95d62551d2564ac16fdfeffe3a479fffbc6d472838e5fc0955a4d50a",
+    "prop:EWCred": "2c8555ae18bd2ddd27c34aca528ea03015dfb3685bc86768e3b3ba7e91d9a175",
+    "num:infrared-convergence": "39efdf6ee3017ea2ef4f72e1595a417019bc462366ea4476e8c24af58d8017ca",
+    "prop:EWRGret": "1f27ed1f37fb1303fe1b7ef4f4dfc0951e2b036f9ec9340685734fa8edb44ab5",
+    "num:ew-step-constants": "cd8eb2f8459ded00112a3678ad53a351046cdab43818f333049d34292b3f3127",
+    "num:activity-estimate-refinements": "8e4228c386944f7010668459578432aa0bd3a410106299c119bcad299f4d3c9d",
+    "prop:EWfinitejet": "20e2f46ed1c85dfdea6fa07fa322da0ffa9387257a7188fff69dfad32c5ab465",
+    "lem:EWgauss4": "800cefb4372a234304ef93ffbc6b7b3e26d9352913cf6a95bd5d5f05ff4074c4",
+    "lem:EWwilsonexact": "1821a5fe73b936875fcfdd38f299e0bca5e06ab053a1c42718bdbc7191c9deab",
+    "prop:EWnonid": "0dce77043a437cc2a786d29b46c997db40e3527e90d4ab926f66835f0284b3b8",
+    "num:interval-covariance-input": "2b7bc625075664569a0f484ed9677f2aaa6355b6155a29bf1f34bb3c9960517f",
+    "num:ew-projected-bounds": "516df70a2c81df98fff9db53d379529f64a685bea38f202792a6ed3945a5cd1e",
+    "def:hstab": "ae25f44a79d13950d61c15fb4c5dbecefb18a97f0d39ac54cdb50ec6396f0e1d",
+    "prop:hstab": "50525097a7c4988e2de8260cde0d31395abbcf7bd54d79ab790a7b722a93655f",
+    "thm:ew-fixed-cutoff-gap": "f203d97a1c91a564d3708f046af54d7f0777c99fb5e35eb9bb7564db720a75d1",
+    "lem:chargeblock": "9e49ec8aa7fc2d1591a2657a7691b308bd63acee96f754e964f4996f676aa35b",
+    "thm:strong": "b0328dc40d01061b6f4e1b4fa669aa45d283193673a4dd7661cb9219980f94ef",
+    "prop:YMwindow": "bc853d347a8eb79b263f93e94d0752e7b22806a148e69c13c2c02e27f85c536e",
+    "prop:source-positive-wilson": "1b9a40d780dfacf6a9cd8d973527a5063a05801aee4abb63545cc16e7b77a7ab",
+    "num:averaged-rp-tests": "a3fce732bd28c368aca54699caa1bb796961dfb239bca392f2f368d7ee2aa2af",
+    "prop:RPSconditional": "3066b8ffa857b88014f56e061e3c367949320498aa15e79579a5cb4763786063",
+    "thm:KLRP": "e41ea0f442ebe25e37c9d70d3d47a4b0e26d5a38e0eac04625f1cdf02e789c8e",
+    "cor:KLRPbath": "3089a0c256cc172f4c35274301ea0057202db4545e81a1d8eefc92c74a22d0fd",
+    "thm:EWRPinf": "7843650bd6c7908ca624500b9c155d0c3fd8765f132276d2a9568384950e42aa",
+    "thm:polar-link-rp": "14bfe788da7a4664d09580a17c4086cfcd20d8383ff5ca6807cba40642c45324",
+    "prop:gaussianRPcontinuum": "7ea38a866f26d300968782b0a2b8f7aad88d8933e4579012d38aee9e0929d832",
+    "thm:source-continuum": "7cd3606d654656e4be5dacf4299c049434397a26b1935e74273121686681c713",
+    "prop:root-clock-seed": "210c3b56d47d6f627c25017a09c85daf5b6d26aefabb0084ac0b382c30805b3d",
+    "prop:root-clock-laws": "71f1f3b95ee4ed9b562106a66221fb00ba664cbd543233b92514061d5dd3c027",
+    "prop:root-clock-moments": "983c3ed2297c3a322243be44ab04f5ffe06286a96e1f02e38d1ed81ca037058c",
+    "prop:semigroup-selector": "866cecdb658f38467aab33ea760b0710706c69b2c07bc8308f626fa37b38fd17",
+    "prop:same-source-link-blocking": "5c5074c4e05d88ce80e3a5badce837f687394b04903dbc98991925be1a347e77",
+    "prop:wilson-all-volume-state": "322c52260f88ff89e533ebc72303f84d7dffb73730173b3ff78af4684bdf5252",
+    "prop:wilson-conditional-pole": "ddea5eb28918218181f0ebfe27af9a353c06a278893bd112b29dcfdfe921438a",
+    "thm:composite-nonidentifiability": "41d745884e85f290a4780b2901b3e86d253b0eb07d1e6c779d635b772e2f61a3",
+    "prop:commonIR": "48ad7fd86dcca34e1d415895d09dcbcf90d93552d348bee52219f2765beba6dd",
+    "prop:heckeD4": "61819a996ae85b671b0e488268b39be34f4691d4b9b4a1d4cbbd3ca4698a0de9",
+    "prop:kappa": "428ec3c654b8aba42e3893d19cb805977d052f854bf052039297aa86a97a5fe6",
+    "num:kV1": "d490e7c0a9a29bf78e28ccdcb47dacd724bbf85abe2976c727ad216411bd387c",
+    "thm:confinement-window": "97e5a74dcf806b3832649ff466b56c396db9704a3291cb5a401ee19ccd195a61",
+    "lem:twist-flow": "7f40f73185212ff3e86629f07db3cc8290e50c987d58bed4e8e451e522b73f0c",
+    "lem:twist-uniform": "15c94e58feb4afe92080f6bb75f00f66be29d6bb076683cbc527d2989eb857c6",
+    "lem:vortex-terminal": "c151195a9553641bf9cbe5a8df358c774885718631e40f8b3ea2de7f7bb2bb67",
+    "lem:vertexAdd": "627640fc3d8c95f0532ac3292eb4eb731bdbca49c470dc0ace302f99d104b7ea",
+    "lem:birth": "dc9698aa2038ec18706d20b79286210fb0a98b150950a209bb154f76456f1f49",
+    "lem:anchored": "583fc3029d56800d548411f170260e68d840c7c5f6ab69ea84385a8aeb08ef17",
+    "lem:W": "22572daca31da736d5364afbde1e443351ec842264faa47d60f6c08a7149a98f",
+    "thm:Q3plus": "404f97444ae83191467022f14dd252ec3a8f6f48b45c66172e281d18b6a33421",
+    "thm:HD": "36729936dde752fb84b54a5332693967f41e537ae18a9a8f07ad00524380f211",
+    "num:model-density": "4b5a41f9c01aea0de551822c04bdb1052c2eb316a131ef62b7873cc6678ab911",
+    "lem:fibring": "c69995c99e6bd88d082e9640a3a894e032102e0f01a4266b8ffc055d18ad5111",
+    "lem:schur": "501b553133f8fc10ed05d294d90f0c094baf847fb1fb579f16434e5f3dd44a8f",
+    "lem:no-invariant": "dce852fc7ad1d6c71a100f1891e48c57aef175428db86b1632dbf86763d63735",
+    "lem:weyl": "b2a196f06bc7e62437cd576ae6aa38ad3f0e843555948d002fcbba4221ffeeee",
+    "lem:rayleigh": "effe4385b1040c091950db312e983fccd86c148019f1dff81195b730a8721195",
+    "lem:constant-mode-obstruction": "11c118ff37cfe1945278732d25f63e92edbfca4f185e3dad08cb473cbaef4694",
+    "hyp:neutral-response": "3957238fc60a8b24a86fe0cf15d786f5cfbc8dec5034b110605062f4161e15e4",
+    "hyp:cell-poincare": "71bc5b8cbf1d641869eafb09e2d8c05a00683faab603a7d6dd5548606bc1078a",
+    "hyp:local-attachment": "ddbfd8d922a00904dfcc0e1c8305799da9c4a9993fd1f2d4171e1dbd597931aa",
+    "prop:annulus-poincare": "de897b20bde88d0d449831faccbc144046563a93d12996d71e6ae3a0feb3b2a3",
+    "prop:neutral-response-qualitative": "aca16e78b29a8b904674a02cac04a36c0be4429c608dd67c3e7fe17ccfb2fd3e",
+    "lem:buffered-components": "78f8227f871fb6dd4076d77b36441845cbb4910271f36f2fa4efba91bf7f90f5",
+    "lem:zero-mode-factor": "67600b634e3730674a378b6847432630a6fe8f46551574af8e0b97d32862a276",
+    "lem:joint-shift": "a9b3e2f5e200ec1dd1033ddad887de96db144742bc6da11240c52a6077cd3e1e",
+    "thm:fs-d4": "050335236e496d83e1b4151a19f484e9a56ba27188d1850517137ea24ca5bf18",
+    "prop:overlap-locality": "16a2fc340019dbc3b67816437005bfc6d87e6178f69ac10058af8395ca1a38ec",
+    "prop:source-gram": "e81d68e9b1d8476dffeb1a37e3b72d6558b84fb2ba8e7b5cdf76187e12e2fb9c",
+    "prop:finite-poisson-ward-nonclosure": "4acf837ddfc90c290348dd4d2d168d006b271b3a1b7f2782a7fb33616692dd97",
+    "cor:finite-projected-ward": "6ec15b8d7ec3403d5fbed90912a9ca69dcc93306d2671da8aaa08392133bfdba",
+    "prop:minimal-completion-data": "5414aef37a250a09789c407f79892f471fd1a7bf9c775b40acec49a190d40076",
+    "prop:finite-ward-tail": "b4029a5fc7d860044ae03e312f38c1e20cb809dcf6b864286639e351e3e02993",
+    "prop:combined-ward-tail": "b15578ae8fce6bce614b5d9af9afebba7d909e9d05b5729516c6e5e92002a49c",
+    "thm:periodic-rellich": "997f94fe1f5fa76a88d233406c49d13ccf90dc4959e765837260f77844999deb",
+    "prop:poisson-prime-windows": "2c556dabfd2ca4ca4caebb6f9b9c4623a342b980786761c88160556ffefcab8a",
+    "prop:hecke-raw-clock": "aaede54bd2c5d2c47961079ce1fe13750127b1ce72333ddfbe0ebdb407efec25",
+    "prop:hecke-entropy-clock": "1a5bf815807262a3e419c57ac890d185cd80daaa8e4904fa8018ce07c4b2102c"
+  },
+  "statement_count": 187,
+  "main_text_statement_count": 154,
+  "supplement_narrative_statement_count": 132,
+  "custom_numbered_environment_count": 22,
+  "appendix_statement_count": 33,
+  "mapped_statement_count": 126,
+  "distinct_declaration_count": 238,
+  "classification_counts": {
+    "exact": 8,
+    "finite or conditional core": 43,
+    "hypothesis (not formalised)": 7,
+    "no Lean counterpart": 54,
+    "supporting lemmas or cited results": 75
+  },
+  "main_text_classification_counts": {
+    "exact": 8,
+    "finite or conditional core": 32,
+    "hypothesis (not formalised)": 4,
+    "no Lean counterpart": 44,
+    "supporting lemmas or cited results": 66
+  },
+  "supplement_narrative_classification_counts": {
+    "exact": 8,
+    "finite or conditional core": 31,
+    "hypothesis (not formalised)": 4,
+    "no Lean counterpart": 24,
+    "supporting lemmas or cited results": 65
+  },
+  "label_aliases": {
+    "prop:finite-partition-moments": "prop:canonical-finite",
+    "prop:clock-increment": "prop:canonical-clock-increment",
+    "thm:clock-regularity": "thm:canonical-clock-tightness"
+  },
+  "source_files": [
+    {
+      "path": "en/main.tex",
+      "sha256": "00a0347cb9ab268042e178f08d06eed9bef183f00fe1251937b2eea13b0bb93d"
+    },
+    {
+      "path": "en/preamble.tex",
+      "sha256": "dcb44a5569927808c1888e5bf47243d56b81e2b29e00e90d63279712809ebc85"
+    },
+    {
+      "path": "en/00_abstract.tex",
+      "sha256": "5ab501d4b030230acd62f469788ce8a818c04b461409e044033351e9d27ae636"
+    },
+    {
+      "path": "en/01_intro.tex",
+      "sha256": "2964119e3e8ca8fe7078323d0accff096f077736856d53b942aaf23dbf9fd80a"
+    },
+    {
+      "path": "en/02_axioms.tex",
+      "sha256": "cf1897f5df71820e14bb91e8bf45080d0ee7acc4a8e107bf3497f9b86f6fdef9"
+    },
+    {
+      "path": "en/03_source.tex",
+      "sha256": "9d1d1a534faffc1a270fc391c83e7af9562f90276e2be6b74d8560ce78693955"
+    },
+    {
+      "path": "figures/torus_surface.tex",
+      "sha256": "f039c502d960aac286e149343cfda777e0359d9d285cd6a16ebb9242b2fa0c7f"
+    },
+    {
+      "path": "figures/concept_d4.tex",
+      "sha256": "c88a4a79f6c1ebd6f2c4b78c32d80bede25dae1bcb6fd1ccfd6c6b10bf0cc1d2"
+    },
+    {
+      "path": "en/03b_canonical_model.tex",
+      "sha256": "542c3229ae6dbf870f0df16e10fd4d9cc880ab4cdf43b6ca380b53198038f9ec"
+    },
+    {
+      "path": "en/04_spacetime.tex",
+      "sha256": "0f5973573cb2c2d2aca1536a113754c2d7f812bd30d37888005fb0503171c77b"
+    },
+    {
+      "path": "en/05_gravity.tex",
+      "sha256": "06d23d4c0a01a3403ac0c3864ec3d8b3d1a6e8236ca6de0dd12b9cd6e1d35270"
+    },
+    {
+      "path": "en/06_gauge.tex",
+      "sha256": "d113d199e9766ae31bbe4d454f5a05804aa8b050644250125ef38c330cff852a"
+    },
+    {
+      "path": "figures/concept_multiplicity.tex",
+      "sha256": "0ddb6327690d104bd6ab91891372bdc3f23af2d6dd006d56827107f0da26f3f0"
+    },
+    {
+      "path": "figures/concept_charge_lattice.tex",
+      "sha256": "08a3c06985c741441b46ce63dc80849ee7b73cf2fa1c655f8dd9b7c5f7b69416"
+    },
+    {
+      "path": "figures/concept_weak_routes.tex",
+      "sha256": "5cc566f7b24380597a0c8bd2de773d1bc6a16b2fda7852b5e5faadff970b2c67"
+    },
+    {
+      "path": "en/07_node_dynamics.tex",
+      "sha256": "2fa8a0b3685d92af9384e0e132eac625dede7482f371aecf3897c0793706731f"
+    },
+    {
+      "path": "figures/concept_waves.tex",
+      "sha256": "fea3ec17bc27807c1bb031ade4a93a1ff23562af057e30f062dedef5c73f5362"
+    },
+    {
+      "path": "en/08_em.tex",
+      "sha256": "9b24574c4c7b041772ed18492d9ff625e68db601120e87325ff3f20fdd70bd80"
+    },
+    {
+      "path": "figures/concept_flux.tex",
+      "sha256": "1145346cd662b473d159d50a89852a7323507f4da24a34f0fe6df35c9e14a2f8"
+    },
+    {
+      "path": "figures/concept_photon_chain.tex",
+      "sha256": "ee68e7511ba99976e125d97d8ba8e496e88b2819b34438131458f36b9e87bc53"
+    },
+    {
+      "path": "en/09_weak.tex",
+      "sha256": "49928da9986afa370f9404fa965bd4f49567acce0368b73d689383ce0e55c6ce"
+    },
+    {
+      "path": "figures/concept_two_uv.tex",
+      "sha256": "e304b558b6315408d0f493a71b94ab9a9decb49421dd00923ef614f9e01047f5"
+    },
+    {
+      "path": "figures/concept_neutral.tex",
+      "sha256": "dafea4f2d4456d144c1f7d515491d6dae8d687375068767cd916b21d719389dc"
+    },
+    {
+      "path": "en/09b_tensor.tex",
+      "sha256": "2b902b3f0e411a8bd3e7fd1c9a3e1a9eb41ede1d6483fbe73136b97cc74c608c"
+    },
+    {
+      "path": "en/10_strong.tex",
+      "sha256": "291ce9b558fd651d934c45321a50cc0003194b2ec903480ecb3407c0621dea5b"
+    },
+    {
+      "path": "en/11_unitarity.tex",
+      "sha256": "4c76c1295b43dd0b30d6f56d0810eca94739a5f8de28158785e669025f007618"
+    },
+    {
+      "path": "figures/concept_reflection.tex",
+      "sha256": "d245c68ce3d29e344edebd731dd5f8bef35e73248c6fcdde1f3b320f80b94f36"
+    },
+    {
+      "path": "en/12_conditions.tex",
+      "sha256": "ceff027a3d1d429d02ba86c6e0260bed08bd97ad741a3def329b21e4211331b7"
+    },
+    {
+      "path": "en/12b_models.tex",
+      "sha256": "00caa4bf44284f46b817f13c4880a0f68293b0b60f3ed5e95fad6eff3bb45057"
+    },
+    {
+      "path": "en/12c_inverse.tex",
+      "sha256": "5137d3e67a93bd337381e7824f007ff0512af7cb89690f0e8edfc6a2dfe57320"
+    },
+    {
+      "path": "en/13_scope.tex",
+      "sha256": "f1ef03219130200de9f66c481b83ea8cd70e01d9cec366f4cf46747ecf448b3c"
+    },
+    {
+      "path": "en/14_differences.tex",
+      "sha256": "4ce3040e3cdac780599b86835cbb3d7347090201a12f6957a259473b65a96939"
+    },
+    {
+      "path": "en/15_new_values.tex",
+      "sha256": "02231ba58358f1fa0dd42eaaaa15f666e1f82c6f4861db28043145a80b40412d"
+    },
+    {
+      "path": "en/15b_inverse_values.tex",
+      "sha256": "291db994fb99c4cfdab400e850343da94bf20ccc23e483a30017fb320aab576f"
+    },
+    {
+      "path": "en/17_yang_mills_overview.tex",
+      "sha256": "7aa08415e0338a0efb0a5d2dac6e6ee35f7b7e5747bf01bd0a9216c03d495c07"
+    },
+    {
+      "path": "figures/concept_gapscale.tex",
+      "sha256": "8d8731a274df458ad7447abf8141ce1f7cb5a777a7ab427e12d1ba1f0b3c20e4"
+    },
+    {
+      "path": "en/17_conclusion.tex",
+      "sha256": "6c7793d9bc351fd2932c92683e6ca6fa21a8f75ada578e4225430a3b50c9dfd8"
+    },
+    {
+      "path": "en/17_outlook.tex",
+      "sha256": "f7baacd0ea9efdace73d864ba351a4647f471ac550f46d4473137547c60ee963"
+    },
+    {
+      "path": "en/DataAvailability.tex",
+      "sha256": "768e743653a3ec78ab20ef3404da2b787a9cef0eac83aba38aecb18dff92bffe"
+    },
+    {
+      "path": "en/Acknowledgements.tex",
+      "sha256": "7dddb552631fdf253f4c2294cc99ecd47c0d7d3670ddea7ae90a782da1d819e7"
+    },
+    {
+      "path": "en/A_homogenisation.tex",
+      "sha256": "dee6ef4dd6d35d9b6befb91523d4caa8637df69dc4ec0603f2e02a51e339ce90"
+    },
+    {
+      "path": "en/A2_continuum_proofs.tex",
+      "sha256": "e6859128005fb41de8d769bcd774ebe7d93eaf8850420256ae11d044fa9198ab"
+    },
+    {
+      "path": "en/B_verification_boundary.tex",
+      "sha256": "6b7f375f270411093ddc32391a9a35ad6059dba1cc334d6eea030b4ed5880163"
+    },
+    {
+      "path": "en/C_model_boundaries.tex",
+      "sha256": "797635a36450b12af8d60002c91224d38e910dc3fa229914803041b1459f8dc9"
+    },
+    {
+      "path": "en/D_external_inputs_and_derivations.tex",
+      "sha256": "c561b6563f9af8025a15f35951db0c3ad8d583c72726ffaa340c49aa3c927f1d"
+    },
+    {
+      "path": "en/E_finite_model_certificates.tex",
+      "sha256": "f5e1c0e7000572fc046906b62ab93be46ea96e4d994e01eee027d354649c3bf6"
+    },
+    {
+      "path": "supplement/en/F_formal_verification.tex",
+      "sha256": "10df905c6411e687f2b5a6bd315a3f425a72c9630f6ded3765bc1d4d4af63536"
+    },
+    {
+      "path": "supplement/en/G_reproducibility_index.tex",
+      "sha256": "02229a77ed6fee8a555543039ab799fb27a39b49a5643fd00a1d1ecf5c3ee7d3"
+    },
+    {
+      "path": "supplement/en/H_numerical_provenance.tex",
+      "sha256": "ab2c7fb6ee014eeb01c3416406b8f5135998ff056fa7a51f2dac097a65f8c6b1"
+    },
+    {
+      "path": "en/bibliography.tex",
+      "sha256": "65e8c2f1faa524b371c21045caf655cd562047433c117f3d3f11261f0636f749"
+    }
+  ]
+}

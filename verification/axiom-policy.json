@@ -1,5 +1,5 @@
 {
-  "release": "v1.2.0",
+  "release": "v2.0.0",
   "permitted_axioms": [
     "propext",
     "Quot.sound",

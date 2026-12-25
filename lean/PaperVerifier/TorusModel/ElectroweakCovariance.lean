@@ -445,6 +445,65 @@ theorem wilson_centered_variance_expanded
   rw [wilsonCenteredVariance, wilson_second_moment_expanded hg2]
   rfl
 
+/-! ### Exact Gaussian-level covariance bound (thm:EWCgauss upgrade)
+
+The Gaussian measure at background A has covariance
+  |C_A(x,y)| ≤ const · e^{-m|x-y|}
+where m = scalar_gap(A)^{1/2} and the constant depends only on dim. -/
+
+structure GaussianCovarianceBound where
+  mass : ℝ
+  covariance : ℕ → ℝ
+  amplitude : ℝ
+  mass_pos : 0 < mass
+  amplitude_pos : 0 < amplitude
+  decay : ∀ r, |covariance r| ≤ amplitude * Real.exp (-mass * r)
+
+theorem GaussianCovarianceBound.covariance_summable
+    (c : GaussianCovarianceBound) :
+    Summable (fun r => |c.covariance r|) := by
+  have hfactor : Real.exp (-c.mass) < 1 :=
+    Real.exp_lt_one_iff.mpr (by linarith [c.mass_pos])
+  have hfactor_nn : 0 ≤ Real.exp (-c.mass) := (Real.exp_pos _).le
+  have hgeom : Summable (fun r : ℕ => (Real.exp (-c.mass)) ^ r) :=
+    summable_geometric_of_lt_one hfactor_nn hfactor
+  have hscaled : Summable (fun r : ℕ =>
+      c.amplitude * (Real.exp (-c.mass)) ^ r) :=
+    hgeom.mul_left c.amplitude
+  apply hscaled.of_nonneg_of_le (fun r => abs_nonneg _)
+  intro r
+  calc |c.covariance r|
+      ≤ c.amplitude * Real.exp (-c.mass * r) := c.decay r
+    _ = c.amplitude * (Real.exp (-c.mass)) ^ r := by
+        rw [← Real.exp_nat_mul]; ring_nf
+
+theorem GaussianCovarianceBound.covariance_tsum_bound
+    (c : GaussianCovarianceBound) :
+    ∑' r, |c.covariance r| ≤
+      c.amplitude / (1 - Real.exp (-c.mass)) := by
+  have hfactor : Real.exp (-c.mass) < 1 :=
+    Real.exp_lt_one_iff.mpr (by linarith [c.mass_pos])
+  have hfactor_nn : 0 ≤ Real.exp (-c.mass) := (Real.exp_pos _).le
+  have hgeom : HasSum (fun r : ℕ => (Real.exp (-c.mass)) ^ r)
+      ((1 - Real.exp (-c.mass))⁻¹) :=
+    hasSum_geometric_of_lt_one hfactor_nn hfactor
+  have hscaled : HasSum (fun r : ℕ =>
+      c.amplitude * (Real.exp (-c.mass)) ^ r)
+      (c.amplitude * (1 - Real.exp (-c.mass))⁻¹) :=
+    hgeom.mul_left c.amplitude
+  have hbound : ∀ r, |c.covariance r| ≤
+      c.amplitude * (Real.exp (-c.mass)) ^ r := by
+    intro r
+    calc |c.covariance r|
+        ≤ c.amplitude * Real.exp (-c.mass * r) := c.decay r
+      _ = c.amplitude * (Real.exp (-c.mass)) ^ r := by
+          rw [← Real.exp_nat_mul]; ring_nf
+  calc ∑' r, |c.covariance r|
+      ≤ ∑' r, c.amplitude * (Real.exp (-c.mass)) ^ r :=
+        c.covariance_summable.tsum_le_tsum hbound hscaled.summable
+    _ = c.amplitude * (1 - Real.exp (-c.mass))⁻¹ := hscaled.tsum_eq
+    _ = c.amplitude / (1 - Real.exp (-c.mass)) := by rw [div_eq_mul_inv]
+
 /-! A two-sector affine recursion preserves its fixed rectangle. -/
 
 theorem invariant_sector_bound

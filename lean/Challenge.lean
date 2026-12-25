@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Auditable statement surface for Torus-Node v1.2.0
+# Auditable statement surface for Torus-Node v2.0.0
 
 This file imports Mathlib only. It deliberately contains proof holes in the
 seven advertised statements below; Comparator requires those holes in the trusted

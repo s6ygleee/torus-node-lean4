@@ -1,0 +1,40 @@
+{
+  "schema": "torus-node-v2-expansion-local-checks-v1",
+  "date": "2026-12-17",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "paper_interface_before_lookup_update": {
+    "statement_count": 187,
+    "mapped_statement_count": 111,
+    "lean_declaration_count": 212,
+    "theorem_surface_sha256": "a67d4a3182f4f260f656059c52e21d5b7f572f720f1092a291b5fa5ff63b1413",
+    "status": "PASS_CURRENT_SURFACE"
+  },
+  "formalisation_expansion": {
+    "new_modules": 4,
+    "new_declarations_audited": 9,
+    "root_direct_imports": 121,
+    "library_source_modules": 128,
+    "root_build_jobs": 7949,
+    "root_build": "PASS",
+    "module_coverage": "PASS",
+    "new_source_placeholders": 0,
+    "axiom_policy": "PASS",
+    "permitted_axioms_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "public_tree_hygiene": "PASS_563_SELECTED_FILES",
+    "framework_consistency": "PASS"
+  },
+  "deferred_until_final_source_freeze": {
+    "manuscript_lookup_regeneration": "NOT_RUN",
+    "full_nanoda_replay": "NOT_RUN",
+    "comparator": "NOT_RUN_REQUIRES_LINUX_USER_NAMESPACES",
+    "con_leche": "NOT_RUN_REQUIRES_PREPARED_LINUX_ENVIRONMENT",
+    "con_ron": "NOT_RUN_REQUIRES_PREPARED_LINUX_ENVIRONMENT",
+    "lean4lean": "NOT_RUN_REQUIRES_PREPARED_LINUX_ENVIRONMENT",
+    "clean_clone_ci": "NOT_RUN"
+  },
+  "pass_claim": false
+}

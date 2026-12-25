@@ -1,6 +1,6 @@
 {
   "schema": "torus-node-verification-framework-v1",
-  "release": "v1.2.0",
+  "release": "v2.0.0",
   "paper_basis": "PRD v2",
   "state": "framework-prepared",
   "pass_claim": false,
@@ -21,8 +21,8 @@
     {
       "id": 3,
       "name": "Independent nanoda replay",
-      "framework_evidence": ["tools/nanoda-lock.json", "scripts/check_comparator_report.py", "scripts/check_tool_versions.py"],
-      "final_evidence": "successful nanoda report and executable SHA-256"
+      "framework_evidence": ["tools/nanoda-lock.json", "scripts/check_module_coverage.py", "scripts/check_project_report.py", "scripts/check_comparator_report.py", "scripts/check_tool_versions.py"],
+      "final_evidence": "accepted full-project nanoda report, complete module inventory and executable SHA-256"
     },
     {
       "id": 4,
@@ -52,13 +52,13 @@
       "id": 8,
       "name": "GitHub Actions CI",
       "framework_evidence": [".github/workflows/strict-verification.yml", "verification/supply-chain.json"],
-      "final_evidence": "successful branch and v1.2.0 tag workflows"
+      "final_evidence": "successful branch and v2.0.0 tag workflows"
     },
     {
       "id": 9,
       "name": "con-leche and lean4lean cross-check",
-      "framework_evidence": ["comparator.json", "tools/nanoda-lock.json", "scripts/check_comparator_report.py"],
-      "final_evidence": "successful con-leche, con-ron and lean4lean kernel reports with tool hashes"
+      "framework_evidence": ["comparator.json", "tools/nanoda-lock.json", "scripts/check_module_coverage.py", "scripts/check_project_report.py", "scripts/check_comparator_report.py"],
+      "final_evidence": "successful full-project con-leche, con-ron and lean4lean kernel reports with tool hashes"
     }
   ]
 }

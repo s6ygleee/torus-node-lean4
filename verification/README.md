@@ -1,4 +1,4 @@
-# Torus-Node v1.2.0 verification framework
+# Torus-Node v2.0.0 verification framework
 
 This directory defines the verification gates for the PRD v2 formalisation.
 The framework is prepared before the manuscript is frozen; generated records
@@ -9,7 +9,10 @@ has been synchronised.
 provided external directory.  It records no local absolute path.  Instead it
 stores the theorem-surface hash, relative source names, source hashes, and the
 generated statement crosswalk.  It also checks that the counts stated in the
-verification supplement agree with the actual theorem environments.
+verification supplement agree with the actual theorem environments and that
+all appendix-table rows have the same labels and declaration keys as the
+source-derived correspondence.
+For each numbered claim, the interface gives the adjacent proof lines and hash, explicit dependency labels, cross-references and citations in its statement and proof. Definitions, open hypotheses and numerical entries can be consulted at their own source locations. The aggregate index separately identifies physical results assembled across several statements. [Axioms, remarks and additional proofs](../report/AXIOMS_AND_REMARKS.md) gives these passages their own entries.
 The later strict run uses `scripts/check_frozen_interface.py`, which requires
 the crosswalk, counts, classifications, relative source list and hashes to
 remain internally consistent even though the manuscript itself is distributed
@@ -23,7 +26,14 @@ seven advertised statements: `scripts/sync_paper_lean_map.py` reads
 and generates Lean files containing `#check` and `#print axioms` commands for
 every mapped declaration.
 
-`framework-requirements.json` enumerates the nine requested v1.2.0 gates and
+`Challenge.lean` is built explicitly for Comparator and is excluded from the
+default Lake targets because its proof holes are intentional. The default
+targets contain `PaperVerifierTorus` and `Solution`. The module-coverage check
+requires every local `PaperVerifier` module to be a root of the first target
+and records a SHA-256 digest for each source file. `lake check --paranoid` then
+replays the complete default-target export through the bundled kernels.
+
+`framework-requirements.json` enumerates the nine requested v2.0.0 gates and
 their prepared files.  It explicitly carries `pass_claim: false`; only the
 post-freeze evidence described for each row can support a completed-verification
 claim.
@@ -31,21 +41,23 @@ claim.
 Strict verification is fail-closed.  It requires:
 
 1. the pinned Lean 4.36.0 and Mathlib revisions;
-2. a clean Lake build;
-3. no placeholder outside `Challenge.lean`;
-4. complete paper-to-Lean lookup checks;
-5. the permitted-axiom policy;
-6. Comparator statement equality;
-7. Lean paranoid, nanoda, con-leche and lean4lean replay;
-8. recorded tool versions, logs, manifest and SHA-256 values.
+2. full coverage of local modules by the default Lake target;
+3. a clean Lake build and full default-target independent-kernel replay;
+4. no placeholder outside `Challenge.lean`;
+5. complete paper-to-Lean lookup checks;
+6. the permitted-axiom policy;
+7. Comparator equality for seven challenge statements;
+8. Lean paranoid, nanoda, con-leche, con-ron and lean4lean acceptance;
+9. recorded tool versions, logs, manifest and SHA-256 values.
 
-The strict command uses Lean 4.36 Comparator's `--paranoid` checker set rather
-than registering duplicate external commands.  The tool record resolves each
-bundled executable from the toolchain, records its SHA-256 value, and fails if
-any required checker identity is missing.
+The strict command uses Lean 4.36 `--paranoid` mode in both Comparator and
+`lake check`. The tool record resolves each bundled executable from the
+toolchain, records its SHA-256 value, and fails if any required checker identity
+is missing. The full-project JSON report and module inventory are retained
+with the seven-statement Comparator report.
 
 Run `scripts/strict_verify.sh` only after the PRD v2 source freeze.  Until that
-run succeeds, v1.2.0 is a development framework and must not be described as a
+run succeeds, v2.0.0 is a development framework and must not be described as a
 completed independent re-verification.
 
 Before Lean elaboration, `scripts/check_framework_consistency.py` checks that
@@ -57,7 +69,7 @@ from the tracked public tree.
 
 After a successful clean run, `scripts/finalize_v120_records.py` validates the
 PASS-only summary and required evidence, records the exact verified source
-commit, copies the immutable files to `verification-records/v1.2.0/`, and
+commit, copies the immutable files to `verification-records/v2.0.0/`, and
 regenerates the repository SHA-256 manifest.  The evidence-preservation commit
 must not modify the verified Lean source.
 

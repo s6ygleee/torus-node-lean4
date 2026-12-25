@@ -7,7 +7,7 @@ eps = float(cfg['epsilon'])
 omegas = np.array(cfg['bath_omegas'], dtype=float)
 G = np.array(cfg['bath_couplings'], dtype=float)
 
-# D4 roots from the stored torus valuation/cover dictionary.
+# The 24 D4 roots, represented as signed coordinate pairs.
 roots = []
 for i in range(4):
     for j in range(i + 1, 4):
@@ -17,8 +17,7 @@ for i in range(4):
                 r[i], r[j] = a, b
                 roots.append(r)
 roots = np.array(roots)
-positive_roots = roots[[tuple(r[np.nonzero(r)[0][0]:]) > tuple(-r[np.nonzero(-r)[0][0]:]) for r in roots]]
-# The selector above is only for notation; use one representative of each pair.
+# Use one representative of each antipodal pair.
 positive_roots = roots[::2]
 assert len(positive_roots) == 12
 
@@ -46,7 +45,6 @@ J0 = bath_J(0.0)
 row_norm = float(np.max(np.sum(np.abs(J0), axis=1)))
 combined_min = min(mins, min(s['min_eig'] for s in spectral))
 out = {
-    'run': 909,
     'd4_roots': int(len(roots)),
     'd4_positive_pairs': int(len(positive_roots)),
     'd4_symbol_min': float(mins),

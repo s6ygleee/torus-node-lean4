@@ -31,7 +31,7 @@ S_{L,a}={}&\frac{\kappa_t}{2}\sum_\ell\|\Delta T_\ell-d_\ell\|^2
 \end{aligned}
 \]
 The finite chiral action uses the anomaly-free bimodule and the three
-one-dimensional Yukawa intertwiners from an earlier calculation. The history/RP part is the
+one-dimensional Yukawa intertwiners in the declared finite chiral module. The history/RP part is the
 central class-sum source of the `finite_source_pushforward` record; the temporal blocking is
 \(M_t=e^{t(P-I)}\).
 

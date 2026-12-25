@@ -1,4 +1,4 @@
-# Periodic coexact Hodge coercivity: provenance and scope
+# Periodic scalar comparison: provenance and scope
 
 The source record of this item is not distributed with the archive.
 Its SHA-256 values are the result description =
@@ -10,17 +10,25 @@ the manuscript excerpt =
 and `verify_spectrum.py` =
 `AE9167AE96C2586B014A176774BA6FD18F4DE60A3B342CF5718362AE9F88BDCF`.
 
-On the deterministic periodic lattice \((\mathbb Z/L\mathbb Z)^4\), the
-nonzero-momentum symbol is
+For the declared cubic comparison operator on
+\((\mathbb Z/L\mathbb Z)^4\), the nonzero-momentum symbol is
 \[
  \lambda(k)=4\sum_{\mu=1}^{4}\sin^2(k_\mu/2),
  \qquad
- \lambda_{\min}^{\rm coexact}(L)=4\sin^2(\pi/L).
+ \lambda_{\min}^{\rm comparison}(L)=4\sin^2(\pi/L).
 \]
-After removing harmonic modes, \(L^2\lambda_{\min}^{\rm coexact}(L)\to4\pi^2\).
-The recomputation script and its output log are stored alongside this record.  The
-result applies to the deterministic periodic branch only; it is not a theorem
-for random Poisson geometry or an interacting continuum measure.
+Consequently, \(L^2\lambda_{\min}^{\rm comparison}(L)\to4\pi^2\).
+This scalar comparison is not the coexact spectrum of the actual
+12-direction periodic \(D_4\) root-link complex. An exact Laurent-polynomial
+calculation in certificates/periodic_d4_coercivity/verify_d4_symbol_counterexample.py
+gives a coexact eigenvalue \(6-2\sqrt 3<3\) at an \(L=3\) axis momentum,
+whereas the comparison minimum is \(3\). Thus the displayed formula is not
+even a lower bound for the actual coexact operator. A separate all-volume coercivity proof for the actual root-link operator
+gives the weaker lower bound sin^2(pi/L)/192; its exact incidence checks are
+in certificates/periodic_d4_coercivity/verify_all_volume_bound.py.
+The recomputation script and its output log are stored alongside this record.
+This result applies only to the stated scalar comparison operator; it does not
+prove coercivity for random Poisson geometry or an interacting continuum measure.
 
 The recomputation files are
 `supplement/reproducibility/diagnostics/periodic_d4_hodge_check.py` (SHA-256

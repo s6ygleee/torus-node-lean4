@@ -1,127 +1,188 @@
-paper_id	kind	title	formalisation	page	declarations
-II.1	Definition	Torus node	exact	21	TorusModel.Node
-1	Hypothesis	Photon masslessness for the Wilson action	hypothesis (not formalised)	23	
-2	Hypothesis	Electroweak gap at fixed background	hypothesis (not formalised)	23	
-3	Hypothesis	Yang--Mills mass gap	hypothesis (not formalised)	24	
-4	Hypothesis	Averaged reflection positivity	hypothesis (not formalised)	24	
-III.1	Definition	Source configuration	exact	29	TorusModel.Poisson.finitePoissonMeasure;TorusModel.Poisson.finitePoisson_coordinates_independent;TorusModel.Poisson.finitePoisson_coordinate_hasLaw;TorusModel.Poisson.finitePoisson_two_count_sum_hasLaw
-III.2	Proposition	Poisson law from void probabilities	exact	29	TorusModel.Poisson.FiniteRenyi.eq_of_voidMass_eq
-III.3	Lemma	Mapping theorem	exact	30	TorusModel.Poisson.IsPoissonCountProcess.map;TorusModel.Poisson.IsPoissonCountProcess.count_singleton_ae_eq_zero
-III.4	Lemma	Spatial independence	exact	31	TorusModel.Poisson.IsPoissonCountProcess.indepFun_count_of_disjoint
-III.5	Definition	Global data coordinates and the $D_4$ chart	exact	32	TorusModel.d4ChartCoordinates
-III.6	Proposition	Compatibility of area and $D_4$ valuations	exact	32	TorusModel.D4.d4_chart_compatibility_full
-III.7	Definition	Determinant valuation and source weight	exact	33	TorusModel.D4.source_weight_definition_exact
-III.9	Proposition	Sector split of the moves	exact	34	TorusModel.D4.sector_split_algebraic_exact
-III.10	Corollary	A distinguished axis	exact	35	TorusModel.beta_one_exact
-III.12	Theorem	The unrestricted kernel does not define a source	finite or conditional core	36	TorusModel.SourceNoGo.source_no_go;TorusModel.SourceNoGo.not_summable_of_tendsto_one;TorusModel.SourceNoGo.inverse_weight_ratio_two;TorusModel.SourceNoGo.scalar_transport_commutes;TorusModel.SourceNoGo.distinct_dirac_state_measures
-III.13	Proposition	Simultaneous finite retention	exact	38	TorusModel.simultaneous_finite_retention
-III.14	Definition	Finite source and probability law	exact	41	TorusModel.canonicalOneStepSupport;TorusModel.canonicalOneStepSupport_card
-III.15	Definition	Fields, state--field map and fixed input data	exact	42	TorusModel.pinnedClockSpace
-III.16	Definition	Action, reference measure and reflection	supporting lemmas or cited results	42	TorusModel.finite_product_gaussian_integrable;TorusModel.sourceMoveOperator_right_commutes
-III.17	Proposition	Well-defined finite model	finite or conditional core	47	TorusModel.finite_product_gaussian_integrable;TorusModel.canonicalOneStepSupport_card;TorusModel.pinnedClockSpace_sum_zero;TorusModel.sourceMoveOperator_right_commutes
-III.18	Lemma	Non-amplification after positive history blocking	exact	48	TorusModel.history_ratio_nonamplification_iterate;TorusModel.history_ratio_nonamplification
-III.19	Proposition	Uniform second moment of clock increments	exact	49	TorusModel.clock_increment_bound
-III.20	Theorem	Continuum topology of the centred clock fluctuation	finite or conditional core	50	TorusModel.clock_continuum_energy_nonuniform
-IV.1	Theorem	Dimension of the marked cover	no Lean counterpart	51	
-IV.2	Corollary	The modular quotient is an orbifold	supporting lemmas or cited results	52	TorusModel.Node.modularTransform_one;TorusModel.Node.modularTransform_mul;TorusModel.Node.modularTransform_modulus_im_pos
-IV.3	Theorem	Time axis and arrow of time	finite or conditional core	53	TorusModel.beta_one_exact
-IV.4	Lemma	Locality of the $D_4$ moves	exact	53	TorusModel.D4_layers_exact
-IV.5	Theorem	Reflection positivity of the finite certification lattice	no Lean counterpart	54	
-IV.7	Theorem	Signature	finite or conditional core	55	TorusModel.lorentz_signature
-IV.8	Theorem	Annealed reflection positivity	no Lean counterpart	56	
-IV.9	Proposition	Common light cone	finite or conditional core	56	TorusModel.common_lightcone
-IV.10	Lemma	Quartic term of the $D_4$ dispersion	exact	57	TorusModel.D4.d4_cosine_quartic_term_exact;TorusModel.D4.quartic_formula;TorusModel.D4.d4_cosine_taylor_quartic_link
-IV.11	Theorem	Euclidean invariance of the Poisson average	finite or conditional core	58	TorusModel.poisson_lorentz
-V.1	Theorem	Relational diffeomorphism invariance	finite or conditional core	60	TorusModel.relational_diff_actions
-V.2	Corollary	No graviton mass	finite or conditional core	61	TorusModel.no_mass_from_shift_invariance
-V.3	Corollary	Local quadratic form of the Poisson ensemble	no Lean counterpart	61	
-V.5	Theorem	Unimodular Einstein gravity at low energy	no Lean counterpart	62	
-V.7	Proposition	No massless composite spin-2 in the minimal model	no Lean counterpart	63	
-V.8	Proposition	Gravity--gauge relation; finite numerical evaluation	supporting lemmas or cited results	64	TorusModel.gravity_gauge_catalogue_cube;TorusModel.gravity_induced_scale_square
-V.10	Proposition	Black-hole entropy; spectral-regularisation input	no Lean counterpart	65	
-V.13	Theorem	Dynamical unimodular gravity	no Lean counterpart	66	
-V.14	Proposition	Reflection positivity of the relational gravitational measure	finite or conditional core	69	TorusModel.reflection_gram_kernel_posSemidef
-V.15	Proposition	Integer volume removes the singularity ambiguity	no Lean counterpart	69	
-VI.1	Definition	Source move operator	exact	73	TorusModel.sourceMoveOperator
-VI.2	Proposition	Spectrum and equivariance of the move operator	finite or conditional core	73	TorusModel.sourceMoveOperator_right_commutes;TorusModel.sourceMoveOperator_smul;TorusModel.sourceMoveOperator_sum
-VI.4	Theorem	Gauge group	supporting lemmas or cited results	75	TorusModel.sourceMoveOperator_right_commutes
-VI.6	Proposition	Minimal local right controls; exact finite calculation	finite or conditional core	77	TorusModel.connected_local_support_unique
-VI.7	Proposition	Covariant source-derived polar links	no Lean counterpart	78	
-VI.8	Proposition	Classical scaling of the polar links	no Lean counterpart	79	
-VI.9	Definition	Torus wave law	exact	80	TorusModel.wave_law
-VI.10	Proposition	Uniform area-bath coupling	exact	81	TorusModel.wave_law_area_bath_coupling;TorusModel.wave_law_area_scaling;TorusModel.waveLog_eq_log_wave_law;TorusModel.waveLog_x_deriv;TorusModel.waveLog_y_deriv;TorusModel.waveLog_log_area_deriv;TorusModel.waveLog_log_y_deriv
-VI.11	Proposition	Contraction of the finite spatial-move renormalisation; computer-assisted	finite or conditional core	81	TorusModel.history_RG_contraction
-VI.12	Proposition	Leakage of the full append-word operator	exact	82	TorusModel.appendBlock_gram;TorusModel.appendBlock_ne_zero
-VI.13	Theorem	Exact reduced history marginal for all-pair memory	exact	83	TorusModel.allpair_history_marginal_scalar;TorusModel.allpair_prefix_energy_perm_invariant
-VI.14	Theorem	Physical-time lift	finite or conditional core	84	TorusModel.physical_time_lift
-VI.15	Theorem	Closed-walk expansion of the induced measure	no Lean counterpart	85	
-VI.16	Lemma	Exponential decay of matter propagators	finite or conditional core	86	TorusModel.geometric_walk_tail
-VI.18	Theorem	Chirality, charges and anomalies	finite or conditional core	87	TorusModel.anomaly_traces_three_generations;TorusModel.charge_quantization
-VI.20	Proposition	Vacuum catalogue; exhaustive computation	no Lean counterpart	89	
-VI.21	Proposition	Minimal history-line realisation of hypercharge	exact	90	TorusModel.hyperchargeConditions_iff;TorusModel.hypercharge_normalised;TorusModel.hypercharge_cubic_anomaly;TorusModel.centre_charges_insufficient;TorusModel.mixedAnomalyMap_ker;TorusModel.greenSchwarz_massless_iff
-VI.22	Proposition	No extra massless $U(1)$; computer-assisted	exact	92	TorusModel.no_extra_U1
-VI.23	Theorem	Coupling values are not fixed	no Lean counterpart	93	
-VI.24	Proposition	Failure of the reverse derivation in the declared catalogue	no Lean counterpart	93	
-VII.1	Proposition	Helical pair	supporting lemmas or cited results	95	TorusModel.helical_equal_frequency;TorusModel.helical_square_equilibrium
-VII.2	Proposition	Resonance makes spatial-move retention exact	supporting lemmas or cited results	96	TorusModel.left_class_sum_right_commutes;TorusModel.resonance_blocking_defect_zero
-VII.4	Proposition	Stability of the wave--geometry Hamiltonian	exact	97	TorusModel.wave_shape_lower_bound;TorusModel.wave_shape_eq_two_iff
-VII.6	Proposition	Properties of the wave--rotor Hamiltonian	finite or conditional core	98	TorusModel.rotor_pair_weight_pos
-VIII.1	Theorem	Uniqueness of the Maxwell form	exact	104	TorusModel.D4.diagonalQuadratic4_perm_isotropic_explicit
-VIII.3	Theorem	No confinement of the Villain $U(1)$; computer-assisted	no Lean counterpart	105	
-VIII.4	Lemma	Gauss-law lemma	exact	106	TorusModel.GaussLaw.massless_of_lower_bound;TorusModel.GaussLaw.range_inclusion_contradiction;TorusModel.GaussLaw.continuous_fourier;TorusModel.GaussLaw.summable_fourierTerm
-VIII.5	Theorem	Villain photon; computer-assisted	finite or conditional core	108	TorusModel.GaussLaw.villain_massless
-VIII.6	Lemma	Hartman--Watson mixture	no Lean counterpart	108	
-VIII.7	Theorem	Continuous Wilson photon	finite or conditional core	109	TorusModel.continuous_wilson_photon_variance_pos
-VIII.9	Lemma	Rank-one defect	exact	110	TorusModel.RankOneDefect.rank_one_energy_update
-VIII.10	Theorem	Poisson Gaussian photon	no Lean counterpart	111	
-VIII.12	Lemma	Holonomies of holes decouple	exact	113	TorusModel.HoleHolonomy.weight_invariant;TorusModel.HoleHolonomy.rational_kernel_subtorus_closed;TorusModel.HoleHolonomy.curvature_observable_indep;TorusModel.HoleHolonomy.product_measure_expectation_of_first;TorusModel.HoleHolonomy.product_measure_expectation_of_second
-VIII.13	Theorem	Cell formula	no Lean counterpart	113	
-VIII.14	Theorem	Isotropy	exact	114	TorusModel.Isotropy.isotropic_positive_of_poisson_symmetry;TorusModel.Isotropy.scalar_of_invariant;TorusModel.Isotropy.isotropic_positive_of_concrete_invariant
-VIII.15	Theorem	Per-sample lower bound	finite or conditional core	114	TorusModel.per_sample_lower_bound
-VIII.16	Proposition	Finite character-flux comparison	no Lean counterpart	116	
-VIII.17	Proposition	Periodic transverse projector	exact	118	TorusModel.transverseProjector_eq;TorusModel.transverseProjector_of_symmetricProjection;TorusModel.transverse_covariance_no_longitudinal
-VIII.18	Lemma	Periodic transverse-rank formula	no Lean counterpart	118	
-IX.1	Proposition	Rank obstruction and compensated cycle completion	finite or conditional core	124	TorusModel.mixedCarrier_rank_le_one
-IX.2	Theorem	Structure of partial breaking	exact	126	TorusModel.ElectroweakBreaking.stabilizer_iff;TorusModel.ElectroweakBreaking.W_mass;TorusModel.ElectroweakBreaking.Z_mass;TorusModel.ElectroweakBreaking.photon_massless;TorusModel.ElectroweakBreaking.massForm_eq_zero_iff
-IX.3	Theorem	Reflection positivity in the finite certification lattice	no Lean counterpart	127	
-IX.4	Theorem	Gaussian level	finite or conditional core	128	TorusModel.gaussian_gap_certificate;TorusModel.ElectroweakCovariance.FieldPerturbationBound.lower;TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_nonneg;TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_pos;TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_summable;TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_tsum_bound;TorusModel.ElectroweakCovariance.covariantLaplacianEnergy_nonneg;TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_summable
-IX.5	Theorem	All orders of perturbation theory	finite or conditional core	129	TorusModel.exponential_convolution_pointwise;TorusModel.finite_kernel_convolution_list
-IX.6	Theorem	Uniqueness of the electroweak state	no Lean counterpart	129	
-IX.7	Proposition	Reduction	finite or conditional core	130	TorusModel.ew_scale_ratio_between;TorusModel.ew_block_two_steps_eq;TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_tsum_bound
-IX.9	Proposition	Same-measure Ward and RP retention	no Lean counterpart	132	
-IX.12	Proposition	Finite low-order data do not prove the analytic polymer bound	exact	136	TorusModel.finite_jet_no_uniform_bound
-IX.13	Lemma	Exact scalar Gaussian quartic fluctuation	exact	136	TorusModel.gaussian_quartic_moments
-IX.14	Lemma	Exact scalar Wilson remainder	exact	137	TorusModel.ElectroweakCovariance.wilson_moments_expanded
-IX.15	Proposition	The unspecialised source does not determine the EW gap	no Lean counterpart	138	
-IX.20	Definition	Higgs-stability condition	exact	144	TorusModel.higgsStabilityCondition
-IX.21	Proposition	Fixed-input stability benchmarks; numerical	no Lean counterpart	144	
-X.1	Theorem	Structure of the strong sector	finite or conditional core	147	TorusModel.su3_one_loop_six_flavours
-X.2	Proposition	The gap is the general Yang--Mills problem	no Lean counterpart	149	
-X.3	Proposition	Positive Wilson term on the source-derived finite links	no Lean counterpart	149	
-XI.2	Proposition	Reflection positivity under the stated finite assumptions	supporting lemmas or cited results	155	TorusModel.reflection_gram_kernel_posSemidef;TorusModel.hadamard_gram_kernel_posSemidef
-XI.3	Theorem	"K\""all\'en--Lehmann marked-Poisson rotor reflection positivity"	finite or conditional core	156	TorusModel.rotor_gram_kernel_posSemidef
-XI.4	Corollary	Local Gaussian-bath realisation	finite or conditional core	157	TorusModel.FiniteCompletion.bath_memory_eq_gram
-XI.5	Theorem	Infinite-volume RP for the explicit Wilson--Higgs representative	no Lean counterpart	158	
-XI.6	Theorem	Reflection-positive source-derived link states	exact	158	TorusModel.OS.reflectionPositive_map;TorusModel.OS.compact_rp_sequence_has_rp_subsequence
-XII.1	Theorem	Conditional source-to-continuum theorem	finite or conditional core	170	TorusModel.OS.tight_rp_sequence_has_rp_subsequence;TorusModel.FiniteCompletion.remainder_summable
-XII.2	Proposition	Same-source ordered-product link blocking	finite or conditional core	181	TorusModel.linkBlock_covariant;TorusModel.linkBlock_assoc;TorusModel.linkBlock_unitary;TorusModel.linkBlock_law
-XII.3	Proposition	All-volume Gibbs and reflection-positive state	no Lean counterpart	183	
-XII.4	Proposition	Conditional Ward-transverse pole continuation	finite or conditional core	184	TorusModel.ward_transverse_inverse;TorusModel.inverse_difference_bound;TorusModel.inverses_converge
-XII.5	Theorem	Composite non-identifiability of the unrestricted raw data	no Lean counterpart	188	
-XIII.1	Proposition	Common physical block	exact	197	TorusModel.common_ir_physical_block_diagonal
-XIII.2	Proposition	Hecke cosets and the $D_4$ moves	finite or conditional core	198	TorusModel.hecke_projective_line_counts
-XIII.3	Proposition	Gravitational normalisation in the projected coupled model	finite or conditional core	199	TorusModel.induced_newton_log_sensitivity;TorusModel.constant_newton_log_sensitivity
-XVII.1	Theorem	Confinement from the vortex condition	exact	232	TorusModel.confinement_area_law;TorusModel.static_potential
-XVII.2	Lemma	The twist flows exactly	no Lean counterpart	233	
-XVII.3	Lemma	The bounds hold in every twist sector	no Lean counterpart	234	
-XVII.4	Lemma	Vortex free energy at the end of the flow	finite or conditional core	234	TorusModel.vortex_terminal_bound
-A.1	Lemma	Vertex addition	exact	249	TorusModel.vertex_addition
-A.2	Lemma	Locality of births	no Lean counterpart	250	
-A.3	Lemma	Anchored dual	no Lean counterpart	250	
-A.4	Lemma	Stationary Weyl decomposition	no Lean counterpart	251	
-A.5	Theorem	Upper bound	no Lean counterpart	252	
-A.6	Theorem	High density; conditional quantitative estimate	no Lean counterpart	253	
-E.1	Proposition	Minimal completion data	supporting lemmas or cited results	271	TorusModel.minimalCompletionWitness_separates
-E.2	Proposition	Summable finite Ward remainder	finite or conditional core	272	TorusModel.ward_tail_norm
-E.3	Proposition	Combined finite gravity--Yang--Mills Ward remainder	exact	272	TorusModel.combined_ward_tail
-E.4	Theorem	Periodic coexact compactness	finite or conditional core	273	TorusModel.periodic_fourier_tail_bound
+﻿paper_label	paper_id	kind	title	formalisation	declarations	page	paper_source	proof_lines	named_prerequisites
+def:node	II.1	Definition	Torus node	finite or conditional core	TorusModel.Node	22	en/02_axioms.tex:25		
+hyp:WP	1	Hypothesis	Photon masslessness for the Wilson action	hypothesis (not formalised)		25	en/02_axioms.tex:118		
+hyp:EW	2	Hypothesis	Electroweak gap at fixed background	hypothesis (not formalised)		25	en/02_axioms.tex:122		
+hyp:YM	3	Hypothesis	Yang--Mills mass gap	hypothesis (not formalised)		25	en/02_axioms.tex:126		
+hyp:RP	4	Hypothesis	Averaged reflection positivity	hypothesis (not formalised)		25	en/02_axioms.tex:130		
+def:poisson	III.1	Definition	Source configuration	finite or conditional core	TorusModel.Poisson.finitePoissonMeasure;TorusModel.Poisson.finitePoisson_coordinates_independent;TorusModel.Poisson.finitePoisson_coordinate_hasLaw;TorusModel.Poisson.finitePoisson_two_count_sum_hasLaw	30	en/03_source.tex:108		
+prop:renyi	III.2	Proposition	Poisson law from void probabilities	finite or conditional core	TorusModel.Poisson.FiniteRenyi.eq_of_voidMass_eq	31	en/03_source.tex:116	120–122	def:poisson
+lem:mapping	III.3	Lemma	Mapping theorem	finite or conditional core	TorusModel.Poisson.IsPoissonCountProcess.map;TorusModel.Poisson.IsPoissonCountProcess.count_singleton_ae_eq_zero	31	en/03_source.tex:128	132–185	
+lem:indep	III.4	Lemma	Spatial independence	finite or conditional core	TorusModel.Poisson.IsPoissonCountProcess.indepFun_count_of_disjoint	32	en/03_source.tex:189	192–194	
+def:d4chart	III.5	Definition	Global data coordinates and the $D_4$ chart	finite or conditional core	TorusModel.d4ChartCoordinates	33	en/03_source.tex:203		
+prop:d4chart	III.6	Proposition	Compatibility of area and $D_4$ valuations	finite or conditional core	TorusModel.D4.d4_chart_compatibility_full	33	en/03_source.tex:227	236–241	def:d4chart
+def:weight	III.7	Definition	Determinant valuation and source weight	exact	TorusModel.D4.source_weight_definition_exact	34	en/03_source.tex:245		
+prop:sectors	III.9	Proposition	Sector split of the moves	exact	TorusModel.D4.sector_split_algebraic_exact;TorusModel.D4.difference_root_reflection_eq_swap;TorusModel.D4.pair_has_two_oriented_difference_roots;TorusModel.D4.a3WeylEquivS4	35	en/03_source.tex:265	273–279	
+cor:axis	III.10	Corollary	A distinguished axis	exact	TorusModel.beta_one_exact	36	en/03_source.tex:283	286–297	prop:sectors
+thm:literal	III.12	Theorem	The unrestricted kernel does not define a source	finite or conditional core	TorusModel.SourceNoGo.source_no_go;TorusModel.SourceNoGo.not_summable_of_tendsto_one;TorusModel.SourceNoGo.inverse_weight_ratio_two;TorusModel.SourceNoGo.scalar_transport_commutes;TorusModel.SourceNoGo.distinct_dirac_state_measures	38	en/03_source.tex:318	331–347	prop:heckeD4
+prop:simultaneous-history-coframe	III.13	Proposition	Simultaneous finite retention	exact	TorusModel.simultaneous_finite_retention;TorusModel.historyGenerator_right_commutes;TorusModel.cuspProjection_historyGenerator	40	en/03_source.tex:360	370–379	
+def:canonical-source	III.14	Definition	Finite source and probability law	finite or conditional core	TorusModel.canonicalOneStepSupport;TorusModel.canonicalOneStepSupport_card	42	en/03b_canonical_model.tex:15		
+def:canonical-fields	III.15	Definition	Fields, state--field map and fixed input data	finite or conditional core	TorusModel.pinnedClockSpace	44	en/03b_canonical_model.tex:84		
+def:canonical-action	III.16	Definition	Action, reference measure and reflection	finite or conditional core	TorusModel.finite_product_gaussian_integrable;TorusModel.sourceMoveOperator_right_commutes	45	en/03b_canonical_model.tex:119		
+prop:joint-history-clock-blocking	III.17	Proposition	Exact joint history--clock word blocking	exact	TorusModel.JointHistoryClock.orderedProduct_assoc;TorusModel.JointHistoryClock.block_append	49	en/03b_canonical_model.tex:346	385–415	
+prop:canonical-finite	III.18	Proposition	Well-defined finite model	finite or conditional core	TorusModel.finite_product_gaussian_integrable;TorusModel.canonicalOneStepSupport_card;TorusModel.pinnedClockSpace_sum_zero;TorusModel.sourceMoveOperator_right_commutes	56	en/03b_canonical_model.tex:681	693–709	
+lem:history-ratio-nonamplification	III.19	Lemma	Non-amplification after positive history blocking	exact	TorusModel.history_ratio_nonamplification_iterate;TorusModel.history_ratio_nonamplification	57	en/03b_canonical_model.tex:713	728–740	
+prop:canonical-clock-increment	III.20	Proposition	Uniform second moment of clock increments	finite or conditional core	TorusModel.clock_increment_bound	58	en/03b_canonical_model.tex:747	761–779	def:canonical-action
+thm:canonical-clock-tightness	III.21	Theorem	Continuum topology of the centred clock fluctuation	finite or conditional core	TorusModel.clock_continuum_energy_nonuniform	58	en/03b_canonical_model.tex:783	804–857	
+thm:dim4	IV.1	Theorem	Dimension of the marked cover	finite or conditional core	TorusModel.dim_four	60	en/04_spacetime.tex:39	45–51	def:node;ax:I
+cor:modular-orbifold	IV.2	Corollary	The modular quotient is an orbifold	supporting lemmas or cited results	TorusModel.Node.modularTransform_one;TorusModel.Node.modularTransform_mul;TorusModel.Node.modularTransform_modulus_im_pos	61	en/04_spacetime.tex:56	62–74	thm:dim4;ax:I
+thm:beta1	IV.3	Theorem	Distinguished source axis and drift	exact	TorusModel.beta_one_exact	62	en/04_spacetime.tex:94	97–99	def:weight
+lem:layers	IV.4	Lemma	Locality of the $D_4$ moves	exact	TorusModel.D4_layers_exact	62	en/04_spacetime.tex:117	126–140	
+thm:RP	IV.5	Theorem	Reflection positivity of the finite certification lattice	finite or conditional core	TorusModel.FiniteCompletion.gram_quadratic_nonneg	63	en/04_spacetime.tex:144	165–180	lem:layers
+thm:signature	IV.7	Theorem	Signature	finite or conditional core	TorusModel.lorentz_signature	66	en/04_spacetime.tex:198	211–222	thm:RP;thm:beta1
+thm:annealedRP	IV.8	Theorem	Annealed reflection positivity on a reflected fixed graph	finite or conditional core	TorusModel.annealed_RP	67	en/04_spacetime.tex:229	249–268	thm:RP
+prop:lightcone	IV.9	Proposition	Common light cone	finite or conditional core	TorusModel.common_lightcone	68	en/04_spacetime.tex:294	297–316	
+lem:D4quartic	IV.10	Lemma	Quartic term of the $D_4$ dispersion	exact	TorusModel.D4.d4_cosine_quartic_term_exact;TorusModel.D4.quartic_formula;TorusModel.D4.d4_cosine_taylor_quartic_link	69	en/04_spacetime.tex:335	344–350	
+thm:poissonLorentz	IV.11	Theorem	Euclidean invariance of the Poisson average	finite or conditional core	TorusModel.poisson_lorentz	70	en/04_spacetime.tex:355	358–360	def:poisson;thm:beta1
+thm:relDiff	V.1	Theorem	Relational diffeomorphism invariance	finite or conditional core	TorusModel.relational_diff_actions	72	en/05_gravity.tex:49	52–54	def:poisson;lem:mapping
+cor:nomass	V.2	Corollary	No derivative-free transverse--traceless vertex	finite or conditional core	TorusModel.no_mass_from_shift_invariance	73	en/05_gravity.tex:58	65–67	ax:M;thm:relDiff
+cor:artifact	V.3	Corollary	Conditional local quadratic form	finite or conditional core	TorusModel.einstein_component_of_tracefree;TorusModel.einstein_component_unit_metric;TorusModel.effective_coupling_positive;TorusModel.tracefree_from_volume_constraint;TorusModel.bianchi_conservation_constant;TorusModel.lovelock_selects_einstein;TorusModel.gravity_full_chain	73	en/05_gravity.tex:71	75–77	ax:M;thm:relDiff;cor:nomass
+num:fixed-crystal-comparison	V.4	Numerical	Fixed-crystal comparison	finite or conditional core	TorusModel.correction_factor_in_unit_interval;TorusModel.d4_correction_bound;TorusModel.free_energy_ratio_lt_one	74	en/05_gravity.tex:79		
+thm:gravity	V.5	Theorem	Conditional unimodular Einstein form	finite or conditional core	TorusModel.GravityTracefreeEinstein.einstein_component_of_tracefree;TorusModel.GravityTracefreeEinstein.einstein_component_unit_metric;TorusModel.GravityTracefreeEinstein.effective_coupling_positive	74	en/05_gravity.tex:85	108–138	ax:M;thm:dim4;thm:relDiff;cor:nomass
+num:d4-regulator-sign-tensor	V.6	Numerical	Sign and tensor check in the $D_4$ regulator	finite or conditional core	TorusModel.traceless_sym_modes;TorusModel.gauge_modes;TorusModel.physical_modes;TorusModel.tt_sector_positive_in_d4;TorusModel.quadratic_sign_check	75	en/05_gravity.tex:140		
+prop:noWW	V.7	Proposition	No massless composite spin-2 in the minimal model	finite or conditional core	TorusModel.artifact_dimension_count;TorusModel.bilinear_vanishes_on_subspace_insensitive;TorusModel.real_bilinear_proportional;TorusModel.one_component_bilinear_determined;TorusModel.artifact_uniqueness_scalar	75	en/05_gravity.tex:150	154–158	thm:relDiff;thm:poissonLorentz
+prop:bridge	V.8	Proposition	Gravity--gauge relation; finite numerical evaluation	finite or conditional core	TorusModel.gravity_gauge_catalogue_cube;TorusModel.gravity_induced_scale_square	76	en/05_gravity.tex:189	193–230	
+prop:BH	V.10	Proposition	Black-hole entropy; spectral-regularisation input	finite or conditional core	TorusModel.horizon_cell_entropy_at_ratio	77	en/05_gravity.tex:237	241–266	prop:bridge
+num:regularised-entropy	V.11	Numerical	Entropy check in the regularised model	finite or conditional core	TorusModel.entropy_correction_positive;TorusModel.entropy_decomposition	78	en/05_gravity.tex:268		
+thm:dynGR	V.13	Theorem	Conditional dynamical unimodular gravity	finite or conditional core	TorusModel.friedmann_from_tracefree;TorusModel.TT_wave_equation_from_positive_kinetic;TorusModel.conformal_exclusion;TorusModel.graviton_polarization_count;TorusModel.dynGR_algebraic_core	78	en/05_gravity.tex:282	301–326	ax:M;thm:relDiff;thm:gravity;prop:lightcone
+thm:vector-residue	V.14	Theorem	Conditional acoustic coframe residue	finite or conditional core	TorusModel.eq_neg_self_iff_zero;TorusModel.maxwell_form_scalar_multiple;TorusModel.maxwell_coeff_nonneg;TorusModel.maxwell_coeff_pos_of_spanning;TorusModel.orientation_reversal_kills_cross;TorusModel.maxwell_uniqueness_combined	82	en/05_gravity.tex:428	464–492	
+prop:GRP	V.15	Proposition	Positive crossing kernel for a restricted edge--triangle action	finite or conditional core	TorusModel.reflection_gram_kernel_posSemidef	84	en/05_gravity.tex:531	540–542	ax:M
+prop:intvol	V.16	Proposition	A selected integer-volume boundary rule	finite or conditional core	TorusModel.finiteSecondDifferenceEnergy_nonneg;TorusModel.finiteMassGapEnergy_lower	85	en/05_gravity.tex:553	557–559	
+num:bounce-recombination	V.17	Numerical	Bounce and recombination	finite or conditional core	TorusModel.stiff_eos_bound;TorusModel.density_ratio_decreasing;TorusModel.bounce_density_subcritical	85	en/05_gravity.tex:560		
+def:moveop	VI.1	Definition	Source move operator	exact	TorusModel.sourceMoveOperator	89	en/06_gauge.tex:41		
+prop:Pspec	VI.2	Proposition	Spectrum and equivariance of the move operator	finite or conditional core	TorusModel.sourceMoveOperator_right_commutes;TorusModel.sourceMoveOperator_smul;TorusModel.sourceMoveOperator_sum	90	en/06_gauge.tex:51	58–64	
+thm:gauge	VI.4	Theorem	History commutant and selected gauge factors	finite or conditional core	TorusModel.sourceMoveOperator_right_commutes	91	en/06_gauge.tex:85	97–101	prop:Pspec;con:vacuum
+prop:adjacent-right-controls	VI.7	Proposition	Minimal local right controls; exact finite calculation	exact	TorusModel.connected_local_support_unique	95	en/06_gauge.tex:178	194–206	
+prop:source-polar-links	VI.8	Proposition	Covariant source-derived polar links	finite or conditional core	TorusModel.polar_equivariance_abstract;TorusModel.polar_reversal_abstract;TorusModel.wilson_action_nonneg_unitary;TorusModel.rank3_witness_nonflat;TorusModel.rank2_witness_nonflat;TorusModel.rank3_wilson_positive;TorusModel.rank2_wilson_positive;TorusModel.holonomy_flatness_witness	96	en/06_gauge.tex:223	240–250	
+prop:haar-blocking-limit	VI.9	Proposition	Haar limit for independent link blocks	finite or conditional core	TorusModel.character_norm_contraction;TorusModel.character_norm_decay_of_strict;TorusModel.total_variation_rate;TorusModel.blocked_distribution_haar_limit	96	en/06_gauge.tex:275	287–309	
+prop:polar-link-classical-scaling	VI.10	Proposition	Classical scaling of the polar links	finite or conditional core	TorusModel.plaquette_linear_cancellation;TorusModel.skew_trace_vanishes;TorusModel.rank3_fitted_exponents_close;TorusModel.rank2_fitted_exponents_close	98	en/06_gauge.tex:351	367–378	
+def:wave	VI.11	Definition	Torus wave law	exact	TorusModel.wave_law	99	en/06_gauge.tex:388		
+prop:waveuse	VI.12	Proposition	Common logarithmic area response	exact	TorusModel.wave_law_area_bath_coupling;TorusModel.wave_law_area_scaling;TorusModel.waveLog_eq_log_wave_law;TorusModel.waveLog_x_deriv;TorusModel.waveLog_y_deriv;TorusModel.waveLog_log_area_deriv;TorusModel.waveLog_log_y_deriv	99	en/06_gauge.tex:398	412–421	def:wave
+thm:historyRG	VI.13	Proposition	Contraction of the finite spatial-move renormalisation; computer-assisted	finite or conditional core	TorusModel.history_RG_contraction	100	en/06_gauge.tex:425	430–446	
+prop:append-word-leakage	VI.14	Proposition	Leakage of the full append-word operator	exact	TorusModel.appendBlock_gram;TorusModel.appendBlock_ne_zero	101	en/06_gauge.tex:449	469–477	
+thm:all-pair-history-marginal	VI.15	Theorem	Classical history marginal and a coherent lift	exact	TorusModel.allpair_history_marginal_scalar;TorusModel.allpair_prefix_energy_perm_invariant	102	en/06_gauge.tex:481	506–529	
+thm:S2lift	VI.16	Theorem	Finite physical-time lift	finite or conditional core	TorusModel.physical_time_lift	103	en/06_gauge.tex:539	560–578	
+thm:induced	VI.17	Theorem	Closed-walk expansion of the induced measure	finite or conditional core	TorusModel.geometric_walk_tail	104	en/06_gauge.tex:587	598–608	
+lem:walk	VI.18	Lemma	Exponential decay of matter propagators	finite or conditional core	TorusModel.geometric_walk_tail	105	en/06_gauge.tex:612	615–617	
+con:vacuum	VI.19	Construction	Vacuum data	finite or conditional core	TorusModel.WrappedStackCharge.visible_charge_formula;TorusModel.WrappedStackCharge.vanishing_iff_generation_equals_colour;TorusModel.WrappedStackCharge.horizontal_stack_charge;TorusModel.WrappedStackCharge.five_family_charge	106	en/06_gauge.tex:628		
+thm:generations	VI.20	Theorem	Chiral index, charges and anomaly conditions	finite or conditional core	TorusModel.anomaly_traces_three_generations;TorusModel.charge_quantization	107	en/06_gauge.tex:640	650–656	ax:D;thm:gauge;con:vacuum
+prop:vacua	VI.22	Proposition	Bounded matching catalogue and even-cycle audit	finite or conditional core	TorusModel.CatalogueCharge.horizontal_completion_iff;TorusModel.CatalogueCharge.catalogue_charge_partition	112	en/06_gauge.tex:728	752–782	
+prop:history-hypercharge	VI.23	Proposition	Minimal history-line realisation of hypercharge	exact	TorusModel.hyperchargeConditions_iff;TorusModel.hypercharge_normalised;TorusModel.hypercharge_cubic_anomaly;TorusModel.centre_charges_insufficient;TorusModel.mixedAnomalyMap_ker;TorusModel.greenSchwarz_massless_iff	113	en/06_gauge.tex:788	811–825	
+prop:noExtraU1	VI.24	Proposition	Extra abelian mass in the matched candidate catalogue	finite or conditional core	TorusModel.no_extra_U1	116	en/06_gauge.tex:899	913–943	prop:vacua
+thm:boundary	VI.25	Theorem	Coupling values are not fixed	finite or conditional core	TorusModel.SourceWitness.inverse_coupling_changes_with_scale	118	en/06_gauge.tex:947	953–955	
+prop:reverse	VI.26	Proposition	Failure of the reverse derivation in the declared catalogue	finite or conditional core	TorusModel.overconstrained_of_hypercharge_error;TorusModel.finite_scan_minimum_error;TorusModel.finite_scan_maximum_error;TorusModel.no_matching_in_finite_domain;TorusModel.gs_nullity_two	118	en/06_gauge.tex:959	965–974	thm:boundary
+prop:helical	VII.1	Proposition	Helical pair	finite or conditional core	TorusModel.helical_equal_frequency;TorusModel.helical_square_equilibrium	121	en/07_node_dynamics.tex:23	26–28	
+prop:resonance	VII.2	Proposition	Resonance makes spatial-move retention exact	finite or conditional core	TorusModel.left_class_sum_right_commutes;TorusModel.resonance_blocking_defect_zero	122	en/07_node_dynamics.tex:35	38–40	prop:Pspec;prop:waveuse
+con:wave	VII.3	Construction	Wave--geometry Hamiltonian	finite or conditional core	TorusModel.shapeFunction;TorusModel.shapeFunction_eq_two_at_origin;TorusModel.shapeFunction_ge_two;TorusModel.shapeFunction_eq_two_iff;TorusModel.bo_hessian_rho_entry;TorusModel.shape_second_deriv_s_value;TorusModel.shape_second_deriv_x_value;TorusModel.shape_first_deriv_s_vanishes;TorusModel.bo_hessian_diagonal;TorusModel.breathing_cubic_vertex_same_sign;TorusModel.shape_cubic_vertex_opposite_signs;TorusModel.bo_energy_positive	123	en/07_node_dynamics.tex:50		
+prop:wavestab	VII.4	Proposition	Stability of the wave--geometry Hamiltonian	finite or conditional core	TorusModel.wave_shape_lower_bound;TorusModel.wave_shape_eq_two_iff	123	en/07_node_dynamics.tex:60	68–78	
+con:rotor	VII.5	Construction	Wave--rotor Hamiltonian	finite or conditional core	TorusModel.rotorEdgeCoupling;TorusModel.rotorEdgeCoupling_pos;TorusModel.cosine_potential_nonneg;TorusModel.cosine_potential_le_two;TorusModel.rotor_perturbation_bounded;TorusModel.rotor_induced_pair_weight_pos;TorusModel.rotor_induced_pair_weight_nonneg;TorusModel.temporal_inertia_nonneg;TorusModel.magnetisation_well_defined;TorusModel.rp_from_positive_semigroup	125	en/07_node_dynamics.tex:114		
+prop:rotor	VII.6	Proposition	Properties of the wave--rotor Hamiltonian	finite or conditional core	TorusModel.rotor_pair_weight_pos	125	en/07_node_dynamics.tex:126	136–144	prop:wavestab
+nogo:chiral	VII.7	No-Go Result	Zero net chiral index from zero flux	finite or conditional core	TorusModel.net_chiral_index_zero_of_zero_flux;TorusModel.zero_index_allows_paired_zero_modes	127	en/07_node_dynamics.tex:162	165–167	
+nogo:spin2	VII.8	No-Go Result	No graviton from torus oscillations	finite or conditional core	TorusModel.equivariant_map_from_trivial_representation_eq_zero	128	en/07_node_dynamics.tex:169	172–174	
+nogo:hexagonal-generations	VII.9	No-Go Result	No generations from hexagonal modes	finite or conditional core	TorusModel.ChiralModePairing.positive_nonzero_card_eq_negative_nonzero_card;TorusModel.dirac_chirality_flips_eigenvalue;TorusModel.chirality_involution_preserves_nonzero;TorusModel.invariant_subset_eq_univ_of_transitive	128	en/07_node_dynamics.tex:176	180–191	
+nogo:breathing-higgs	VII.10	No-Go Result	No Higgs from breathing	finite or conditional core	TorusModel.pointwiseFixer_eq_univ_of_trivial;TorusModel.pointwiseFixer_ne_univ_of_moved	128	en/07_node_dynamics.tex:193	196–205	
+nogo:triality	VII.11	No-Go Result	No spinors from triality	finite or conditional core	TorusModel.intertwiner_zero_of_opposite_fixed_actions	129	en/07_node_dynamics.tex:207	212–227	
+nogo:partition-function-combinations	VII.12	No-Go Result	Failure of the tested partition-function combinations	exact	TorusModel.tested_partition_candidate_tradeoff	129	en/07_node_dynamics.tex:229	235–252	
+thm:maxwell	VIII.1	Theorem	Uniqueness of the Maxwell form	finite or conditional core	TorusModel.D4.diagonalQuadratic4_perm_isotropic_explicit	130	en/08_em.tex:23	38–81	thm:induced
+thm:nonconf	VIII.3	Theorem	Zero-flux Villain perimeter bound; conditional computer-assisted	finite or conditional core	TorusModel.coulomb_perimeter_bound;TorusModel.KoteckyPreissData;TorusModel.monopole_perimeter_bound;TorusModel.perimeter_excludes_area_law;TorusModel.no_positive_string_tension;TorusModel.certified_kp_margin;TorusModel.variance_bound_below_one	132	en/08_em.tex:87	97–143	thm:villain
+lem:GL	VIII.4	Lemma	Gauss-law lemma	finite or conditional core	TorusModel.GaussLaw.massless_of_lower_bound;TorusModel.GaussLaw.range_inclusion_contradiction;TorusModel.GaussLaw.continuous_fourier;TorusModel.GaussLaw.summable_fourierTerm	133	en/08_em.tex:148	153–154	
+prop:d4-coexact-symbol-counterexample	VIII.5	Proposition	Failure of the cubic coexact comparison for the root-link complex	finite or conditional core	TorusModel.D4CoexactAxis.lower_eigenvalue_lt_cubic;TorusModel.D4CoexactAxis.volume_three_specialization	135	en/08_em.tex:191	205–246	
+thm:d4-coexact-uniform	VIII.6	Theorem	Coexact coercivity for the periodic root-link complex	finite or conditional core	TorusModel.PeriodicTransverseRank.rank_and_kernel_from_blocks	136	en/08_em.tex:248	262–313	
+thm:villain	VIII.7	Theorem	Zero-flux Villain photon; conditional computer-assisted	finite or conditional core	TorusModel.GaussLaw.villain_massless	137	en/08_em.tex:319	333–339	thm:maxwell;lem:GL
+lem:HW	VIII.8	Lemma	Hartman--Watson mixture	finite or conditional core	TorusModel.finite_mixture_swap	138	en/08_em.tex:343	351–370	
+thm:C1	VIII.9	Theorem	Finite continuous Wilson comparison	finite or conditional core	TorusModel.gaussian_quadratic_identity;TorusModel.variational_supremum_one_dim;TorusModel.monotone_variance_decrease;TorusModel.mixture_variance_eq_mean_variance;TorusModel.projector_deletion_bound;TorusModel.sequential_coupling_dominance	139	en/08_em.tex:375	396–425	lem:HW
+lem:HWD	VIII.11	Lemma	Rank-one energy identity	exact	TorusModel.RankOneDefect.rank_one_energy_update	140	en/08_em.tex:443	453–456	
+thm:TBM	VIII.12	Theorem	Gaussian dual flux and a conditional Poisson infrared limit	finite or conditional core	TorusModel.projected_covariance_eq;TorusModel.cov_absorbs_projection;TorusModel.infrared_nonsummability_from_direction_dependence;TorusModel.scaled_lower_bound;TorusModel.tbm_nonsummability_conclusion	141	en/08_em.tex:471	491–504	lem:GL
+num:defect-constructions	VIII.13	Numerical	Why the candidate defect constructions fail	finite or conditional core	TorusModel.energy_loss_exceeds_margin;TorusModel.energy_loss_ratio_lower;TorusModel.super_additive_obstruction;TorusModel.rank_one_loss_too_large;TorusModel.three_tet_loss_bounded;TorusModel.weak_cluster_percolation;TorusModel.dressing_exceeds_tolerance;TorusModel.all_defect_routes_fail	142	en/08_em.tex:519		
+lem:HC	VIII.14	Lemma	Holonomies of holes decouple	finite or conditional core	TorusModel.HoleHolonomy.weight_invariant;TorusModel.HoleHolonomy.rational_kernel_subtorus_closed;TorusModel.HoleHolonomy.curvature_observable_indep;TorusModel.HoleHolonomy.product_measure_expectation_of_first;TorusModel.HoleHolonomy.product_measure_expectation_of_second	144	en/08_em.tex:550	554–556	
+thm:Q1	VIII.15	Theorem	Conditional cell formula	finite or conditional core	TorusModel.NonnegQuadraticForm;TorusModel.polarisation_identity;TorusModel.subadditive_limit_nonneg;TorusModel.boundary_correction_transfer;TorusModel.o4_invariant_quadratic_form_isotropic	145	en/08_em.tex:560	575–588	
+thm:Q2	VIII.16	Theorem	Isotropy	finite or conditional core	TorusModel.Isotropy.isotropic_positive_of_poisson_symmetry;TorusModel.Isotropy.scalar_of_invariant;TorusModel.Isotropy.isotropic_positive_of_concrete_invariant	145	en/08_em.tex:592	596–598	thm:Q1
+thm:Q3minus	VIII.17	Theorem	Conditional exact-sector projection bound	finite or conditional core	TorusModel.per_sample_lower_bound	146	en/08_em.tex:602	613–650	thm:Q1;thm:Q2
+prop:character-flux-comparison	VIII.18	Proposition	Finite character-flux comparison	finite or conditional core	TorusModel.wilson_character_variance_from_generating;TorusModel.wilson_variance_eq_beta;TorusModel.TwoPlaquetteData;TorusModel.constrained_wilson_variance;TorusModel.villain_variance_correction;TorusModel.wilson_variance_ge_villain_at_matched;TorusModel.constrained_variance_ordering	148	en/08_em.tex:694	731–745	
+prop:periodic-transverse-projector	VIII.19	Proposition	Periodic transverse projector	exact	TorusModel.transverseProjector_eq;TorusModel.transverseProjector_of_symmetricProjection;TorusModel.transverse_covariance_no_longitudinal;TorusModel.transverseProjector_isSymmetricProjection	149	en/08_em.tex:765	771–778	
+lem:periodic-transverse-rank	VIII.20	Lemma	Periodic transverse-rank formula	finite or conditional core	TorusModel.PeriodicTransverseRank.rank_and_kernel_from_blocks	150	en/08_em.tex:785	794–808	
+num:transverse-flux	VIII.21	Numerical	Finite transverse Wilson--Villain diagnostics	finite or conditional core	TorusModel.PeriodicTransverseRank.volume_two_rank;TorusModel.PeriodicTransverseRank.volume_two_kernel	150	en/08_em.tex:810		
+thm:d4-driver	VIII.22	Theorem	Conditional $D_4$ Wilson current limit	finite or conditional core	TorusModel.gaussian_ode_unique_solution;TorusModel.variation_of_constants_convergence;TorusModel.d4_root_gram_identity;TorusModel.d4_triangle_gram_identity;TorusModel.d4_incidence_counts;TorusModel.ibp_splitting;TorusModel.wd4_invariant_form_is_scalar	151	en/08_em.tex:838	868–887	
+thm:d4-driver-induced	VIII.23	Theorem	Conditional current limit for the induced closed-walk action	finite or conditional core	TorusModel.walk_count_geometric_bound;TorusModel.polynomial_moment_bound;TorusModel.ibp_induced_splitting;TorusModel.induced_limiting_form_scalar;TorusModel.induced_current_gaussian_limit	152	en/08_em.tex:893	913–929	
+thm:poisson-driver	VIII.24	Theorem	Conditional Poisson current limit	finite or conditional core	TorusModel.dominated_averaging_permits_differentiation;TorusModel.averaged_ode_remainder_bound;TorusModel.poisson_averaged_gaussian_limit;TorusModel.palm_ergodic_would_suffice	153	en/08_em.tex:936	966–981	
+prop:phase-criterion	VIII.25	Proposition	Phase criterion for the field strength	finite or conditional core	TorusModel.exact_direction_identity;TorusModel.spectral_density_continuous_of_summable;TorusModel.wd4_invariant_bivector_form_scalar;TorusModel.coexact_limit_equals_alpha;TorusModel.mass_gap_exclusion;TorusModel.wilson_photon_criterion	154	en/08_em.tex:1005	1018–1026	
+prop:source-mixed-rank	IX.1	Proposition	Rank obstruction and compensated cycle completion	finite or conditional core	TorusModel.mixedCarrier_rank_le_one;TorusModel.rank_le_one_of_first_col_zero	160	en/09_weak.tex:37	53–67	
+thm:EW1	IX.2	Theorem	Structure of partial breaking	exact	TorusModel.ElectroweakBreaking.stabilizer_iff;TorusModel.ElectroweakBreaking.W_mass;TorusModel.ElectroweakBreaking.Z_mass;TorusModel.ElectroweakBreaking.photon_massless;TorusModel.ElectroweakBreaking.massForm_eq_zero_iff	162	en/09_weak.tex:144	159–169	
+thm:EWRP	IX.3	Theorem	Reflection positivity in the finite certification lattice	finite or conditional core	TorusModel.FiniteCompletion.gram_quadratic_nonneg;TorusModel.FiniteCompletion.bath_memory_eq_gram	164	en/09_weak.tex:177	196–219	
+thm:EWCgauss	IX.4	Theorem	Gaussian level	finite or conditional core	TorusModel.gaussian_gap_certificate;TorusModel.ElectroweakCovariance.FieldPerturbationBound.lower;TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_nonneg;TorusModel.ElectroweakCovariance.QuadraticOperatorGapData.total_pos;TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_summable;TorusModel.ElectroweakCovariance.CombesThomasCertificate.kernel_abs_tsum_bound;TorusModel.ElectroweakCovariance.covariantLaplacianEnergy_nonneg;TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_summable	165	en/09_weak.tex:227	256–271	
+thm:EWCpert	IX.5	Theorem	All orders of perturbation theory	finite or conditional core	TorusModel.exponential_convolution_pointwise;TorusModel.finite_kernel_convolution_list	166	en/09_weak.tex:275	282–299	thm:EWCgauss
+thm:G1EW	IX.6	Theorem	Uniqueness of the electroweak state	finite or conditional core	TorusModel.KoteckyPreissCertificate;TorusModel.KoteckyPreissCertificate.contraction_ratio_le_one;TorusModel.KoteckyPreissCertificate.exponential_bound_pos;TorusModel.cluster_series_summable;TorusModel.cluster_series_bound;TorusModel.boundary_influence_exponential_decay;TorusModel.uniqueness_criterion;TorusModel.electroweak_state_unique	167	en/09_weak.tex:303	319–336	thm:EW1;thm:villain
+prop:EWCred	IX.7	Proposition	Reduction	finite or conditional core	TorusModel.ew_scale_ratio_between;TorusModel.ew_block_two_steps_eq;TorusModel.ElectroweakCovariance.ClusterExpansionCertificate.activity_abs_tsum_bound	168	en/09_weak.tex:342	352–368	hyp:EW
+num:infrared-convergence	IX.8	Numerical	Infrared convergence	finite or conditional core	TorusModel.geometric_series_summable;TorusModel.correction_summable_of_geometric;TorusModel.telescoping_sum_bound	169	en/09_weak.tex:370		
+prop:EWRGret	IX.9	Proposition	Same-measure Ward and RP retention	finite or conditional core	TorusModel.ReflectionEquivariantMap;TorusModel.rp_preserved_by_equivariant_pushforward;TorusModel.GaugeEquivariantBlockMap;TorusModel.gauge_invariance_preserved;TorusModel.ward_null_direction;TorusModel.photon_null_preserved;TorusModel.push_forward_compose	170	en/09_weak.tex:384	396–405	
+num:ew-step-constants	IX.10	Numerical	Per-step constants and the two remaining analytic estimates	finite or conditional core	TorusModel.contraction_lt_one;TorusModel.error_positive;TorusModel.margin_check;TorusModel.geometric_convergence	171	en/09_weak.tex:434		
+num:activity-estimate-refinements	IX.11	Numerical	Refinements of the activity estimate	finite or conditional core	TorusModel.contraction_lt_one;TorusModel.error_positive;TorusModel.margin_check;TorusModel.geometric_convergence	172	en/09_weak.tex:452		
+prop:EWfinitejet	IX.12	Proposition	Finite low-order data do not prove the analytic polymer bound	exact	TorusModel.finite_jet_no_uniform_bound	173	en/09_weak.tex:483	488–497	
+lem:EWgauss4	IX.13	Lemma	Exact scalar Gaussian quartic fluctuation	exact	TorusModel.gaussian_quartic_moments	174	en/09_weak.tex:501	509–513	
+lem:EWwilsonexact	IX.14	Lemma	Exact scalar Wilson remainder	finite or conditional core	TorusModel.ElectroweakCovariance.wilson_moments_expanded	174	en/09_weak.tex:517	530–535	
+prop:EWnonid	IX.15	Proposition	The unspecialised source does not determine the EW gap	finite or conditional core	TorusModel.SourceCompletion.no_state_rule_on_noninjective_fibre;TorusModel.SourceCompletion.constant_observation_pushforward_equal	176	en/09_weak.tex:592	599–626	hyp:EW
+num:interval-covariance-input	IX.16	Numerical	Interval-certified covariance input	finite or conditional core	TorusModel.interval_containment;TorusModel.positive_definite_criterion_2x2;TorusModel.interval_product_bound	177	en/09_weak.tex:648		
+num:ew-projected-bounds	IX.17	Numerical	Uniform fourth-chaos and projected finite-volume bounds	finite or conditional core	TorusModel.gaussian_fourth_moment_ratio;TorusModel.fourth_chaos_bound;TorusModel.projection_idempotent;TorusModel.projected_bound_nonneg	177	en/09_weak.tex:669		
+def:hstab	IX.20	Definition	Higgs-stability condition	exact	TorusModel.higgsStabilityCondition	182	en/09_weak.tex:734		
+prop:hstab	IX.21	Proposition	Fixed-input stability benchmarks; numerical	finite or conditional core	TorusModel.V;TorusModel.copositive_iff;TorusModel.boundedBelow_iff;TorusModel.dterm_on_flat_boundary	182	en/09_weak.tex:746	758–781	
+thm:ew-fixed-cutoff-gap	IX.22	Theorem	Conditional projected electroweak clustering at fixed cutoff	finite or conditional core	TorusModel.numSteps;TorusModel.ProjectedRecurrenceData;TorusModel.projected_endpoint_sum_lt_one;TorusModel.certified_x6;TorusModel.certified_x8;TorusModel.certified_endpoint_sum;TorusModel.certified_endpoint_sum_value;TorusModel.step_contraction;TorusModel.n_step_contraction_bounded;TorusModel.TerminalKPData;TorusModel.terminal_kp_contraction;TorusModel.exponential_decay_from_kp;TorusModel.ElectroweakClusteringHypotheses;TorusModel.electroweak_clustering_conditional	185	en/09_weak.tex:827	865–887	
+lem:chargeblock	IX.19	Lemma	Charge conjugation and finite blocking	finite or conditional core	TorusModel.odd_weighted_moment_of_involution	181	en/09b_tensor.tex:55	59–69	prop:EWRGret
+thm:strong	X.1	Theorem	Structure of the strong sector	finite or conditional core	TorusModel.su3_one_loop_six_flavours	188	en/10_strong.tex:18	39–41	hyp:RP;thm:RP;thm:gauge;thm:generations;thm:induced
+prop:YMwindow	X.2	Proposition	The gap is the general Yang--Mills problem	finite or conditional core	TorusModel.su3_cutoff_wilson_beta_exact	189	en/10_strong.tex:45	50–65	hyp:YM
+prop:source-positive-wilson	X.3	Proposition	Positive Wilson term on the source-derived finite links	finite or conditional core	TorusModel.source_wilson_coefficient_pos;TorusModel.source_wilson_displayed_contributions_pos	189	en/10_strong.tex:69	89–97	prop:source-polar-links;thm:induced
+num:averaged-rp-tests	XI.1	Numerical	Tests of averaged reflection positivity	finite or conditional core	TorusModel.outer_product_posSemidef;TorusModel.spectral_crossing_kernel_posSemidef;TorusModel.hadamard_power_posSemidef;TorusModel.factorised_density_rp_core;TorusModel.capped_partition_function_pos;TorusModel.reflected_spectral_kernel_posSemidef	194	en/11_unitarity.tex:26		
+prop:RPSconditional	XI.2	Proposition	Reflection positivity under the stated finite assumptions	finite or conditional core	TorusModel.reflection_gram_kernel_posSemidef;TorusModel.hadamard_gram_kernel_posSemidef	195	en/11_unitarity.tex:38	45–47	
+thm:KLRP	XI.3	Theorem	Reflection positivity of a capped marked-Poisson rotor measure	finite or conditional core	TorusModel.rotor_gram_kernel_posSemidef	196	en/11_unitarity.tex:51	82–115	
+cor:KLRPbath	XI.4	Corollary	Ultraviolet-smeared Gaussian-bath realisation	finite or conditional core	TorusModel.FiniteCompletion.bath_memory_eq_gram	198	en/11_unitarity.tex:148	170–190	thm:KLRP
+thm:EWRPinf	XI.5	Theorem	Infinite-volume RP for the explicit Wilson--Higgs representative	finite or conditional core	TorusModel.OS.tight_rp_sequence_has_rp_subsequence	199	en/11_unitarity.tex:196	205–220	thm:EWRP
+thm:polar-link-rp	XI.6	Theorem	Reflection positivity under a source-to-link map	exact	TorusModel.OS.reflectionPositive_map;TorusModel.OS.compact_rp_sequence_has_rp_subsequence	199	en/11_unitarity.tex:223	236–252	
+prop:gaussianRPcontinuum	XI.7	Proposition	Gaussian continuum limit with finite-component contact term	finite or conditional core	TorusModel.OS.reflectionPositive_of_tendsto	201	en/11_unitarity.tex:316	347–417	
+thm:source-continuum	XII.1	Theorem	Conditional source-to-continuum theorem	finite or conditional core	TorusModel.OS.tight_rp_sequence_has_rp_subsequence;TorusModel.FiniteCompletion.remainder_summable;TorusModel.ConditionalContinuumCore.rp_subsequence_and_summable_ward_remainder	218	en/12_conditions.tex:374	478–546	
+prop:root-clock-seed	XII.2	Proposition	Auxiliary choices for the clock	exact	TorusModel.SignedRootClock.uniform_root_product;TorusModel.SignedRootClock.seed_cardinality_bounds	225	en/12_conditions.tex:753	759–769	
+prop:root-clock-laws	XII.3	Proposition	Root laws for the prescribed marks	exact	TorusModel.SignedRootClock.root_laws_for_target;TorusModel.SignedRootClock.product_iff_signed_masses;TorusModel.SignedRootClock.joint_mass_by_orientation;TorusModel.SignedRootClock.clock_row_variation	226	en/12_conditions.tex:778	791–801	
+prop:root-clock-moments	XII.4	Proposition	Two cubic moments determine root uniformity	exact	TorusModel.SignedRootClock.pair_moment_formulas;TorusModel.SignedRootClock.first_moment_by_pairs;TorusModel.SignedRootClock.centered_opposite_pairs;TorusModel.SignedRootClock.uniform_iff_two_cubic_moments	227	en/12_conditions.tex:827	832–855	
+prop:semigroup-selector	XII.5	Proposition	Blocking semigroup and selector	finite or conditional core	TorusModel.FiniteCompletion.pushforward_comp;TorusModel.FiniteCompletion.invariant_function_constant	231	en/12_conditions.tex:1000	1008–1016	
+prop:same-source-link-blocking	XII.6	Proposition	Same-source ordered-product link blocking	exact	TorusModel.linkBlock_covariant;TorusModel.linkBlock_assoc;TorusModel.linkBlock_unitary;TorusModel.linkBlock_law	236	en/12_conditions.tex:1226	1237–1246	
+prop:wilson-all-volume-state	XII.7	Proposition	Hypercubic periodic Wilson Gibbs state with reflection positivity	finite or conditional core	TorusModel.Gibbs.measure_isProbability;TorusModel.Gibbs.block_isProbability;TorusModel.Gibbs.block_comp	238	en/12_conditions.tex:1299	1315–1346	
+prop:wilson-conditional-pole	XII.8	Proposition	Ward-transverse inverse and conditional pole	finite or conditional core	TorusModel.ward_transverse_inverse;TorusModel.inverse_difference_bound;TorusModel.inverses_converge	239	en/12_conditions.tex:1354	1416–1448	
+thm:composite-nonidentifiability	XII.9	Theorem	Composite non-identifiability of the unrestricted raw data	exact	TorusModel.CompositeNonIdentifiability.four_pair_obstruction;TorusModel.SourceWitness.no_recovery_on_fibre;TorusModel.SourceWitness.reflected_covariances_positive;TorusModel.SourceWitness.hermite_reflection_signs;TorusModel.SourceWitness.coframe_mixed_difference;TorusModel.SourceWitness.coframe_mixed_ranks;TorusModel.SourceWitness.complex_line_and_matrix_block;TorusModel.SourceCompletion.pushWeight_identifiable_iff_observation_injective	244	en/12_conditions.tex:1592	1608–1665	def:canonical-source
+prop:commonIR	XIII.1	Proposition	Common physical block	exact	TorusModel.common_ir_physical_block_diagonal;TorusModel.finite_schur_minimum;TorusModel.schur_compressed_inverse_difference;TorusModel.schur_covariance_preserved_iff;TorusModel.schur_common_physical_covariance	253	en/12b_models.tex:169	214–248	
+prop:heckeD4	XIII.2	Proposition	Hecke cosets and the $D_4$ moves	finite or conditional core	TorusModel.hecke_projective_line_counts	255	en/12b_models.tex:261	269–271	
+prop:kappa	XIII.3	Proposition	Gravitational normalisation in the projected coupled model	finite or conditional core	TorusModel.induced_newton_log_sensitivity;TorusModel.constant_newton_log_sensitivity	256	en/12b_models.tex:275	282–284	
+num:kV1	XIII.4	Numerical	Shape sensitivity of the V1 reference point	supporting lemmas or cited results	TorusModel.reference_point_distinct;TorusModel.distance_bound_positive;TorusModel.sensitivity_ratio_finite	256	en/12b_models.tex:287		
+thm:confinement-window	XVII.1	Theorem	Confinement from the vortex condition	finite or conditional core	TorusModel.confinement_area_law;TorusModel.static_potential	290	en/17_yang_mills_overview.tex:299	319–343	
+lem:twist-flow	XVII.2	Lemma	The twist flows exactly	finite or conditional core	TorusModel.partition_sum_equiv;TorusModel.twist_flow_exact_relabelling;TorusModel.twist_flow_ratio_invariant;TorusModel.twist_stack_movement	291	en/17_yang_mills_overview.tex:384	393–407	
+lem:twist-uniform	XVII.3	Lemma	The bounds hold in every twist sector	finite or conditional core	TorusModel.twist_uniform_sector_bound_via_flow;TorusModel.twist_uniform_sup_bound	292	en/17_yang_mills_overview.tex:411	415–428	lem:twist-flow
+lem:vortex-terminal	XVII.4	Lemma	Vortex free energy at the end of the flow	finite or conditional core	TorusModel.vortex_terminal_bound	292	en/17_yang_mills_overview.tex:432	442–463	lem:twist-flow;lem:twist-uniform
+lem:vertexAdd	A.1	Lemma	Vertex addition	finite or conditional core	TorusModel.vertex_addition	311	en/A_homogenisation.tex:25	32–34	
+lem:birth	A.2	Lemma	Locality of births	finite or conditional core	TorusModel.no_new_classes_when_link_connected;TorusModel.new_classes_bounded_by_link_kernel	311	en/A_homogenisation.tex:38	44–64	lem:vertexAdd
+lem:anchored	A.3	Lemma	Anchored dual	finite or conditional core	TorusModel.exists_dual_vanishing_on_subspace_nonzero_at;TorusModel.anchored_dual_of_not_in_range;TorusModel.anchored_dual_annihilator_rank	312	en/A_homogenisation.tex:68	76–87	
+lem:W	A.4	Lemma	Stationary Weyl decomposition	finite or conditional core	TorusModel.cutoff_energy_upper_bound;TorusModel.ergodic_limit_zero_of_eventually_small;TorusModel.weyl_decomposition_of_zero_residual;TorusModel.cutoff_sublinear_combined	313	en/A_homogenisation.tex:91	106–142	
+thm:Q3plus	A.5	Theorem	Conditional matching projection formula	finite or conditional core	TorusModel.exists_dual_vanishing_on_subspace_nonzero_at;TorusModel.anchored_dual_of_not_in_range;TorusModel.anchored_dual_annihilator_rank	314	en/A_homogenisation.tex:146	165–177	thm:Q3minus
+thm:HD	A.6	Theorem	Finite-window occupancy and the all-scale obstruction	exact	TorusModel.SourceWitness.equal_window_occupancy;TorusModel.SourceWitness.window_occupancy_lower_bound;TorusModel.SourceWitness.infinitely_many_empty_windows	315	en/A_homogenisation.tex:188	208–218	
+num:model-density	A.7	Numerical	Model density $r_c=1.5$	exact	TorusModel.critical_density_value;TorusModel.critical_density_positive;TorusModel.critical_density_gt_one;TorusModel.excess_density	315	en/A_homogenisation.tex:225		
+lem:fibring	B.1	Lemma	Fibring	finite or conditional core	TorusModel.fibred_eigenspace_invariance;TorusModel.fibred_eigenspace_add;TorusModel.fibred_eigenspace_smul	317	en/A2_continuum_proofs.tex:42	53–66	
+lem:schur	B.2	Lemma	Schur complement	finite or conditional core	TorusModel.finite_schur_minimum;TorusModel.schur_compressed_inverse_difference	317	en/A2_continuum_proofs.tex:68	80–107	
+lem:no-invariant	B.3	Lemma	No invariant vectors	finite or conditional core	TorusModel.shift_invariant_norm_sq;TorusModel.shift_invariant_norm_pos;TorusModel.shift_invariant_norm_monotone	318	en/A2_continuum_proofs.tex:116	119–122	
+lem:weyl	B.4	Lemma	Weyl lemma	finite or conditional core	TorusModel.injective_of_inner_pos_def;TorusModel.eq_of_pos_def_apply_eq;TorusModel.norm_image_pos_of_coercive	318	en/A2_continuum_proofs.tex:128	135–151	
+lem:rayleigh	B.5	Lemma	Rayleigh squeeze	finite or conditional core	TorusModel.VariationalRayleighSqueeze.minimum_le_of_pointwise_energy_le	320	en/A2_continuum_proofs.tex:224	233–240	
+lem:constant-mode-obstruction	B.6	Lemma	Constant-mode obstruction	finite or conditional core	TorusModel.constant_in_kernel_of_difference_form;TorusModel.dirichlet_response_pos;TorusModel.constant_mode_gap;TorusModel.wired_response_limit_pos	321	en/A2_continuum_proofs.tex:250	256–269	
+hyp:neutral-response	5	Hypothesis	Neutral terminal response	hypothesis (not formalised)		321	en/A2_continuum_proofs.tex:271		
+hyp:cell-poincare	6	Hypothesis	Quantitative cell estimate	hypothesis (not formalised)		322	en/A2_continuum_proofs.tex:309		
+hyp:local-attachment	7	Hypothesis	Quantitative local attachment	hypothesis (not formalised)		322	en/A2_continuum_proofs.tex:321		
+prop:annulus-poincare	B.7	Proposition	Weak annulus Poincar\'e inequality, conditional	finite or conditional core	TorusModel.poincare_from_spectral_gap;TorusModel.annulus_gap_lower_bound;TorusModel.variance_eq_norm_of_mean_zero;TorusModel.conditional_poincare_bound	322	en/A2_continuum_proofs.tex:333	345–404	
+prop:neutral-response-qualitative	B.8	Proposition	Zero-mass neutral response on the infinite cluster, conditional	finite or conditional core	TorusModel.killed_resolvent_bound;TorusModel.transient_resolvent_finite;TorusModel.recurrent_resolvent_diverges;TorusModel.polynomial_decay_positive;TorusModel.exponential_decay_with_gap	324	en/A2_continuum_proofs.tex:409	425–485	
+lem:buffered-components	B.9	Lemma	Connecting buffered components	exact	TorusModel.BufferedConnectivity.connected_along_overlapping_index_path	325	en/A2_continuum_proofs.tex:492	500–506	
+lem:zero-mode-factor	B.10	Lemma	Finite-component zero-mode normalization	finite or conditional core	TorusModel.zero_mode_cofactor_identity;TorusModel.det_prime_eq_card_mul_minor	325	en/A2_continuum_proofs.tex:515	524–531	
+lem:joint-shift	B.11	Lemma	Regulated joint shift	finite or conditional core	TorusModel.diagonal_lower_bound_of_gershgorin;TorusModel.gaussian_shift_factor_nonneg;TorusModel.denominator_le_twelve_plus_eps;TorusModel.ratio_antitone_of_pos_num;TorusModel.tetrahedron_gershgorin_diagonal	328	en/A2_continuum_proofs.tex:643	668–680	
+thm:fs-d4	B.12	Theorem	Regulated $D_4$ local current-activity bound under extraction	finite or conditional core	TorusModel.gershgorin_denom_bound;TorusModel.single_factor_exponent_pos;TorusModel.product_bound_of_individual_bounds;TorusModel.betaStar_lt_rational	330	en/A2_continuum_proofs.tex:738	761–798	
+prop:overlap-locality	B.13	Proposition	Exponential overlap locality under a spectral gap	finite or conditional core	TorusModel.spectral_param_range;TorusModel.propagation_radius_power;TorusModel.cutoff_index_bound;TorusModel.geometric_tail_bound;TorusModel.binomial_coeff_le_one;TorusModel.decay_constant_pos;TorusModel.tail_exponential_bound	331	en/A2_continuum_proofs.tex:821	832–849	
+prop:source-gram	B.14	Proposition	Scale control and transported-point covariance	finite or conditional core	TorusModel.covariance_window_of_concentration;TorusModel.poisson_count_lower_tail;TorusModel.transported_covariance_bound;TorusModel.covariance_error_decomposition	332	en/A2_continuum_proofs.tex:899	910–925	
+prop:finite-poisson-ward-nonclosure	B.15	Proposition	Finite Poisson Ward identity and coframe nonclosure	finite or conditional core	TorusModel.FiniteMomentNonidentifiability.second_moment_not_function_of_first	333	en/A2_continuum_proofs.tex:949	986–1065	
+cor:finite-projected-ward	B.16	Corollary	Projected finite coframe Ward identity	finite or conditional core	TorusModel.covariance_variation_frobenius_bound;TorusModel.sylvester_variation_bound;TorusModel.chain_rule_ward_projection;TorusModel.distributional_divergence_identity;TorusModel.conditional_expectation_exists_of_bounded	335	en/A2_continuum_proofs.tex:1067	1087–1103	prop:finite-poisson-ward-nonclosure
+prop:minimal-completion-data	F.1	Proposition	Separation witnesses for finite completion choices	finite or conditional core	TorusModel.minimalCompletionWitness_separates	354	en/E_finite_model_certificates.tex:14	26–45	
+prop:finite-ward-tail	F.2	Proposition	Summable finite Ward remainder	finite or conditional core	TorusModel.ward_tail_norm	355	en/E_finite_model_certificates.tex:57	66–72	
+prop:combined-ward-tail	F.3	Proposition	Combined finite gravity--Yang--Mills Ward remainder	finite or conditional core	TorusModel.combined_ward_tail	356	en/E_finite_model_certificates.tex:79	96–106	
+thm:periodic-rellich	F.4	Theorem	Fixed-domain periodic coexact compactness	finite or conditional core	TorusModel.periodic_fourier_tail_bound	357	en/E_finite_model_certificates.tex:115	140–155	
+prop:poisson-prime-windows	F.5	Proposition	Prime neighbours of a Poisson node	finite or conditional core	TorusModel.PrimeClock.countable_relation_null;TorusModel.PrimeClock.first_window_probability	359	en/E_finite_model_certificates.tex:215	224–228	
+prop:hecke-raw-clock	F.6	Proposition	Correlations of the row-normalised prime clock	finite or conditional core	TorusModel.PrimeClock.repeated_zero_excess	360	en/E_finite_model_certificates.tex:232	236–247	
+prop:hecke-entropy-clock	F.7	Proposition	Prime clock with prescribed shape marginals	finite or conditional core	TorusModel.PrimeClock.shell_probability_sum;TorusModel.PrimeClock.shell_minimum_iff;TorusModel.PrimeClock.three_prime_secant_obstruction;TorusModel.PrimeClock.beta_one_prime_odds_separated	361	en/E_finite_model_certificates.tex:255	263–277	

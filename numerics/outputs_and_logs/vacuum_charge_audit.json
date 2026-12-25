@@ -1,0 +1,2988 @@
+{
+  "title": "Even-cycle charge audit of the bounded matching catalogue",
+  "selection": "76 coupling-matched rows before even-cycle charge completion",
+  "chargeConvention": "visible stacks counted once; background first charge 16",
+  "firstChargeFormula": "3*na2*B1*R + 2*nb1*B2 + nd2*B1",
+  "parameterDefinitions": "B1=1/b1, B2=1/b2, R=1/r",
+  "horizontalUnitFormula": "2*B1*B2",
+  "matchedCandidateCount": 76,
+  "chargeCompletableCount": 74,
+  "numericalOutputClassCount": 16,
+  "lowRankCandidateCount": 52,
+  "lowRankChargeCompletableCount": 52,
+  "axionCandidateCount": 60,
+  "axionChargeCompletableCount": 58,
+  "excludedRows": [
+    34,
+    72
+  ],
+  "catalogueSourceSha256": "aba7d5da3ac90fe9bed5dd6a3f8c3c3676a819b0a7041f5343339c731c6bc78b",
+  "cycleInputSha256": "776749c0847cf4fd2c6fd5506c270ee2069031a91505317e8896d2a9c15954ca",
+  "capturedCatalogueLogSha256": "bfa8de0b7e5b72de4153d6fdff036fe1967814754d471cf53a742e47b219b2f7",
+  "rows": [
+    {
+      "row": 1,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -2,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        5,
+        3.2
+      ],
+      "firstCharge": -8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 12,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 2,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -2,
+        "nb1": 0,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        4,
+        2
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 81262073329.76614,
+        "inverseAlpha2": 39.75956862391055,
+        "inverseAlpha3": 31.806719016092085,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.16666666666666666
+      }
+    },
+    {
+      "row": 3,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        2.5,
+        5,
+        1.25
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 10739452670607.947,
+        "inverseAlpha2": 42.19128512983301,
+        "inverseAlpha3": 37.2889377452286,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 4,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -2,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 5,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        2.5,
+        3.2,
+        0.6
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 2474822922579658,
+        "inverseAlpha2": 44.903421897140866,
+        "inverseAlpha3": 43.38761794876677,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 6,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        2.5,
+        4,
+        1.25
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1374271985779.5632,
+        "inverseAlpha2": 41.16718580531237,
+        "inverseAlpha3": 34.98202435424792,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 7,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 8,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1565442993738291,
+        "inverseAlpha2": 44.67496329414478,
+        "inverseAlpha3": 42.87441793515797,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 9,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": -2,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": -2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 9,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -0.33333333333333337
+      }
+    },
+    {
+      "row": 10,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -1.3333333333333335
+      }
+    },
+    {
+      "row": 11,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": -3,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 12,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": 3,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 13,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": -3,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 14,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": 3,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 15,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -1.3333333333333335
+      }
+    },
+    {
+      "row": 16,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": 2,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 7,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -0.33333333333333337
+      }
+    },
+    {
+      "row": 17,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        2.5,
+        3.2,
+        0.6
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 2474822922579658,
+        "inverseAlpha2": 44.903421897140866,
+        "inverseAlpha3": 43.38761794876677,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 18,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        2.5,
+        4,
+        1.25
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1374271985779.5632,
+        "inverseAlpha2": 41.16718580531237,
+        "inverseAlpha3": 34.98202435424792,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 19,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 20,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1565442993738291,
+        "inverseAlpha2": 44.67496329414478,
+        "inverseAlpha3": 42.87441793515797,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 21,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 2,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 22,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        2.5,
+        5,
+        1.25
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 10739452670607.947,
+        "inverseAlpha2": 42.19128512983301,
+        "inverseAlpha3": 37.2889377452286,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 23,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 2,
+        "nb1": 0,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        4,
+        2
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 81262073329.76614,
+        "inverseAlpha2": 39.75956862391055,
+        "inverseAlpha3": 31.806719016092085,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.16666666666666666
+      }
+    },
+    {
+      "row": 24,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 2,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        5,
+        3.2
+      ],
+      "firstCharge": 8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 4,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 25,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": -2,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2,
+        2.5
+      ],
+      "firstCharge": -24,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 20,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 9320057955023692,
+        "inverseAlpha2": 45.56496531434007,
+        "inverseAlpha3": 44.873198614235044,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 26,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        5,
+        2.5,
+        2.5
+      ],
+      "firstCharge": -16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 16,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 343066438277786.06,
+        "inverseAlpha2": 43.91790649544097,
+        "inverseAlpha3": 41.1731481304169,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 27,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        5,
+        3.2,
+        5
+      ],
+      "firstCharge": -16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 16,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 545487235299.03094,
+        "inverseAlpha2": 40.70713354399529,
+        "inverseAlpha3": 33.94484400857053,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 28,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": -1,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 29,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": -2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 9,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 30,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": 2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 7,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 31,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": 1,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 32,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        5,
+        2.5,
+        2.5
+      ],
+      "firstCharge": 16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 0,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 343066438277786.06,
+        "inverseAlpha2": 43.91790649544097,
+        "inverseAlpha3": 41.1731481304169,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 33,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        5,
+        3.2,
+        5
+      ],
+      "firstCharge": 16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 0,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 545487235299.03094,
+        "inverseAlpha2": 40.70713354399529,
+        "inverseAlpha3": 33.94484400857053,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 34,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 2,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2,
+        2.5
+      ],
+      "firstCharge": 24,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": null,
+      "chargeCompletable": false,
+      "numericalOutput": {
+        "matchingScale": 9320057955023692,
+        "inverseAlpha2": 45.56496531434007,
+        "inverseAlpha3": 44.873198614235044,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 35,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 0.5,
+        "rInverse": 3,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -3
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.6
+      ],
+      "firstCharge": -16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 4154403462612271,
+        "inverseAlpha2": 45.161833593064806,
+        "inverseAlpha3": 43.96799867003014,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 36,
+      "parameters": {
+        "e": 1,
+        "b1": 1,
+        "b2": 0.5,
+        "rInverse": 3,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 3
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.6
+      ],
+      "firstCharge": 16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 0,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 4154403462612271,
+        "inverseAlpha2": 45.161833593064806,
+        "inverseAlpha3": 43.96799867003014,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 37,
+      "parameters": {
+        "e": 1,
+        "b1": 0.5,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2.5,
+        3.2
+      ],
+      "firstCharge": -8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 38,
+      "parameters": {
+        "e": 1,
+        "b1": 0.5,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2.5,
+        3.2
+      ],
+      "firstCharge": 8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 2,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 39,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -2,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        5,
+        3.2
+      ],
+      "firstCharge": -8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 12,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 40,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -2,
+        "nb1": 0,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        4,
+        2
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 81262073329.76614,
+        "inverseAlpha2": 39.75956862391055,
+        "inverseAlpha3": 31.806719016092085,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.16666666666666666
+      }
+    },
+    {
+      "row": 41,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        2.5,
+        5,
+        1.25
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 10739452670607.947,
+        "inverseAlpha2": 42.19128512983301,
+        "inverseAlpha3": 37.2889377452286,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 42,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -2,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 43,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        2.5,
+        3.2,
+        0.6
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 2474822922579658,
+        "inverseAlpha2": 44.903421897140866,
+        "inverseAlpha3": 43.38761794876677,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 44,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        2.5,
+        4,
+        1.25
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1374271985779.5632,
+        "inverseAlpha2": 41.16718580531237,
+        "inverseAlpha3": 34.98202435424792,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 45,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 46,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1565442993738291,
+        "inverseAlpha2": 44.67496329414478,
+        "inverseAlpha3": 42.87441793515797,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 47,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": -2,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": -2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 9,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -0.33333333333333337
+      }
+    },
+    {
+      "row": 48,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -1.3333333333333335
+      }
+    },
+    {
+      "row": 49,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": -3,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": -4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 10,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 50,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": -1,
+        "nc1": 3,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 51,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": -3,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 52,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 0,
+        "nb1": 1,
+        "nc1": 3,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 436122918164368.2,
+        "inverseAlpha2": 44.03758358949599,
+        "inverseAlpha3": 41.44215672314525,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 53,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 0,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -1.3333333333333335
+      }
+    },
+    {
+      "row": 54,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": -1,
+        "nc1": 2,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 7,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": -0.33333333333333337
+      }
+    },
+    {
+      "row": 55,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        2.5,
+        3.2,
+        0.6
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 2474822922579658,
+        "inverseAlpha2": 44.903421897140866,
+        "inverseAlpha3": 43.38761794876677,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 56,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        2.5,
+        4,
+        1.25
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1374271985779.5632,
+        "inverseAlpha2": 41.16718580531237,
+        "inverseAlpha3": 34.98202435424792,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 57,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 58,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        4,
+        5,
+        0.6
+      ],
+      "firstCharge": 4,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 1565442993738291,
+        "inverseAlpha2": 44.67496329414478,
+        "inverseAlpha3": 42.87441793515797,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 59,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 2,
+        "nd2": 1
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.25
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 980124304548.7832,
+        "inverseAlpha2": 40.99888359086014,
+        "inverseAlpha3": 34.60265434621234,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 60,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        2.5,
+        5,
+        1.25
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 10739452670607.947,
+        "inverseAlpha2": 42.19128512983301,
+        "inverseAlpha3": 37.2889377452286,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 1.6666666666666665
+      }
+    },
+    {
+      "row": 61,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 2,
+        "nb1": 0,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        4,
+        2
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 81262073329.76614,
+        "inverseAlpha2": 39.75956862391055,
+        "inverseAlpha3": 31.806719016092085,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.16666666666666666
+      }
+    },
+    {
+      "row": 62,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 2,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        2.5,
+        5,
+        3.2
+      ],
+      "firstCharge": 8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 4,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 63,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": -2,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2,
+        2.5
+      ],
+      "firstCharge": -24,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 20,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 9320057955023692,
+        "inverseAlpha2": 45.56496531434007,
+        "inverseAlpha3": 44.873198614235044,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 64,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        5,
+        2.5,
+        2.5
+      ],
+      "firstCharge": -16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 16,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 343066438277786.06,
+        "inverseAlpha2": 43.91790649544097,
+        "inverseAlpha3": 41.1731481304169,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 65,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": -1,
+        "nb1": -3,
+        "nc1": -1,
+        "nd2": -1
+      },
+      "shapes": [
+        5,
+        3.2,
+        5
+      ],
+      "firstCharge": -16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 16,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 545487235299.03094,
+        "inverseAlpha2": 40.70713354399529,
+        "inverseAlpha3": 33.94484400857053,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 66,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": -1,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": -6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 11,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 67,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": -2,
+        "nc1": 1,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": -2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 9,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 68,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": -1,
+        "nd2": -2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": 2,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 7,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 69,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 0,
+        "nb1": 2,
+        "nc1": 1,
+        "nd2": 2
+      },
+      "shapes": [
+        4,
+        2,
+        2.5
+      ],
+      "firstCharge": 6,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 5,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 49201500746609.93,
+        "inverseAlpha2": 42.94974978357747,
+        "inverseAlpha3": 38.995932916545286,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": null
+      }
+    },
+    {
+      "row": 70,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        5,
+        2.5,
+        2.5
+      ],
+      "firstCharge": 16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 0,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 343066438277786.06,
+        "inverseAlpha2": 43.91790649544097,
+        "inverseAlpha3": 41.1731481304169,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 71,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 1,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 1
+      },
+      "shapes": [
+        5,
+        3.2,
+        5
+      ],
+      "firstCharge": 16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": 0,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 545487235299.03094,
+        "inverseAlpha2": 40.70713354399529,
+        "inverseAlpha3": 33.94484400857053,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 72,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 1,
+        "rInverse": 3,
+        "na2": 2,
+        "nb1": 3,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2,
+        2.5
+      ],
+      "firstCharge": 24,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 2,
+      "requiredHorizontalUnits": null,
+      "chargeCompletable": false,
+      "numericalOutput": {
+        "matchingScale": 9320057955023692,
+        "inverseAlpha2": 45.56496531434007,
+        "inverseAlpha3": 44.873198614235044,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 73,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 0.5,
+        "rInverse": 3,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": -3
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.6
+      ],
+      "firstCharge": -16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 8,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 4154403462612271,
+        "inverseAlpha2": 45.161833593064806,
+        "inverseAlpha3": 43.96799867003014,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 74,
+      "parameters": {
+        "e": -1,
+        "b1": 1,
+        "b2": 0.5,
+        "rInverse": 3,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 3
+      },
+      "shapes": [
+        3.2,
+        5,
+        1.6
+      ],
+      "firstCharge": 16,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 0,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 4154403462612271,
+        "inverseAlpha2": 45.161833593064806,
+        "inverseAlpha3": 43.96799867003014,
+        "yukawaRanks": {
+          "ru": 3,
+          "rd": 3,
+          "re": 3,
+          "rn": 3
+        },
+        "axionRatio": 1.3333333333333333
+      }
+    },
+    {
+      "row": 75,
+      "parameters": {
+        "e": -1,
+        "b1": 0.5,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": -1,
+        "nb1": -1,
+        "nc1": -1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2.5,
+        3.2
+      ],
+      "firstCharge": -8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 6,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    },
+    {
+      "row": 76,
+      "parameters": {
+        "e": -1,
+        "b1": 0.5,
+        "b2": 1,
+        "rInverse": 1,
+        "na2": 1,
+        "nb1": 1,
+        "nc1": 1,
+        "nd2": 0
+      },
+      "shapes": [
+        5,
+        2.5,
+        3.2
+      ],
+      "firstCharge": 8,
+      "otherCharges": [
+        0,
+        0,
+        0
+      ],
+      "horizontalUnit": 4,
+      "requiredHorizontalUnits": 2,
+      "chargeCompletable": true,
+      "numericalOutput": {
+        "matchingScale": 15921643420.18514,
+        "inverseAlpha2": 38.94886309354243,
+        "inverseAlpha3": 29.975212258413904,
+        "yukawaRanks": {
+          "ru": 2,
+          "rd": 2,
+          "re": 1,
+          "rn": 1
+        },
+        "axionRatio": 0.6666666666666666
+      }
+    }
+  ]
+}

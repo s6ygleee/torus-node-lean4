@@ -22,7 +22,7 @@ def main() -> int:
         "--mapping", type=Path, default=ROOT / "verification" / "paper-lean-map.json"
     )
     parser.add_argument(
-        "--output", type=Path, default=ROOT / "verification-output" / "v1.2.0" / "axioms.json"
+        "--output", type=Path, default=ROOT / "verification-output" / "v2.0.0" / "axioms.json"
     )
     args = parser.parse_args()
 
@@ -38,18 +38,27 @@ def main() -> int:
     )
     permitted = set(policy["permitted_axioms"])
 
+    # Lean 4.36 may wrap the axiom list across several output lines.  Parse
+    # records one declaration at a time instead of assuming one-line output.
     found: dict[str, list[str]] = {}
-    for match in re.finditer(
-        r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", text, flags=re.MULTILINE
-    ):
-        found[match.group(1)] = [
-            value.strip() for value in match.group(2).split(",") if value.strip()
-        ]
-    for match in re.finditer(
-        r"'([^']+)' does not depend on any axioms", text, flags=re.MULTILINE
-    ):
-        found[match.group(1)] = []
-
+    lines = text.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i].lstrip("\ufeff")
+        match = re.match(r"^'([^']+)' depends on axioms:\s*\[(.*)$", line)
+        if match:
+            name = match.group(1)
+            payload = match.group(2)
+            while "]" not in payload and i + 1 < len(lines):
+                i += 1
+                payload += " " + lines[i]
+            payload = payload.split("]", 1)[0]
+            found[name] = [value.strip() for value in payload.split(",") if value.strip()]
+        else:
+            match = re.match(r"^'([^']+)' does not depend on any axioms", line)
+            if match:
+                found[match.group(1)] = []
+        i += 1
     missing = [name for name in expected if name not in found]
     forbidden = {
         name: sorted(set(axioms) - permitted)
@@ -58,7 +67,7 @@ def main() -> int:
     }
     result = {
         "schema": "torus-node-axiom-audit-v1",
-        "release": "v1.2.0",
+        "release": "v2.0.0",
         "permitted_axioms": sorted(permitted),
         "expected_declarations": len(expected),
         "reported_declarations": len(found),

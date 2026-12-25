@@ -1,0 +1,77 @@
+{
+  "records": [
+    {
+      "L": 2,
+      "scalar_zero_momenta": 1,
+      "constant_link_modes_removed": 4,
+      "normalized_scalar_inverse_sum": 0.13411458333333331,
+      "normalized_transverse_covariance_trace": 0.40234374999999994,
+      "symbol_residual": 0.0,
+      "ward_residual": 2.220446049250313e-16,
+      "projector_residual": 1.1102230246251565e-16
+    },
+    {
+      "L": 3,
+      "scalar_zero_momenta": 1,
+      "constant_link_modes_removed": 4,
+      "normalized_scalar_inverse_sum": 0.14266117969821665,
+      "normalized_transverse_covariance_trace": 0.4279835390946499,
+      "symbol_residual": 3.552713678800501e-15,
+      "ward_residual": 4.965068306494546e-16,
+      "projector_residual": 1.1460208695429847e-16
+    },
+    {
+      "L": 4,
+      "scalar_zero_momenta": 1,
+      "constant_link_modes_removed": 4,
+      "normalized_scalar_inverse_sum": 0.14707263764880976,
+      "normalized_transverse_covariance_trace": 0.4412179129464293,
+      "symbol_residual": 1.7763568394002505e-15,
+      "ward_residual": 4.577566798522237e-16,
+      "projector_residual": 2.220446049250313e-16
+    },
+    {
+      "L": 6,
+      "scalar_zero_momenta": 1,
+      "constant_link_modes_removed": 4,
+      "normalized_scalar_inverse_sum": 0.15116973325885297,
+      "normalized_transverse_covariance_trace": 0.4535091997765589,
+      "symbol_residual": 3.552713678800501e-15,
+      "ward_residual": 5.013320832966251e-16,
+      "projector_residual": 2.221957364461414e-16
+    },
+    {
+      "L": 8,
+      "scalar_zero_momenta": 1,
+      "constant_link_modes_removed": 4,
+      "normalized_scalar_inverse_sum": 0.1527777068359835,
+      "normalized_transverse_covariance_trace": 0.4583331205079505,
+      "symbol_residual": 3.552713678800501e-15,
+      "ward_residual": 5.661048867003677e-16,
+      "projector_residual": 2.2313156634788596e-16
+    },
+    {
+      "L": 12,
+      "scalar_zero_momenta": 1,
+      "constant_link_modes_removed": 4,
+      "normalized_scalar_inverse_sum": 0.15396515761529853,
+      "normalized_transverse_covariance_trace": 0.4618954728458956,
+      "symbol_residual": 3.552713678800501e-15,
+      "ward_residual": 7.772800161809615e-16,
+      "projector_residual": 3.3306690738754696e-16
+    },
+    {
+      "L": 16,
+      "scalar_zero_momenta": 1,
+      "constant_link_modes_removed": 4,
+      "normalized_scalar_inverse_sum": 0.1543869398591852,
+      "normalized_transverse_covariance_trace": 0.4631608195775556,
+      "symbol_residual": 3.552713678800501e-15,
+      "ward_residual": 9.155133597044475e-16,
+      "projector_residual": 3.330675135044891e-16
+    }
+  ],
+  "zero_mode_convention": "zero-mean link field; four constant components removed",
+  "mass_term_at_zero": 0.0,
+  "interacting_polymer_bound": "open"
+}

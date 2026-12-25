@@ -1,0 +1,84 @@
+{
+  "schema": "torus-node-claim-certificate-index-v1",
+  "paper_basis": "PRD v2",
+  "records": [
+    {
+      "paper_label": "prop:d4-coexact-symbol-counterexample",
+      "scope": "exact finite incidence certificate plus formal algebraic inequality",
+      "path": "certificates/periodic_d4_coercivity/verify_d4_symbol_counterexample.py",
+      "sha256": "5cf11d66232bafe2e3e28784cfec3e631a91c3cc973d68b9eabbee2b9634f06d"
+    },
+    {
+      "paper_label": "prop:d4-coexact-symbol-counterexample",
+      "scope": "exact finite incidence certificate plus formal algebraic inequality",
+      "path": "certificates/periodic_d4_coercivity/verify_d4_symbol_counterexample_output.txt",
+      "sha256": "fd5535e7115e8946ee44db6c6b03e561fbbff283acf87bcfd17de142ae6ac42b"
+    },
+    {
+      "paper_label": "prop:d4-coexact-symbol-counterexample",
+      "scope": "exact finite incidence certificate plus formal algebraic inequality",
+      "path": "lean/PaperVerifier/TorusModel/D4CoexactAxis.lean",
+      "sha256": "1c3c2e06e434251ee612ef9891f1f8e29c23d065eb878f112e906928ed029a5f"
+    },
+    {
+      "paper_label": "thm:d4-coexact-uniform",
+      "scope": "finite incidence and all-volume combinatorial premise certificate; analytic theorem remains in the paper",
+      "path": "certificates/periodic_d4_coercivity/verify_all_volume_bound.py",
+      "sha256": "e190c9763bc6bc458876b055a7ed1ddec3f83fe9d692ebc51008e00614253b10"
+    },
+    {
+      "paper_label": "thm:d4-coexact-uniform",
+      "scope": "finite incidence and all-volume combinatorial premise certificate; analytic theorem remains in the paper",
+      "path": "certificates/periodic_d4_coercivity/verify_all_volume_bound_output.txt",
+      "sha256": "15c9a7deb2004a9c7f8ba9f0340bf5a083fdd5681ff2cb1baee7239269b9887f"
+    },
+    {
+      "paper_label": "lem:periodic-transverse-rank",
+      "scope": "formal rank-nullity arithmetic conditional on the Fourier block-rank census",
+      "path": "lean/PaperVerifier/TorusModel/PeriodicTransverseRank.lean",
+      "sha256": "416a5cb269ffcabaab6854aa0529b6958fe548d998052ad998146dc3f73a6c83"
+    },
+    {
+      "paper_label": "prop:source-polar-links",
+      "scope": "finite numerical polar-link witness; covariance proof remains in the paper",
+      "path": "supplement/reproducibility/diagnostics/polar_link_hypercharge_higgs_boundary_check.py",
+      "sha256": "93796fd85e6d8577438205f157e890edd46b87bb5cba39d3cfc9a6aa7af78000"
+    },
+    {
+      "paper_label": "prop:source-polar-links",
+      "scope": "finite numerical polar-link witness; covariance proof remains in the paper",
+      "path": "supplement/reproducibility/diagnostics/polar_link_hypercharge_higgs_boundary_result.json",
+      "sha256": "dd012b3b1ff3e0f98b01bee39347745d02c282b65b64d9bc6641cc579eea37cb"
+    },
+    {
+      "paper_label": "prop:source-polar-links",
+      "scope": "finite numerical polar-link witness; covariance proof remains in the paper",
+      "path": "supplement/reproducibility/diagnostics/polar_link_hypercharge_higgs_boundary_output.txt",
+      "sha256": "306d94658ce5880cde621bbe38cd8e9d41beb442cfc41ecc622e5d2a0d8781d9"
+    },
+    {
+      "paper_label": "thm:gravity",
+      "scope": "formal pointwise algebraic reduction only; continuum geometry and positivity remain premises",
+      "path": "lean/PaperVerifier/TorusModel/GravityTracefreeEinstein.lean",
+      "sha256": "ec3a17dd521ae04e4f3c0f5db5ada670c035de6067a5a8eee94522a810b0b21f"
+    },
+    {
+      "paper_label": "thm:source-continuum",
+      "scope": "formal Prokhorov/RP and Ward-summability core plus scalar certificate; the eight source conditions remain premises",
+      "path": "certificates/finite_ward_remainder/ward_tail_sums.py",
+      "sha256": "b11b92b0d36345d02d7d2a2c02d06f1e6ba21b736d439e30ab90700cc46909f7"
+    },
+    {
+      "paper_label": "thm:source-continuum",
+      "scope": "formal Prokhorov/RP and Ward-summability core plus scalar certificate; the eight source conditions remain premises",
+      "path": "certificates/finite_ward_remainder/ward_tail_sums_output.txt",
+      "sha256": "497f220c7605248157e75b4c378fc2ac6dda3102845b9fd8b810ca64da09958b"
+    },
+    {
+      "paper_label": "thm:source-continuum",
+      "scope": "formal Prokhorov/RP and Ward-summability core plus scalar certificate; the eight source conditions remain premises",
+      "path": "lean/PaperVerifier/TorusModel/ConditionalContinuumCore.lean",
+      "sha256": "662eea59b9c95cd2288ae26e93d4ec355e53fcb6dc5d6f95b6c9dd5e04723bc2"
+    }
+  ]
+}

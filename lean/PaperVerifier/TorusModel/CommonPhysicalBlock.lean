@@ -3,8 +3,8 @@
 
   This file isolates the finite diagonal calculation that is explicit in the
   paper.  The inverse used here is the pointwise inverse of diagonal entries;
-  positivity, reducing-subspace, Schur-complement, and continuum claims stay
-  outside this finite core.
+  SchurPhysicalCovariance treats general finite positive block Hessians and
+  gives the exact covariance preservation criterion.
 -/
 import Mathlib.Data.Matrix.Diagonal
 import Mathlib.Data.Matrix.Mul

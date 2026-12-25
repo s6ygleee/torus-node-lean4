@@ -1,4 +1,4 @@
-"""Extract the largest N=15 absolute spectral tails from an earlier calculation's set."""
+"""Extract the largest N=15 absolute spectral tails from the enumerated support-four input set."""
 
 from __future__ import annotations
 

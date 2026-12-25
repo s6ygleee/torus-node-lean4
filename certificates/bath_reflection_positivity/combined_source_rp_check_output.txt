@@ -1,5 +1,4 @@
 {
-  "run": 909,
   "d4_roots": 24,
   "d4_positive_pairs": 12,
   "d4_symbol_min": 0.15,

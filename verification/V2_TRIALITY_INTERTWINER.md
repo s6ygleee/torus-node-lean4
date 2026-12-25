@@ -1,0 +1,3 @@
+# Triality and spinor representations
+
+`TorusModel.intertwiner_zero_of_opposite_fixed_actions` proves a linear-algebra statement: when a symmetry acts as the identity on one space and as minus the identity on another, an intertwining map vanishes if the target has no 2-torsion. The full rotation actions and the identification with the $D_4$ cell and spinor representations are assumptions from the paper's argument.

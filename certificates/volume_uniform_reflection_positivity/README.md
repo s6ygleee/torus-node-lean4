@@ -1,9 +1,9 @@
-# the finite completion volume-uniform RP certificate
+# Reflection positivity for a declared Wilson--Higgs representative
 
 ## Statement
 
 Fix a finite reflection-compatible lattice Λ, with compact link variables
-and Higgs fields (H_x\in\mathbb C^2), and the finite completion Wilson--Higgs action
+and Higgs fields \(H_x\in\mathbb C^2\), with the Wilson--Higgs action
 
 \[
 S_Λ=-\frac{\beta_2}{2}\sum_p\operatorname{ReTr}U_p
@@ -14,9 +14,9 @@ S_Λ=-\frac{\beta_2}{2}\sum_p\operatorname{ReTr}U_p
 \]
 
 where β₁,β₂,κ≥0 and λ>0. The reflection involution preserves the
-couplings and the half-space split. Then the RP defect is exactly zero for
-every finite volume and every admissible reflection plane; in particular the
-RP statement is uniform in |\Lambda|.
+couplings and the half-space split. The normalized finite-volume measure is
+reflection positive at every admissible reflection plane, with no
+volume-dependent constant in the positivity inequality.
 
 Moreover, for lattice degree d and c=2|\mu^2|+\kappa d, the one-site
 fourth moment obeys
@@ -30,7 +30,8 @@ fourth moment obeys
 \]
 
 The right hand side is independent of volume, so the family of local
-marginals is tight. Every locally weak subsequential limit is RP.
+marginals is tight. Every locally weak subsequential limit obtained from these
+reflection-compatible volumes is reflection positive.
 
 ## Proof
 
@@ -63,15 +64,15 @@ incident-link terms are bounded by (2|\mu^2||H_x|^2+κ d|H_x|^2). Therefore
 \le4+c\mathbb E|H_x|^2.
 \]
 
-Writing (Y=(\mathbb E|H_x|^4)^{1/2}) and using
+Writing \(Y=(\mathbb E|H_x|^4)^{1/2}\) and using
 \(\mathbb E|H_x|^2\le Y\) gives the displayed quadratic bound. Compactness of
 the links and this local Higgs bound imply tightness of finite-site marginals;
 a diagonal Prokhorov argument gives a locally weak subsequential limit. RP
 passes to bounded continuous cylinder functions.
 
-## Numerical check of the stored the finite completion scales
+## Numerical check of the selected parameters
 
-The canonical 54 stored scales (the 53 RG steps plus the endpoint) satisfy
+The 54 recorded parameter samples (53 blocking steps and the endpoint) satisfy
 
 \[
 \lambda_{\min}=0.00182909239440014,
@@ -83,20 +84,14 @@ The canonical 54 stored scales (the 53 RG steps plus the endpoint) satisfy
 \kappa=2.
 \]
 
-Thus the bound is finite at every stored scale. This numerical check is only
-an check of the declared completion; it is not a derivation of the completion
-from the archived literal torus source.
+The displayed moment bound is finite at each sampled parameter point. This
+numerical evaluation does not derive the
+Wilson--Higgs representative from the unrestricted torus source.
 
 ## Boundary
 
-This closes the volume-uniform finite/subsequential RP statement for the
-declared H1-real the finite completion class. It does not prove that the literal archived
-torus schema supplies this measure, nor does it prove a continuum cutoff
-removal or the volume-uniform interacting EW polymer bound.
-
-\[
-\boxed{\text{the finite completion finite/subsequential RP, uniform in volume: PROVED}}
-\]
-\[
-\boxed{\text{literal-source RP pullback and continuum EW test: OPEN}}
-\]
+The reflection-positivity and local-moment arguments concern the stated
+reflection-compatible Wilson--Higgs representative and its locally weak
+subsequential limits. They do not identify that measure with the unrestricted
+Poisson-Rips torus source, prove cutoff removal, or establish the interacting
+electroweak mass gap.

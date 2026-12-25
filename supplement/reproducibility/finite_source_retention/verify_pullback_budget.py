@@ -25,7 +25,7 @@ payload = {
         "EW_projected_activity": {
             "q_total": float(reference["EW"]["q_total"]),
             "contraction_margin": ew_margin,
-            "strict_sufficient_condition": f"sum(source transfer errors) <= {ew_margin:.16g}",
+            "strict_sufficient_condition": f"sum(source transfer errors) < {ew_margin:.16g}",
         },
         "gravity_effective_metric": {
             "hessian_floor": m_metric,

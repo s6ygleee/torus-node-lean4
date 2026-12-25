@@ -31,9 +31,16 @@ __pycache__/
 miktex_userconfig/
 archive/
 
+# Temporary and backup files
+*_tmp.lean
+*_tmp.py
+_axioms-*.json
+*.bak
+
 # Stored calculation outputs are reproducibility baselines and are tracked.
 !numerics/outputs_and_logs/*.log
 !supplement/reproducibility/interval_inputs/*.log
 !certificates/**/*.log
 !supplement/reproducibility/diagnostics/matched_villain_crosscheck_record_1023.log
 !verification-records/**/*.log
+tools/_lean4export-v436/

@@ -1,4 +1,4 @@
-"""the `ew_support_four_worst_case` record: Arb interval certificate for an earlier calculation's worst N=15 record."""
+"""Arb interval check for the selected worst N=15 support-four spectral tail."""
 
 from __future__ import annotations
 

@@ -52,8 +52,10 @@ theorem rotor_gram_kernel_posSemidef
   have hU := hI.mul_mul_conjTranspose_same U
   have hEq : rotorGramKernel theta = U * U.transpose := by
     ext i j
-    simp [rotorGramKernel, U, Matrix.mul_apply, Matrix.transpose_apply,
-      Fin.sum_univ_two, Real.cos_sub]
+    change Real.cos (theta i - theta j) =
+      ∑ k : Fin 2, (if k = 0 then Real.cos (theta i) else Real.sin (theta i)) *
+        (if k = 0 then Real.cos (theta j) else Real.sin (theta j))
+    simp [Fin.sum_univ_two, Real.cos_sub]
   rw [hEq]
   simpa only [Matrix.one_mul, Matrix.mul_one,
     Matrix.conjTranspose_eq_transpose_of_trivial] using hU

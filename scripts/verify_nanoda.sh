@@ -21,7 +21,7 @@ if [ -f "$ROOT/tools/nanoda_verify.sh" ]; then
     if [ -n "${NANODA_MODULES:-}" ]; then
       module_count="$(printf '%s\n' $NANODA_MODULES | wc -l | tr -d ' ')"
     else
-      module_count="$(sed -n 's/^import //p' "$ROOT"/lean/PaperVerifier/Sections/*.lean | sort -u | wc -l | tr -d ' ')"
+      module_count="$(sed -n 's/^import //p' "$ROOT/lean/PaperVerifier.lean" | sort -u | wc -l | tr -d ' ')"
     fi
     batch_size="${NANODA_BATCH_SIZE:-4}"
     expected_batches="$(( (module_count + batch_size - 1) / batch_size ))"

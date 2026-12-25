@@ -7,7 +7,7 @@ The Lean environment is locked by files at the root of the canonical project:
   full Git commit rather than a moving branch;
 - `lakefile.toml`: defines the single canonical `PaperVerifier` build target.
 
-The v1.2.0 Mathlib request is pinned to tag commit
+The v2.0.0 Mathlib request is pinned to tag commit
 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The manifest is regenerated only
 after the PRD v2 source freeze. The strict runner rejects a missing or stale
 manifest before it starts Comparator or `lake build -K jobs=1`.

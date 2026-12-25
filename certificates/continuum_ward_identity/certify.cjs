@@ -1,5 +1,5 @@
 'use strict';
-// an earlier calculation: outward-rounded periodic quadrature plus analytic complex-strip remainder.
+// Outward-rounded periodic quadrature with an analytic complex-strip remainder.
 // No library transcendental function is used in the certified branch.
 const fs=require('fs'),path=require('path'),assert=require('assert'),crypto=require('crypto');
 const base=__dirname,N=128,MP=1n<<100n,CP=1n<<60n;

@@ -106,4 +106,43 @@ theorem wave_shape_eq_two_iff (s x : ℝ) :
   · rintro ⟨rfl, rfl⟩
     norm_num
 
+/-- The shape function F at x=0 reduces to the symmetric exponential.
+    F(s,0) = e^{-s/2} + e^{s/2}. -/
+theorem wave_shape_at_x_zero (s : ℝ) :
+    Real.exp (-s / 2) +
+      Real.sqrt (Real.exp s + 0 ^ 2 * Real.exp (-s)) =
+    Real.exp (-s / 2) + Real.exp (s / 2) := by
+  have h1 : 0 ^ 2 * Real.exp (-s) = 0 := by ring
+  rw [h1, add_zero]
+  congr 1
+  have hpos : 0 ≤ Real.exp (s / 2) := (Real.exp_pos _).le
+  rw [show Real.exp s = Real.exp (s / 2) ^ 2 from by
+    rw [sq, ← Real.exp_add]; ring_nf]
+  exact Real.sqrt_sq hpos
+
+/-- The unique shape minimum of F(s,0) = e^{-s/2} + e^{s/2} is at s=0,
+    giving F = 2.  Combined with F(0,x) ≥ F(0,0) = 2 for all x. -/
+theorem wave_shape_unique_minimum_x_zero (s : ℝ) :
+    2 ≤ Real.exp (-s / 2) + Real.exp (s / 2) := by
+  let a := Real.exp (-s / 2)
+  let b := Real.exp (s / 2)
+  have ha : 0 < a := Real.exp_pos _
+  have hb : 0 < b := Real.exp_pos _
+  nlinarith [sq_nonneg (a - b), show a * b = 1 from by
+    dsimp [a, b]; rw [← Real.exp_add]; simp [show -s / 2 + s / 2 = 0 by ring]]
+
+/-- F is strictly greater than 2 when s ≠ 0 or x ≠ 0. -/
+theorem wave_shape_strict_minimum (s x : ℝ) (h : s ≠ 0 ∨ x ≠ 0) :
+    2 < Real.exp (-s / 2) +
+      Real.sqrt (Real.exp s + x ^ 2 * Real.exp (-s)) := by
+  by_contra hle
+  push Not at hle
+  have hge := wave_shape_lower_bound s x
+  have heq : Real.exp (-s / 2) +
+      Real.sqrt (Real.exp s + x ^ 2 * Real.exp (-s)) = 2 := le_antisymm hle hge
+  rw [wave_shape_eq_two_iff] at heq
+  rcases h with hs | hx
+  · exact hs heq.1
+  · exact hx heq.2
+
 end TorusModel

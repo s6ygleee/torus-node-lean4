@@ -3,7 +3,7 @@
 The signed perturbation size `0.434326781895135` and massive denominator
 `3.03778242196671` give scalar ratio `0.142974947367674`; the projected finite
 ratio is `0.125090184782223`. Both lie below the finite signed floor
-`0.199760813595`. The Neumann estimate gives
+`0.199760813595`. The displayed numerical ratio is an operator-level diagnostic. It does not bound a locality-sensitive polymer norm. The operator Neumann estimate gives
 
 \[
   \lVert(A+E)^{-1}\rVert\le(\mu-\lVert E\rVert)^{-1}.
@@ -20,3 +20,5 @@ Files:
 - result: `signed_feshbach_pole_residue_result.json`;
 - execution: `signed_feshbach_pole_residue_output.txt`.
 
+
+The conditional manuscript proposition separately assumes a unital submultiplicative polymer Banach algebra, a uniform bound ||K_V^{-1}||_pol<=C_V, and C_V*epsilon<1. Its polymer inverse bound is C_V/(1-C_V*epsilon). Translation covariance and a common Fourier symbol are further premises for a Fourier residue; a positive near-zero residue in the infinite-volume limit is still open.

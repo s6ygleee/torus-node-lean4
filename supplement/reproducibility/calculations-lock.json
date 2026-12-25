@@ -12,7 +12,7 @@
   "shared_inputs": {
     "cycle_valid.cjs": "776749c0847cf4fd2c6fd5506c270ee2069031a91505317e8896d2a9c15954ca",
     "d4_lattice.cjs": "53f91ee9c455716d13e3e83218edf4dad6a97085abcb3df58faf721c560d7170",
-    "hodge_symbol_d4.cjs": "26a297d62086e84dc17e10e571048077a3f62acbac6f49daaa5e73950cea0aa6",
+    "hodge_symbol_d4.cjs": "3b60e8aa98690917e560e15acf08de5a057078d2a6af5123d656c65b470cece8",
     "photon_ir_gate.cjs": "5367c787a9453b9e7c0bf7cf044d86d0118adb525ed8c8bb0a7c0c583be85702",
     "inputs/source_config.json": "d862a82989112c34ab21073eed831753ca36638882b0b9a259a31dfc5f4f880c"
   },
@@ -40,7 +40,7 @@
       "actual": "stdout",
       "relative_tolerance": 0.0,
       "absolute_tolerance": 0.0,
-      "expected_summary": "76 two-loop survivor vacua; 16 distinct catalogue rows"
+      "expected_summary": "76 pre-completion matched candidates; 16 numerical output classes"
     },
     {
       "order": 2,
@@ -532,12 +532,17 @@
     },
     {
       "order": 24,
-      "classification": "exact_finite_computation",
+      "classification": "finite_numerical_diagnostic",
       "runtime": "node",
       "script": "lift_defect.cjs",
-      "script_sha256": "c81e81b04aa8e1e8c008610661c69dd8aeccc3d480f110e750859618ccd1828b",
-      "inputs": [],
-      "input_files": [],
+      "script_sha256": "7dd05d69807a5548696ec84837213beee4c8dd9ec765522d361f046e02cc5345",
+      "inputs": [
+        "inputs/source_config.json",
+        "fixed pseudorandom seed 4 for the left-algebra test coefficients"
+      ],
+      "input_files": [
+        "inputs/source_config.json"
+      ],
       "seed": 4,
       "command": [
         "node",
@@ -548,7 +553,7 @@
       "actual": "stdout",
       "relative_tolerance": 0.0,
       "absolute_tolerance": 0.0,
-      "expected_summary": "Physical-time lift defect"
+      "expected_summary": "Finite history-weight lift defect diagnostic"
     },
     {
       "order": 25,
@@ -709,6 +714,66 @@
       "relative_tolerance": 0.0,
       "absolute_tolerance": 0.0,
       "expected_summary": "Matter bimodule anomalies"
+    },
+    {
+      "order": 33,
+      "classification": "exact_finite_charge_audit",
+      "runtime": "node",
+      "script": "vacuum_charge_audit.cjs",
+      "script_sha256": "8ec2081dc386298136f49102ad46a9539fe7177dd91074897cc38abaa0e7b985",
+      "inputs": [
+        "vacuum_catalogue.cjs",
+        "cycle_valid.cjs",
+        "orientifold background first charge 16"
+      ],
+      "input_files": [
+        "vacuum_catalogue.cjs",
+        "cycle_valid.cjs"
+      ],
+      "input_hashes": {
+        "vacuum_catalogue.cjs": "aba7d5da3ac90fe9bed5dd6a3f8c3c3676a819b0a7041f5343339c731c6bc78b",
+        "cycle_valid.cjs": "776749c0847cf4fd2c6fd5506c270ee2069031a91505317e8896d2a9c15954ca"
+      },
+      "seed": null,
+      "command": [
+        "node",
+        "vacuum_charge_audit.cjs"
+      ],
+      "expected": "vacuum_charge_audit.json",
+      "expected_sha256": "194c1a70e03446e3f5019a3089fd495740eb28f673a18cc1ca05987cebd30298",
+      "actual": "../outputs_and_logs/vacuum_charge_audit.json",
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "expected_summary": "76 matched candidates; 74 charge-completable; 16 numerical output classes; rows 34 and 72 excluded"
+    },
+    {
+      "order": 34,
+      "classification": "finite_numerical_partner_lift_scan",
+      "runtime": "node",
+      "script": "partner_lifting_scan.cjs",
+      "script_sha256": "2447f47872082eb2ca04c474ec7cc13f9e3a45ed58b4adc286f355abd40a0d94",
+      "inputs": [
+        "cycle_valid.cjs",
+        "thirteen sampled shapes per torus",
+        "one-loop matching inputs embedded in program"
+      ],
+      "input_files": [
+        "cycle_valid.cjs"
+      ],
+      "input_hashes": {
+        "cycle_valid.cjs": "776749c0847cf4fd2c6fd5506c270ee2069031a91505317e8896d2a9c15954ca"
+      },
+      "seed": null,
+      "command": [
+        "node",
+        "partner_lifting_scan.cjs"
+      ],
+      "expected": "partner_lifting_scan.log",
+      "expected_sha256": "9c3f4c67c303f29c6c108b26ced0a9bb232069f843ff0db0bb68b2f08ef03825",
+      "actual": "../outputs_and_logs/partner_lifting_scan.log",
+      "relative_tolerance": 0,
+      "absolute_tolerance": 0,
+      "expected_summary": "3016 one-loop-screened tuples; 3016 liftable; zero failures; maximal required 4s^2 0.9578075368411587"
     }
   ],
   "diagnostic_checks": [
@@ -799,6 +864,37 @@
         "diagnostics/induced_coupling_ratio_check.py"
       ],
       "evidence": "one-loop finite diagnostic; universal induced branch is not a model prediction"
+    },
+    {
+      "classification": "interval_certified_one_hub_bound",
+      "runtime": "python",
+      "script": "diagnostics/hub_interval/verify_hub_interval.py",
+      "script_sha256": "90b3481cdf1c30fb4bea6882e1017df2171dc7e3bff8189e03abaa63ee58e73f",
+      "outputs": [
+        {
+          "path": "diagnostics/hub_interval/hub_failure_bound.json",
+          "sha256": "b42d759c124e2f532bda790932654a29cb7c070ceda22b7e8192a69f49db6099"
+        }
+      ],
+      "command": [
+        "python",
+        "verify_hub_interval.py",
+        "--radial",
+        "60",
+        "--angle",
+        "90",
+        "--slices",
+        "240",
+        "--output",
+        "hub_failure_bound.json"
+      ],
+      "environment": {
+        "python": "3.12.10",
+        "numpy": "2.5.4",
+        "python_flint": "0.9.0",
+        "arb_bits": 192
+      },
+      "evidence": "outward interval upper bound for the specified one-hub failure event; tube and geometric support remain open"
     }
   ]
 }

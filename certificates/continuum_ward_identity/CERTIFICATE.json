@@ -1,5 +1,4 @@
 {
-  "run": 339,
   "status": "CERTIFIED negative continuum shear residual for the specified C3 law at m2=1",
   "original_torus_completion": false,
   "global_completion": false,
@@ -306,5 +305,5 @@
     "path": "shear_derivative.cjs",
     "sha256": "ac9f8f2e9f4128c81b5be8ccfe1fe5f49d97b322824621915720777a9f2f745d"
   },
-  "seconds": 7.66
+  "seconds": 5.43
 }

@@ -1,5 +1,5 @@
 // Hodge symbol of the D4 complex (photon test): is the Feynman-gauge 1-cochain operator Delta_1 = d0 d0^T + d1^T d1 on the D4 complex a scalar times identity
-// in Fourier space (component decoupling)?  Symbol A(k) (12x12 Hermitian, 12 positive-root link directions) as in the photon infrared computation/71.
+// in Fourier space? The symbol A(k) is a 12x12 Hermitian matrix on the 12 positive-root link directions.
 'use strict';
 const roots = []; for (let i = 0; i < 4; i++) for (let j = i + 1; j < 4; j++) for (const si of [1, -1]) for (const sj of [1, -1]) { const r = [0, 0, 0, 0]; r[i] = si; r[j] = sj; roots.push(r); }
 const pos = roots.filter(r => r.find(v => v !== 0) > 0), posKey = new Map(pos.map((r, i) => [r.join(','), i]));

@@ -99,6 +99,6 @@ theorem psd_lower_bound_kernel
   have hzero : dotProduct x (P *ᵥ x) = 0 := by
     simp [Matrix.sub_mulVec, Matrix.smul_mulVec, hSx] at hdiffnonneg
     nlinarith
-  exact (hP.dotProduct_mulVec_zero_iff x).mp (by simpa using hzero)
+  exact hP.dotProduct_mulVec_zero_iff.mp (by simpa using hzero)
 
 end TorusModel.GaussLaw

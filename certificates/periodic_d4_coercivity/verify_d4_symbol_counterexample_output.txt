@@ -1,0 +1,5 @@
+roots=24, positive_directions=12, triangle_templates=32
+A_02(z)=-z-z^-1; A_02(0)=-2
+A(0)^2=12 A(0); trace A(0)=96; spectrum: 0 (4), 12 (8)
+coexact block: [[8,-2 sqrt(2)(1+z)],[-2 sqrt(2)(1+z^-1),4]]
+L=3 coexact eigenvalue <= 6-2 sqrt(3) < cubic comparison 3

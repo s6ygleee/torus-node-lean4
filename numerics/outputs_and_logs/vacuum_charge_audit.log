@@ -1,0 +1,7 @@
+matched candidates: 76
+charge-completable: 74
+numerical output classes: 16
+low-rank rows: 52 of 76 candidates and 52 of 74 charge-completable
+axion-bearing rows: 60 of 76 candidates and 58 of 74 charge-completable
+excluded rows: 34, 72
+excluded first charge: 24 > 16

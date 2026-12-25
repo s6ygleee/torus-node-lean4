@@ -37,21 +37,23 @@ Yukawa dynamics, or a continuum Einstein/Yang--Mills limit.
 To reproduce the records, run each script with Python 3 and compare the JSON
 output with the stored file.
 
-Provenance records for the matched Villain cross-check, the finite Ward tail,
-the periodic Hodge coercivity, the discrete Rellich compactness and the
-completion check are kept in `../diagnostics/`.  They distinguish executable
-recomputations from analytic proof records and from the transcribed matched
-Villain result; none of these records upgrades the matched Villain calculation
-to an integer-Wilson or continuum theorem.
+The matched Villain comparison is described in
+`supplement/reproducibility/diagnostics/matched_villain_crosscheck.md`;
+`matched_villain_crosscheck_record.txt` stores transcribed values. Its
+original executable and run log are unavailable, so these values cannot be
+rerun independently and do not certify the integer Wilson action. The finite
+Ward sums and periodic Hodge check have distributed scripts and outputs under
+`certificates/finite_ward_remainder/` and
+`supplement/reproducibility/diagnostics/`, respectively. The periodic Rellich
+argument is given in `certificates/periodic_rellich_compactness/README.md`.
 
-The finite tests of the continuation interfaces are described in
-`../diagnostics/continuation_interface_tests.md`,
-`fixed_cutoff_bounds.md`, `distributional_tightness.md`,
-`wilson_villain_signed_comparison.md`, `a3_selector_discriminator.md`,
-`finite_links_chiral_higgs.md`, `finite_results_consistency.md`,
-`matter_action_covariance.md`, and `matter_extension_consistency.md`.  These files
-separate finite or conditional results from the open source pullback,
-cutoff-removal, physical Wilson, and Yang--Mills interfaces.
+Finite continuation tests are described in the distributed records
+`supplement/reproducibility/diagnostics/fixed_cutoff_bounds.md`,
+`distributional_tightness.md`, `wilson_villain_signed_comparison.md`,
+`a3_selector_discriminator.md`, `finite_links_chiral_higgs.md`,
+`matter_action_covariance.md`, and `continuation_boundary_checks.md`. These
+records distinguish finite or conditional results from the open source
+pullback, cutoff-removal, physical Wilson, and Yang--Mills interfaces.
 
 The manuscript version that these records accompany is identified by the PDF
 hashes in `MANUSCRIPT_INTERFACE.md` at the repository root.
