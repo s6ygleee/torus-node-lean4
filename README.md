@@ -11,7 +11,15 @@ needed to reproduce the finite calculations associated with the torus-node
 model. The English manuscript is distributed separately as an arXiv source
 package.
 
-Project website — Torus-Node: [https://s6ygleee.github.io/torus-node/](https://s6ygleee.github.io/torus-node/)
+Project website — Torus-Node: [https://www.levakuda.com/torus-node/](https://www.levakuda.com/torus-node/)
+
+## Check it in your browser
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/s6ygleee/torus-node-lean4?ref=release/v2.0.0-lean436)
+
+The container installs the pinned Lean toolchain and downloads the Mathlib cache. Then run
+`./verify_all.sh` and report the result, pass or fail, through
+[starter task #48](https://github.com/s6ygleee/torus-node/issues/48). How to contribute: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contents
 
