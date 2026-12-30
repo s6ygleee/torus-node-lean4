@@ -9,7 +9,7 @@ source-to-continuum statement to an unconditional physical theorem.
 |---|---|---|---|
 | 1 | 1806C finite IMS/island/Wilson diagnostics | `physics/updates/1806C_2026-12-18_ISE_sub_W0_islands/RESULT.md`, `CLOSURE.md`, `SHA256SUMS.txt` | complete at finite diagnostic level |
 | 2 | 1809C finite electroweak inequalities and residual checks | `physics/updates/1809C_2026-12-18_weak_delta0_two_loop/verify.py`, `verify2.py`, `ElectroweakTwoLoop.lean`, `verification/generated/ElectroweakTwoLoopAxiomAudit.lean` | complete at finite algebraic level |
-| 3 | 1811C finite LOC--Phi reduction | `report/EW_LOC_PHI_AGENT_RESULT.md`, `report/FINITE_BRIDGE_CLOSURE_1806_1809_1811.md` | complete as a finite reduction; continuum Ward closure remains conditional |
+| 3 | 1811C finite LOC--Phi reduction | `report/FINITE_BRIDGE_CLOSURE_1806_1809_1811.md` | complete as a finite reduction; continuum Ward closure remains conditional |
 | 4 | 1810C finite Wilson bridge | `report/WILSON_BRIDGE_FINITE_CLOSURE_1810C.md` | complete as a finite operator bridge; physical Wilson/RG transfer remains conditional |
 | 5 | raw source to finite completion boundary | `report/SOURCE_TO_FINITE_PACKAGE_BOUNDARY.md` | complete as a non-identifiability and selector theorem; uniqueness from the raw source is not claimed |
 | 6 | Poisson--Rips finite good-box arithmetic and boundary decomposition | `report/POISSON_RIPS_GOOD_BOX_HOMOGENISATION_BOUNDARY.md` | finite margins, thresholds, recursion, and path concatenation recorded; physical probability and homogenisation remain conditional |
