@@ -1,0 +1,30 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Torus-Node Lean 4 formalisation and reproducibility data",
+  "description": "Lean 4 formalisation of the finite statements of the Torus-Node model, with interval certificates and the retained numerical calculations.",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0002-8993-7726",
+      "givenName": "Youngik (Tom)",
+      "familyName": "Lee"
+    }
+  ],
+  "codeRepository": "https://github.com/s6ygleee/torus-node-lean4",
+  "url": "https://www.levakuda.com/torus-node/verification.html",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": [
+    "Lean",
+    "Python",
+    "JavaScript"
+  ],
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.20944/preprints202611.0941"
+    }
+  ],
+  "version": "2.0.0",
+  "identifier": "https://doi.org/10.5281/zenodo.23863513"
+}
