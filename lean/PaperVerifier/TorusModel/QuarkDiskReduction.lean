@@ -94,9 +94,9 @@ namespace RawData
 
 variable (r : RawData)
 
-def va : ℝ × ℝ := windingVec r.χ (-1) (-3/2)
-def vb : ℝ × ℝ := windingVec r.χ (-1) (-1/2)
-def vc : ℝ × ℝ := windingVec r.χ 2 0
+noncomputable def va : ℝ × ℝ := windingVec r.χ (-1) (-3/2)
+noncomputable def vb : ℝ × ℝ := windingVec r.χ (-1) (-1/2)
+noncomputable def vc : ℝ × ℝ := windingVec r.χ 2 0
 
 /-- Sector data `(λ, d, ω)` of the triangle `(a, x, y)`. -/
 noncomputable def sector (vx px : ℝ × ℝ) (θx : ℝ) (vy py : ℝ × ℝ) (θy : ℝ) : ℝ × ℝ × ℝ :=
@@ -182,7 +182,7 @@ theorem yukawa_mirror (F : ℝ → ℝ → ℝ → ℂ) (r : RawData) (hχ : 0 <
   refine ⟨?_, ?_⟩
   · rw [h1, h2]; rfl
   · rw [h3, h4, fiveNumberYukawa]
-    congr 1 <;> simp only [Prod.mk.injEq] <;> refine ⟨rfl, ?_, ?_⟩ <;> ring
+    congr 1 <;> refine Prod.ext rfl (Prod.ext ?_ ?_) <;> simp only <;> ring
 
 /-- With `C = γ = 0` the up- and down-type matrices coincide (mirror classes). -/
 theorem yukawa_mirror_class (F : ℝ → ℝ → ℝ → ℂ) (r : RawData) (hχ : 0 < r.χ)

@@ -23,7 +23,7 @@
   stated in the paper.
 -/
 import Mathlib.Tactic
-import Mathlib.Data.Real.Irrational
+import Mathlib.NumberTheory.Real.Irrational
 import Mathlib.LinearAlgebra.Matrix.Trace
 import PaperVerifier.TorusModel.WrappedStackCharge
 
@@ -143,12 +143,12 @@ theorem int_cube_ne_three (t : ℤ) : t ^ 3 ≠ 3 ∧ t ^ 3 ≠ -3 := by
   · intro h
     have h1 : t ≤ 1 := by
       by_contra hc
-      push_neg at hc
+      push Not at hc
       have : (2 : ℤ) ^ 3 ≤ t ^ 3 := pow_le_pow_left₀ (by norm_num) hc 3
       omega
     have h2 : 1 ≤ t := by
       by_contra hc
-      push_neg at hc
+      push Not at hc
       have : t ^ 3 ≤ 0 := by
         have : t ≤ 0 := by omega
         nlinarith [sq_nonneg t]
@@ -158,14 +158,14 @@ theorem int_cube_ne_three (t : ℤ) : t ^ 3 ≠ 3 ∧ t ^ 3 ≠ -3 := by
   · intro h
     have h1 : -1 ≤ t := by
       by_contra hc
-      push_neg at hc
+      push Not at hc
       have hc' : 2 ≤ -t := by omega
       have : (2 : ℤ) ^ 3 ≤ (-t) ^ 3 := pow_le_pow_left₀ (by norm_num) hc' 3
       have : (-t) ^ 3 = -(t ^ 3) := by ring
       omega
     have h2 : t ≤ -1 := by
       by_contra hc
-      push_neg at hc
+      push Not at hc
       have : 0 ≤ t ^ 3 := by
         have : 0 ≤ t := by omega
         positivity
@@ -213,7 +213,7 @@ theorem nullMatrix_det_add (x y : Fin 2 → ℝ) :
 
 /-- The Gram length of a winding is the trace of `G N`. -/
 theorem gram_length_eq_trace (G : Matrix (Fin 2) (Fin 2) ℝ) (w : Fin 2 → ℝ) :
-    w ⬝ᵥ (G *ᵥ w) = (G * nullMatrix w).trace := by
+    dotProduct w (G.mulVec w) = (G * nullMatrix w).trace := by
   simp [nullMatrix, Matrix.trace_fin_two, dotProduct, Matrix.mulVec, Fin.sum_univ_two,
     Matrix.mul_apply]
   ring
