@@ -25,7 +25,7 @@ python supplement/reproducibility/reproduce.py --archive-root .
 python supplement/reproducibility/run_interval_certificates.py --archive-root .
 ```
 
-`V2_0_0_FRAMEWORK_STATUS.md` states what is verified and what is still pending.
+The README section *Verification status* states what is verified and what is still pending.
 
 ## Reports
 
