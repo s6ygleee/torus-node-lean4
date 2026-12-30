@@ -211,7 +211,7 @@ def main() -> int:
     missing_workflow = [item for item in workflow_requirements if item not in workflow]
     if missing_workflow:
         fail(f"CI release evidence policy is incomplete: {missing_workflow}")
-    if not (ROOT / "scripts" / "finalize_v120_records.py").is_file():
+    if not (ROOT / "scripts" / "finalize_v200_records.py").is_file():
         fail("release-record finalizer is missing")
     if not (ROOT / "scripts" / "freeze_prd_v2_interface.py").is_file():
         fail("PRD v2 interface freezer is missing")
