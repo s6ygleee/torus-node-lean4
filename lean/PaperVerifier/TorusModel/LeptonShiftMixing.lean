@@ -87,7 +87,7 @@ theorem columnMonomial_mixing (U V : Matrix (Fin n) (Fin n) ℂ) (hU : Uᴴ * U 
   -- the entry `(Uᴴ V) i j` reduces to a single term
   have single : ∀ k0, V k0 j ≠ 0 → ∀ a, (Uᴴ * V) a j = star (U k0 a) * V k0 j := by
     intro k0 hk0 a
-    rw [mul_apply]
+    rw [Matrix.mul_apply]
     refine Finset.sum_eq_single k0 ?_ (by simp)
     intro k _ hk
     have : V k j = 0 := by
@@ -96,9 +96,9 @@ theorem columnMonomial_mixing (U V : Matrix (Fin n) (Fin n) ℂ) (hU : Uᴴ * U 
     simp [this]
   obtain ⟨k0, hk0⟩ : ∃ k0, V k0 j ≠ 0 := by
     by_contra hall
-    push_neg at hall
+    push Not at hall
     apply hi
-    rw [mul_apply]
+    rw [Matrix.mul_apply]
     exact Finset.sum_eq_zero (fun k _ => by simp [hall k])
   have ui : U k0 i ≠ 0 := by
     intro h0; apply hi; rw [single k0 hk0 i, h0]; simp
@@ -106,7 +106,7 @@ theorem columnMonomial_mixing (U V : Matrix (Fin n) (Fin n) ℂ) (hU : Uᴴ * U 
     intro h0; apply hi'; rw [single k0 hk0 i', h0]; simp
   by_contra hne
   have orth := congrFun (congrFun hU i) i'
-  rw [mul_apply, one_apply_ne hne] at orth
+  rw [Matrix.mul_apply, one_apply_ne hne] at orth
   have : ∑ k, Uᴴ i k * U k i' = star (U k0 i) * U k0 i' := by
     refine Finset.sum_eq_single k0 ?_ (by simp)
     intro k _ hk
@@ -156,26 +156,26 @@ theorem mixing_is_monomial (s : Fin n → ℂ) (hs : Function.Injective s)
 
 /-- The cyclic shift `e_i ↦ e_{i-1}`: `(P)_{ij} = 1` exactly when `j = i + 1`. -/
 def cyclicShift (n : ℕ) [NeZero n] : Matrix (Fin n) (Fin n) ℂ :=
-  fun i j => if j = i + 1 then 1 else 0
+  Matrix.of fun i j => if j = i + 1 then 1 else 0
 
 /-- A matrix commutes with the cyclic shift exactly when it is circulant. -/
 theorem commute_cyclicShift_iff [NeZero n] (M : Matrix (Fin n) (Fin n) ℂ) :
     M * cyclicShift n = cyclicShift n * M ↔ ∀ i j, M (i + 1) (j + 1) = M i j := by
   have hl : ∀ i j, (M * cyclicShift n) i j = M i (j - 1) := by
     intro i j
-    rw [mul_apply]
-    simp only [cyclicShift, mul_ite, mul_one, mul_zero]
+    rw [Matrix.mul_apply]
+    simp only [cyclicShift, Matrix.of_apply, mul_ite, mul_one, mul_zero]
     rw [Finset.sum_eq_single (j - 1)]
     · simp
     · intro k _ hk
       have : j ≠ k + 1 := by
-        intro h; apply hk; rw [h]; ring
+        intro h; apply hk; rw [h, add_sub_cancel_right]
       simp [this]
     · simp
   have hr : ∀ i j, (cyclicShift n * M) i j = M (i + 1) j := by
     intro i j
-    rw [mul_apply]
-    simp only [cyclicShift, ite_mul, one_mul, zero_mul]
+    rw [Matrix.mul_apply]
+    simp only [cyclicShift, Matrix.of_apply, ite_mul, one_mul, zero_mul]
     rw [Finset.sum_eq_single (i + 1)]
     · simp
     · intro k _ hk; simp [hk]
@@ -196,12 +196,15 @@ with eigenvalues `1, ω, ω²`. -/
 theorem fourier_eigenvector_three (ω : ℂ) (hω : ω ^ 3 = 1) (k : ℕ) :
     cyclicShift 3 *ᵥ ![1, ω ^ k, ω ^ (2 * k)] = ω ^ k • ![1, ω ^ k, ω ^ (2 * k)] := by
   have h3 : ω ^ (3 * k) = 1 := by rw [pow_mul, hω, one_pow]
+  have h3' : ω ^ (k * 3) = 1 := by rw [Nat.mul_comm]; exact h3
+  have h2 : ω ^ (2 * k) = ω ^ k * ω ^ k := by rw [two_mul, pow_add]
+  have h1 : ω ^ k * ω ^ (2 * k) = 1 := by rw [← pow_add]; rw [show k + 2 * k = 3 * k by ring]; exact h3
   ext i
-  fin_cases i <;>
-    simp [cyclicShift, Matrix.mulVec, dotProduct, Fin.sum_univ_three] <;>
+  fin_cases i <;> simp [cyclicShift, Matrix.mulVec, dotProduct] <;>
     first
     | rfl
-    | (rw [← pow_add]; ring_nf)
-    | (rw [← pow_add]; ring_nf; rw [mul_comm] at h3; exact h3.symm)
+    | exact h3'.symm
+    | exact h2
+    | exact h1.symm
 
 end TorusModel.LeptonShiftMixing
