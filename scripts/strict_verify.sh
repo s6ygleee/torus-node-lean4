@@ -14,7 +14,7 @@ die() { record FAIL "$1"; exit 1; }
 cd "$ROOT"
 
 [ "$(cat lean-toolchain)" = "leanprover/lean4:v4.36.0" ] || die "Lean toolchain is not v4.36.0"
-grep -q 'version = "1.2.0"' lakefile.toml || die "Lake package version is not 1.2.0"
+grep -q 'version = "2.0.0"' lakefile.toml || die "Lake package version is not 2.0.0"
 grep -q 'rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"' lakefile.toml ||
   die "Mathlib v4.36.0 revision is not pinned"
 [ -f lake-manifest.json ] || die "lake-manifest.json is missing"

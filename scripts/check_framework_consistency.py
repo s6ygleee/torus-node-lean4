@@ -59,7 +59,7 @@ def main() -> int:
 
     lakefile = (ROOT / "lakefile.toml").read_text(encoding="utf-8")
     for required in (
-        'version = "1.2.0"',
+        'version = "2.0.0"',
         f'rev = "{MATHLIB_REV}"',
         'name = "Challenge"',
         'name = "Solution"',

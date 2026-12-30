@@ -47,7 +47,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: torus-node-v1.2.0-verification
-          path: verification-output/v1.2.0/
+          name: torus-node-v2.0.0-verification
+          path: verification-output/v2.0.0/
           if-no-files-found: error
           retention-days: 90
